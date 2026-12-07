@@ -1,0 +1,38 @@
+name: Movie Daily Brief (19:30 CST)
+
+on:
+  schedule:
+    - cron: '30 11 * * *' # 北京时间 19:30
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generate movie daily brief (web archive only)
+        env:
+          GLM_API_KEY: ${{ secrets.GLM_API_KEY }}
+          GLM_MODEL: ${{ vars.GLM_MODEL || 'glm-5.3-flash' }}
+        run: python3 scripts/movie_daily_brief.py --archive-only
+
+      - name: Commit and push updated archive
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/archive.json state/sent_movies.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(movie): update daily brief $(TZ=Asia/Shanghai date +%Y-%m-%d)"
+            git pull --rebase origin main
+            git push
+          else
+            echo "No changes to commit."
+          fi

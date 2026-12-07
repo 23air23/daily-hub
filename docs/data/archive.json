@@ -1,0 +1,285 @@
+{
+  "updated_at": "2026-12-07 09:00:44",
+  "entries": [
+    {
+      "id": "crypto-2026-12-07",
+      "category": "crypto",
+      "date": "2026-12-07",
+      "created_at": "2026-12-07 09:00:44",
+      "title": "区块链重要新闻每日早报 - 2026-12-07",
+      "items": [
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "BN254 曲线安全告急：以太坊基金会、V 神接连发出警告",
+          "summary": "以太坊基金会 12 月 6 日警告称，零知识证明系统广泛使用的 BN254 椭圆曲线已不应再被视为安全，建议 Tornado Cash 用户在未来数周内提取资金（普通 ETH 持有者无需操作）；V 神随后补充称 BN254 安全强度可能已跌至约 60 位，以太坊验证者所依赖的椭圆曲线密码学“不再稳妥安全”。ZK 生态 Citrea 回应称其多层防护机制可保障用户资金暂无即时风险，但正在评估移除 BN254 依赖。此事件源于 OpenAI 与 Anthropic 披露其模型发现了部分互联网密码学弱点，可能对依赖 BN254 的 ZK 协议与桥接基础设施产生深远影响。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/post/5214283",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "量子威胁倒逼行业行动：币安转移 150 亿美元 BTC 至抗量子地址，九名核心开发者拟起草后量子提案",
+          "summary": "受 AI 与量子计算安全担忧驱动，币安已将约 34 万枚 BTC（价值约 150 亿美元）转入 8 个未暴露公钥的哈希型 SegWit 地址，全行业 BTC 量子暴露率随之下降 3.7%。另据《华尔街日报》报道，九名比特币核心开发者承诺在 2027 年 1 月底前起草提案，推动交易不再完全依赖椭圆曲线密码学；Saylor 亦表示 BTC 密码学当前仍安全，并支持可选的“量子过渡”方案。业界对抗量子地址迁移和后量子密码标准化的共识正在加速形成。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/newsflash/543575",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "NSA 考虑限制 AI 驱动的密码学研究，Google、OpenAI、Anthropic 暂停相关工作",
+          "summary": "据 Reuters 报道，在 OpenAI 与 Anthropic 上周六披露其未发布模型已发现部分互联网密码学弱点后，美国国家安全局（NSA）正在权衡限制 AI 驱动的密码学研究，Google、OpenAI 与 Anthropic 已暂停相关工作。部分密码学家和政治人士担忧 AI 可能发现 NSA 早已掌握的攻击手段，该监管动向或将深刻影响后量子密码（PQC）的全球迁移节奏。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Coinbase 用户资金被盗黑客动向曝光：斥资 2350 万 USDS 买入 1.6 万枚 ETH",
+          "summary": "据链上分析师余烬监测，此前从 Coinbase 用户处窃取资金的黑客于 4 小时前花费 2350.7 万枚 USDS 买入 16,272 枚 ETH，买入均价约 1444.6 美元。赃款动向为追踪和冻结提供了线索，也再次凸显中心化交易所托管环节的安全风险。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/newsflash/543584",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Arbitrum 期权协议 Hegic 遭管理员密钥泄露攻击，损失约 188 万美元",
+          "summary": "攻击者控制了自 2022 年上线以来一直持有 DEFAULT_ADMIN_ROLE 权限的管理员 EOA 地址，向恶意合约授予 OperationalTreasury 管理员权限，并通过 setBenchmark()、withdraw() 等函数提走资金。事件再次警示协议对长期中心化管理员权限的过度依赖风险。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/newsflash/543572",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "Payward（Kraken 母公司）获 OCC 有条件批准设立美国国家信托银行",
+          "summary": "Payward 获得美国货币监理署（OCC）的有条件批准，将建立联邦监管下的银行级托管业务。这是美国加密企业获取全国性银行牌照的又一重要进展，或为机构级合规托管市场带来新的竞争格局。",
+          "badge": "",
+          "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【生态与技术】BN254 曲线安全告急：以太坊基金会、V 神接连发出警告 以太坊基金会 12 月 6 日警告称，零知识证明系统广泛使用的 BN254 椭圆曲线已不应再被视为安全，建议 Tornado Cash 用户在未来数周内提取资金（普通 ETH 持有者无需操作）；V 神随后补充称 BN254 安全强度可能已跌至约 60 位，以太坊验证者所依赖的椭圆曲线密码学“不再稳妥安全”。ZK 生态 Citrea 回应称其多层防护机制可保障用户资金暂无即时风险，但正在评估移除 BN254 依赖。此事件源于 OpenAI 与 Anthropic 披露其模型发现了部分互联网密码学弱点，可能对依赖 BN254 的 ZK 协议与桥接基础设施产生深远影响。 查看原文 → 【生态与技术】量子威胁倒逼行业行动：币安转移 150 亿美元 BTC 至抗量子地址，九名核心开发者拟起草后量子提案 受 AI 与量子计算安全担忧驱动，币安已将约 34 万枚 BTC（价值约 150 亿美元）转入 8 个未暴露公钥的哈希型 SegWit 地址，全行业 BTC 量子暴露率随之下降 3.7%。另据《华尔街日报》报道，九名比特币核心开发者承诺在 2027 年 1 月底前起草提案，推动交易不再完全依赖椭圆曲线密码学；Saylor 亦表示 BTC 密码学当前仍安全，并支持可选的“量子过渡”方案。业界对抗量子地址迁移和后量子密码标准化的共识正在加速形成。 查看原文 → 【宏观与监管】NSA 考虑限制 AI 驱动的密码学研究，Google、OpenAI、Anthropic 暂停相关工作 据 Reuters 报道，在 OpenAI 与 Anthropic 上周六披露其未发布模型已发现部分互联网密码学弱点后，美国国家安全局（NSA）正在权衡限制 AI 驱动的密码学研究，Google、OpenAI 与 Anthropic 已暂停相关工作。部分密码学家和政治人士担忧 AI 可能发现 NSA 早已掌握的攻击手段，该监管动向或将深刻影响后量子密码（PQC）的全球迁移节奏。 查看原文 → 【行业大事件】Coinbase 用户资金被盗黑客动向曝光：斥资 2350 万 USDS 买入 1.6 万枚 ETH 据链上分析师余烬监测，此前从 Coinbase 用户处窃取资金的黑客于 4 小时前花费 2350.7 万枚 USDS 买入 16,272 枚 ETH，买入均价约 1444.6 美元。赃款动向为追踪和冻结提供了线索，也再次凸显中心化交易所托管环节的安全风险。 查看原文 → 【行业大事件】Arbitrum 期权协议 Hegic 遭管理员密钥泄露攻击，损失约 188 万美元 攻击者控制了自 2022 年上线以来一直持有 DEFAULT_ADMIN_ROLE 权限的管理员 EOA 地址，向恶意合约授予 OperationalTreasury 管理员权限，并通过 setBenchmark()、withdraw() 等函数提走资金。事件再次警示协议对长期中心化管理员权限的过度依赖风险。 查看原文 → 【宏观与监管】Payward（Kraken 母公司）获 OCC 有条件批准设立美国国家信托银行 Payward 获得美国货币监理署（OCC）的有条件批准，将建立联邦监管下的银行级托管业务。这是美国加密企业获取全国性银行牌照的又一重要进展，或为机构级合规托管市场带来新的竞争格局。 查看原文 →"
+    },
+    {
+      "id": "ai-2026-12-07",
+      "category": "ai",
+      "date": "2026-12-07",
+      "created_at": "2026-12-07 07:55:25",
+      "title": "AI 新模型与工具早报 - 2026-12-07",
+      "items": [
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "OpenAI 模型宣称证明广义庞加莱猜想，黎曼猜想证明也获形式化验证",
+          "summary": "OpenAI 模型被曝推翻广义庞加莱猜想（七大千禧年难题之一），其证明思路已在 Lean 形式语言中验证通过。同期 Anthropic 研究员 Levent Alpöge 的黎曼猜想形式化证明被 Clay 数学研究所称为\"历史性时刻\"，但强调需人类数学家理解接受后才发放百万美元奖金。适合关注 AI 数学推理前沿进展的读者。",
+          "badge": "",
+          "link": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+          "link_text": "相关：黎曼证明报道 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "Ai2 发布 DR Tulu 2 研究智能体：40 亿参数小模型靠 $17.52 仿真环境跑赢大体量对手",
+          "summary": "Ai2 用成本仅 $17.52 的自建\"迷你假互联网\"搜索环境训练研究智能体 DR Tulu 2，仅 40 亿参数就在 10 项测试中的 9 项击败更大的开源对手，仅略逊于体量大 100 倍的 Qwen3.5-397B。证明低成本仿真环境可替代昂贵商业搜索 API 做训练，适合想低成本训练 Agent 的开发者参考。",
+          "badge": "",
+          "link": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "MSRA 全新开源 Agent 框架：一个 bash 跑赢御三家官方 Harness",
+          "summary": "微软亚洲研究院开源了一个极简 Agent 框架，核心思路是只给模型一个 bash 工具，实测性能超越 OpenAI/Anthropic/Google 三家的官方 Agent Harness。适合构建编码/执行类 Agent 的开发者，印证了\"简单的工具接口反而是苦涩的教训\"这一行业经验。",
+          "badge": "",
+          "link": "https://www.qbitai.com/2026/12/515599.html",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "Datasette 连发两弹：Agent 数据分析助手 + Apps 沙箱应用框架",
+          "summary": "Simon Willison 的 Datasette Advent 系列连发两个新功能：Datasette Agent 是内嵌的 AI 助手，可对话式分析探索 SQLite 数据库；Datasette Apps 则允许在沙箱中运行自定义 HTML+JS 应用并受控查询附带数据库。适合数据分析师和想在本地数据上快速搭建小工具的用户。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+          "link_text": "Datasette Apps →"
+        },
+        {
+          "section": "",
+          "tag": "实测",
+          "title": "Pangram CEO 自曝：AI 检测器在\"人机混合写作\"场景准确率仅 65%",
+          "summary": "AI 检测工具 Pangram 的 CEO Max Spero 亲自承认人们对该工具过度信任：在公司自测中，针对最常见的\"人机混合写作\"，分类正确率仅 65%。提醒教育、出版等依赖 AI 检测的场景需谨慎使用，误判风险真实存在。",
+          "badge": "",
+          "link": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【新模型】OpenAI 模型宣称证明广义庞加莱猜想，黎曼猜想证明也获形式化验证 OpenAI 模型被曝推翻广义庞加莱猜想（七大千禧年难题之一），其证明思路已在 Lean 形式语言中验证通过。同期 Anthropic 研究员 Levent Alpöge 的黎曼猜想形式化证明被 Clay 数学研究所称为\"历史性时刻\"，但强调需人类数学家理解接受后才发放百万美元奖金。适合关注 AI 数学推理前沿进展的读者。 查看原文 → 相关：黎曼证明报道 → 【新模型】Ai2 发布 DR Tulu 2 研究智能体：40 亿参数小模型靠 $17.52 仿真环境跑赢大体量对手 Ai2 用成本仅 $17.52 的自建\"迷你假互联网\"搜索环境训练研究智能体 DR Tulu 2，仅 40 亿参数就在 10 项测试中的 9 项击败更大的开源对手，仅略逊于体量大 100 倍的 Qwen3.5-397B。证明低成本仿真环境可替代昂贵商业搜索 API 做训练，适合想低成本训练 Agent 的开发者参考。 查看原文 → 【新工具】MSRA 全新开源 Agent 框架：一个 bash 跑赢御三家官方 Harness 微软亚洲研究院开源了一个极简 Agent 框架，核心思路是只给模型一个 bash 工具，实测性能超越 OpenAI/Anthropic/Google 三家的官方 Agent Harness。适合构建编码/执行类 Agent 的开发者，印证了\"简单的工具接口反而是苦涩的教训\"这一行业经验。 查看原文 → 【新工具】Datasette 连发两弹：Agent 数据分析助手 + Apps 沙箱应用框架 Simon Willison 的 Datasette Advent 系列连发两个新功能：Datasette Agent 是内嵌的 AI 助手，可对话式分析探索 SQLite 数据库；Datasette Apps 则允许在沙箱中运行自定义 HTML+JS 应用并受控查询附带数据库。适合数据分析师和想在本地数据上快速搭建小工具的用户。 查看原文 → Datasette Apps → 【实测】Pangram CEO 自曝：AI 检测器在\"人机混合写作\"场景准确率仅 65% AI 检测工具 Pangram 的 CEO Max Spero 亲自承认人们对该工具过度信任：在公司自测中，针对最常见的\"人机混合写作\"，分类正确率仅 65%。提醒教育、出版等依赖 AI 检测的场景需谨慎使用，误判风险真实存在。 查看原文 →"
+    },
+    {
+      "id": "movie-2026-12-06",
+      "category": "movie",
+      "date": "2026-12-06",
+      "created_at": "2026-12-06 19:30:31",
+      "title": "海外影视流媒体 & 蓝光每日推送 - 2026-12-06",
+      "items": [
+        {
+          "section": "⭐ 海外热门电影 & 剧集（豆瓣 ≥ 6.5）",
+          "tag": "海外剧集",
+          "title": "指环王：力量之戒 第三季",
+          "summary": "美剧史诗奇幻巨制，基于托尔金中土世界，讲述第二纪元至尊戒铸造前后的宏大往事。顶级制作规格的中土景观与精灵、人类多线叙事交织，适合喜欢《指环王》世界观、追求大场面奇幻体验的观众。",
+          "badge": "豆瓣 7.4",
+          "link": "https://movie.douban.com/subject/36801678/",
+          "link_text": "查看豆瓣详情 →"
+        },
+        {
+          "section": "⭐ 海外热门电影 & 剧集（豆瓣 ≥ 6.5）",
+          "tag": "海外剧集",
+          "title": "蜜谍",
+          "summary": "英剧谍战题材，以英式冷幽默与悬疑反转并行的笔触，讲述与\"蜜罐\"行动相关的特工故事。节奏轻快、风格独树一帜，适合偏爱英伦腔调、想在谍战题材里看到诙谐与 Smart 写法的观众。",
+          "badge": "豆瓣 7.3",
+          "link": "https://movie.douban.com/subject/35857367/",
+          "link_text": "查看豆瓣详情 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "⭐ 海外热门电影 & 剧集（豆瓣 ≥ 6.5） 【海外剧集】指环王：力量之戒 第三季 豆瓣 7.4 美剧史诗奇幻巨制，基于托尔金中土世界，讲述第二纪元至尊戒铸造前后的宏大往事。顶级制作规格的中土景观与精灵、人类多线叙事交织，适合喜欢《指环王》世界观、追求大场面奇幻体验的观众。 查看豆瓣详情 → 【海外剧集】蜜谍 豆瓣 7.3 英剧谍战题材，以英式冷幽默与悬疑反转并行的笔触，讲述与\"蜜罐\"行动相关的特工故事。节奏轻快、风格独树一帜，适合偏爱英伦腔调、想在谍战题材里看到诙谐与 Smart 写法的观众。 查看豆瓣详情 →"
+    },
+    {
+      "id": "ai-2026-12-06",
+      "category": "ai",
+      "date": "2026-12-06",
+      "created_at": "2026-12-06 19:03:50",
+      "title": "AI 新模型与工具早报 - 2026-12-06",
+      "items": [
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "OpenAI 模型宣称证明/反驳庞加莱猜想推广版，Lean 形式化验证已通过",
+          "summary": "OpenAI 的模型据报在千禧年大奖难题上取得突破，其证明思路之一已通过 Lean 形式化验证；Anthropic 研究员 Levent Alpöge 似乎也独立得到类似结果。若成立将是数学史级事件，值得关注后续同行评审。",
+          "badge": "",
+          "link": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "Minimax 发布 M4：打平 Kimi K3.1 Pro，成本降一半以上，可在华为芯片上运行",
+          "summary": "Minimax M4 是支持文本与图像的新开源模型，基准测试与 Kimi K3.1 Pro 并列中国开源模型第一梯队，任务成本降低超过一半，且支持国产华为芯片部署。适合追求低成本、自主可控推理方案的开发者。",
+          "badge": "",
+          "link": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "MSRA 开源极简 Agent 框架：只用一个 Bash 就跑赢官方 Harness",
+          "summary": "该框架让模型直接操作 Bash shell 并自主管理记忆，在对 OpenAI、Anthropic、Google 顶级模型的 11 项对比测试中全部胜过各家官方 harness，平均任务成本约为一半，小模型提升尤其明显。再次印证 Agent 领域的\"苦涩教训\"：简单通用框架优于精巧工程。",
+          "badge": "",
+          "link": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "Ai2 DR Tulu 2：4B 参数研究 Agent，用 17.52 美元搭建的\"迷你假互联网\"训练而成",
+          "summary": "Ai2 用不到 20 美元构建的模拟搜索环境训练出仅 40 亿参数的研究 Agent，在 10 项测试中的 9 项击败更大的开源对手，仅次于 100 倍大的 Qwen3.5-397B。为低成本训练搜索/研究类 Agent 提供了可复现的新范式。",
+          "badge": "",
+          "link": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "Simon Willison 发布 Datasette Agent 及 datasette-llm 0.2a0：SQLite 数据分析 AI 助手",
+          "summary": "Datasette Agent 是面向 SQLite 数据库的 AI 分析助手，支持自然语言探索与分析数据；新版 datasette-llm 0.2a0 集成 LLM 命令行工具，可在 Datasette 中直接配置和调用各类模型。适合数据分析人员快速上手。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "实测",
+          "title": "OpenAI 与 Anthropic 首次联合确认：未发布的前沿模型发现了互联网加密的数学弱点",
+          "summary": "两家实验室在测试未发布模型时各自发现底层密码学的固有数学弱点，并宣布将在 2027 年中前把自身系统迁移至 NIST 后量子加密标准。这是前沿模型数学能力的一次罕见真实压力测试。",
+          "badge": "",
+          "link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【新模型】OpenAI 模型宣称证明/反驳庞加莱猜想推广版，Lean 形式化验证已通过 OpenAI 的模型据报在千禧年大奖难题上取得突破，其证明思路之一已通过 Lean 形式化验证；Anthropic 研究员 Levent Alpöge 似乎也独立得到类似结果。若成立将是数学史级事件，值得关注后续同行评审。 查看原文 → 【新模型】Minimax 发布 M4：打平 Kimi K3.1 Pro，成本降一半以上，可在华为芯片上运行 Minimax M4 是支持文本与图像的新开源模型，基准测试与 Kimi K3.1 Pro 并列中国开源模型第一梯队，任务成本降低超过一半，且支持国产华为芯片部署。适合追求低成本、自主可控推理方案的开发者。 查看原文 → 【新工具】MSRA 开源极简 Agent 框架：只用一个 Bash 就跑赢官方 Harness 该框架让模型直接操作 Bash shell 并自主管理记忆，在对 OpenAI、Anthropic、Google 顶级模型的 11 项对比测试中全部胜过各家官方 harness，平均任务成本约为一半，小模型提升尤其明显。再次印证 Agent 领域的\"苦涩教训\"：简单通用框架优于精巧工程。 查看原文 → 【新工具】Ai2 DR Tulu 2：4B 参数研究 Agent，用 17.52 美元搭建的\"迷你假互联网\"训练而成 Ai2 用不到 20 美元构建的模拟搜索环境训练出仅 40 亿参数的研究 Agent，在 10 项测试中的 9 项击败更大的开源对手，仅次于 100 倍大的 Qwen3.5-397B。为低成本训练搜索/研究类 Agent 提供了可复现的新范式。 查看原文 → 【新工具】Simon Willison 发布 Datasette Agent 及 datasette-llm 0.2a0：SQLite 数据分析 AI 助手 Datasette Agent 是面向 SQLite 数据库的 AI 分析助手，支持自然语言探索与分析数据；新版 datasette-llm 0.2a0 集成 LLM 命令行工具，可在 Datasette 中直接配置和调用各类模型。适合数据分析人员快速上手。 查看原文 → 【实测】OpenAI 与 Anthropic 首次联合确认：未发布的前沿模型发现了互联网加密的数学弱点 两家实验室在测试未发布模型时各自发现底层密码学的固有数学弱点，并宣布将在 2027 年中前把自身系统迁移至 NIST 后量子加密标准。这是前沿模型数学能力的一次罕见真实压力测试。 查看原文 →"
+    },
+    {
+      "id": "crypto-2026-12-06",
+      "category": "crypto",
+      "date": "2026-12-06",
+      "created_at": "2026-12-06 19:01:41",
+      "title": "区块链重要新闻每日早报 - 2026-12-06",
+      "items": [
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "OpenAI 与 Anthropic 警告现代密码学存在弱点，币安等加速推进抗量子升级",
+          "summary": "OpenAI 与 Anthropic 本周宣布其 AI 模型在主流网络密码学中发现了数学弱点，虽强调美国 NIST 后量子标准不受影响、对公众无直接威胁，但已引发市场恐慌，助推 12 月 4 日单日全网爆仓 36.7 亿美元，跻身史上第五大爆仓事件。币安随即宣布抗量子安全升级计划，包括冷钱包迁移和至少 1000 万美元安全投入；Ripple CEO 亦表示将把 XRP Ledger 的抗量子改造提前至 2027 年。后量子安全或成为未来一年全行业的核心基建议题。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "彭博：比特币超额收益时代或已结束，美国现货 BTC ETF 投资者浮亏约 350 亿美元",
+          "summary": "据 Glassnode 数据，美国现货比特币 ETF 自 2024 年初以来累计净流入约 500 亿美元，但目前账面浮亏约 300 亿美元；剔除灰度 GBTC 后其余 ETF 持仓较估算买入成本缩水约 40%。彭博情报分析师 Mike McGlone 认为比特币的超额收益时代可能已经结束，该信号或影响机构配置意愿与后续 ETF 资金流向。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/newsflash/543435",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Kraken 母公司 Payward 获 OCC 有条件批准设立国家信托银行",
+          "summary": "Kraken 母公司 Payward 获美国货币监理署（OCC）有条件批准设立国家信托银行，尽管代表大型银行的非党派研究机构 Bank Policy Institute 曾于 6 月公开反对。若最终落地，Kraken 将成为又一家打通美国传统银行体系的加密交易所，可显著提升其托管与合规服务能力。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "4.14 亿美元最早挖出的比特币首次转移，市场一度误读为“中本聪持仓移动”",
+          "summary": "本周，4.14 亿美元历史上最早挖出的比特币自 2009 年以来首次转移，引发市场剧烈猜测；专家分析绝大部分转移来自同一位早期矿工，并非中本聪，此前“Patoshi”标记地址转移 50 枚 BTC 也被证实为误读。古老地址的集中活动叠加量子担忧，放大了近期市场波动。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "日本金融厅处罚审计机构 Yamabuki，涉加密资产估值高估审计失职",
+          "summary": "日本金融厅对会计师事务所 Yamabuki 采取行政处罚：暂停承接新业务 6 个月、责令改善管理体系、两名注册会计师停业 3 个月，并拟处以 5000 万日元罚款。该所在审计上市公司 Aqua Line 财报时，未对加密资产价值高估及可用加密资产偿付的债券计提估值损失等重大错报提出异议，显示日本监管正强化加密资产审计合规标准。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/newsflash/543430",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "下周宏观大考：美联储利率决议与 11 月 CPI 同日公布",
+          "summary": "12 月 10 日，美联储将公布新一期利率决议，美国 11 月 CPI 数据也将于同日 21:30 发布，双双成为近期加密市场最重要的宏观变量。同周，纳斯达克自 12 月 7 日起正式启动 23 小时交易制，亚洲交易时段与加密市场活跃时间进一步重叠，跨市场流动性联动值得关注。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/post/5214280",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【行业大事件】OpenAI 与 Anthropic 警告现代密码学存在弱点，币安等加速推进抗量子升级 OpenAI 与 Anthropic 本周宣布其 AI 模型在主流网络密码学中发现了数学弱点，虽强调美国 NIST 后量子标准不受影响、对公众无直接威胁，但已引发市场恐慌，助推 12 月 4 日单日全网爆仓 36.7 亿美元，跻身史上第五大爆仓事件。币安随即宣布抗量子安全升级计划，包括冷钱包迁移和至少 1000 万美元安全投入；Ripple CEO 亦表示将把 XRP Ledger 的抗量子改造提前至 2027 年。后量子安全或成为未来一年全行业的核心基建议题。 查看原文 → 【宏观与监管】彭博：比特币超额收益时代或已结束，美国现货 BTC ETF 投资者浮亏约 350 亿美元 据 Glassnode 数据，美国现货比特币 ETF 自 2024 年初以来累计净流入约 500 亿美元，但目前账面浮亏约 300 亿美元；剔除灰度 GBTC 后其余 ETF 持仓较估算买入成本缩水约 40%。彭博情报分析师 Mike McGlone 认为比特币的超额收益时代可能已经结束，该信号或影响机构配置意愿与后续 ETF 资金流向。 查看原文 → 【行业大事件】Kraken 母公司 Payward 获 OCC 有条件批准设立国家信托银行 Kraken 母公司 Payward 获美国货币监理署（OCC）有条件批准设立国家信托银行，尽管代表大型银行的非党派研究机构 Bank Policy Institute 曾于 6 月公开反对。若最终落地，Kraken 将成为又一家打通美国传统银行体系的加密交易所，可显著提升其托管与合规服务能力。 查看原文 → 【生态与技术】4.14 亿美元最早挖出的比特币首次转移，市场一度误读为“中本聪持仓移动” 本周，4.14 亿美元历史上最早挖出的比特币自 2009 年以来首次转移，引发市场剧烈猜测；专家分析绝大部分转移来自同一位早期矿工，并非中本聪，此前“Patoshi”标记地址转移 50 枚 BTC 也被证实为误读。古老地址的集中活动叠加量子担忧，放大了近期市场波动。 查看原文 → 【宏观与监管】日本金融厅处罚审计机构 Yamabuki，涉加密资产估值高估审计失职 日本金融厅对会计师事务所 Yamabuki 采取行政处罚：暂停承接新业务 6 个月、责令改善管理体系、两名注册会计师停业 3 个月，并拟处以 5000 万日元罚款。该所在审计上市公司 Aqua Line 财报时，未对加密资产价值高估及可用加密资产偿付的债券计提估值损失等重大错报提出异议，显示日本监管正强化加密资产审计合规标准。 查看原文 → 【宏观与监管】下周宏观大考：美联储利率决议与 11 月 CPI 同日公布 12 月 10 日，美联储将公布新一期利率决议，美国 11 月 CPI 数据也将于同日 21:30 发布，双双成为近期加密市场最重要的宏观变量。同周，纳斯达克自 12 月 7 日起正式启动 23 小时交易制，亚洲交易时段与加密市场活跃时间进一步重叠，跨市场流动性联动值得关注。 查看原文 →"
+    }
+  ]
+}

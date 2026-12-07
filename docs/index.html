@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+  <title>每日精选 · AI / 区块链 / 影视</title>
+  <style>
+    :root {
+      --bg: #f7f8fa;
+      --surface: #ffffff;
+      --surface-subtle: #f1f3f7;
+      --border: #e5e7eb;
+      --text: #111827;
+      --text-secondary: #4b5563;
+      --text-muted: #6b7280;
+      --accent-ai: #2563eb;
+      --accent-ai-bg: #eff6ff;
+      --accent-crypto: #059669;
+      --accent-crypto-bg: #ecfdf5;
+      --accent-movie: #7c3aed;
+      --accent-movie-bg: #f5f3ff;
+      --badge-bg: #fef3c7;
+      --badge-text: #b45309;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+      --radius: 14px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0f1115;
+      --surface: #171a21;
+      --surface-subtle: #1f242e;
+      --border: #272d3a;
+      --text: #f3f4f6;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --accent-ai: #60a5fa;
+      --accent-ai-bg: rgba(59, 130, 246, 0.14);
+      --accent-crypto: #34d399;
+      --accent-crypto-bg: rgba(16, 185, 129, 0.14);
+      --accent-movie: #a78bfa;
+      --accent-movie-bg: rgba(139, 92, 246, 0.14);
+      --badge-bg: rgba(245, 158, 11, 0.18);
+      --badge-text: #fbbf24;
+      --shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.6;
+      padding-bottom: calc(40px + env(safe-area-inset-bottom));
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: color-mix(in srgb, var(--bg) 88%, transparent);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 0 12px;
+    }
+
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .brand .meta {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .icon-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      border-radius: 10px;
+      height: 36px;
+      padding: 0 12px;
+      font-size: 13px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .icon-btn:hover {
+      background: var(--surface-subtle);
+    }
+
+    .controls {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      background: var(--surface-subtle);
+      padding: 4px;
+      border-radius: 12px;
+    }
+
+    .tab {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 6px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .tab.active {
+      background: var(--surface);
+      color: var(--text);
+      box-shadow: var(--shadow);
+    }
+
+    .tab[data-cat="ai"].active { color: var(--accent-ai); }
+    .tab[data-cat="crypto"].active { color: var(--accent-crypto); }
+    .tab[data-cat="movie"].active { color: var(--accent-movie); }
+
+    .search-row {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1;
+    }
+
+    .search-input {
+      width: 100%;
+      height: 38px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 0 34px 0 12px;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+
+    .search-input:focus {
+      border-color: var(--accent-ai);
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 16px;
+      cursor: pointer;
+      display: none;
+      padding: 2px 6px;
+    }
+
+    .search-clear.visible { display: block; }
+
+    .date-select {
+      height: 38px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 0 10px;
+      font-size: 13px;
+      outline: none;
+      max-width: 132px;
+    }
+
+    main {
+      padding-top: 18px;
+    }
+
+    .day-group {
+      margin-bottom: 28px;
+    }
+
+    .day-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin: 0 0 12px 2px;
+      gap: 8px;
+    }
+
+    .day-date {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+
+    .day-badge {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .cat-ai .day-badge { color: var(--accent-ai); background: var(--accent-ai-bg); }
+    .cat-crypto .day-badge { color: var(--accent-crypto); background: var(--accent-crypto-bg); }
+    .cat-movie .day-badge { color: var(--accent-movie); background: var(--accent-movie-bg); }
+
+    .section-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin: 14px 0 8px 2px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      margin-bottom: 10px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 3.5px;
+    }
+
+    .cat-ai .card::before { background: var(--accent-ai); }
+    .cat-crypto .card::before { background: var(--accent-crypto); }
+    .cat-movie .card::before { background: var(--accent-movie); }
+
+    .card-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+
+    .pill {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+
+    .cat-ai .pill { color: var(--accent-ai); background: var(--accent-ai-bg); }
+    .cat-crypto .pill { color: var(--accent-crypto); background: var(--accent-crypto-bg); }
+    .cat-movie .pill { color: var(--accent-movie); background: var(--accent-movie-bg); }
+
+    .rating-pill {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+    }
+
+    .card-title {
+      margin: 0 0 6px;
+      font-size: 15px;
+      font-weight: 650;
+      color: var(--text);
+      line-height: 1.45;
+    }
+
+    .card-summary {
+      margin: 0;
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+
+    .card-footer {
+      margin-top: 10px;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .card-link {
+      font-size: 12.5px;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .cat-ai .card-link { color: var(--accent-ai); }
+    .cat-crypto .card-link { color: var(--accent-crypto); }
+    .cat-movie .card-link { color: var(--accent-movie); }
+
+    .card-link:hover { text-decoration: underline; }
+
+    .raw-html {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+      overflow-x: auto;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 56px 20px;
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+
+    .empty-state strong {
+      display: block;
+      color: var(--text);
+      font-size: 16px;
+      margin-bottom: 6px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    mark {
+      background: #fde68a;
+      color: #111827;
+      padding: 0 2px;
+      border-radius: 3px;
+    }
+
+    [data-theme="dark"] mark {
+      background: #ca8a04;
+      color: #ffffff;
+    }
+
+    @media (max-width: 480px) {
+      .brand h1 { font-size: 17px; }
+      .tab { font-size: 12.5px; padding: 7px 4px; }
+      .card { padding: 13px 14px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="top-bar">
+        <div class="brand">
+          <h1>每日精选档案</h1>
+          <div class="meta" id="updatedAt">加载中...</div>
+        </div>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="切换深浅色模式">◐ 主题</button>
+      </div>
+
+      <div class="controls">
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-cat="all" type="button">全部</button>
+          <button class="tab" data-cat="ai" type="button">AI 早报</button>
+          <button class="tab" data-cat="crypto" type="button">区块链</button>
+          <button class="tab" data-cat="movie" type="button">海外影视</button>
+        </div>
+        <div class="search-row">
+          <div class="search-wrap">
+            <input class="search-input" id="searchInput" type="search" placeholder="搜索模型、币种、片名或关键词..." autocomplete="off">
+            <button class="search-clear" id="searchClear" type="button" aria-label="清空搜索">×</button>
+          </div>
+          <select class="date-select" id="dateSelect" aria-label="按日期筛选">
+            <option value="all">全部日期</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="content">
+    <div class="empty-state">正在读取历史档案...</div>
+  </main>
+
+  <footer class="container">
+    自动抓取与提炼 · 每日 07:55 AI / 09:00 区块链 / 19:30 海外影视
+  </footer>
+
+  <script>
+    const CAT_LABELS = {
+      ai: "AI 早报",
+      crypto: "区块链",
+      movie: "海外影视"
+    };
+
+    const state = {
+      entries: [],
+      category: "all",
+      query: "",
+      date: "all"
+    };
+
+    const $content = document.getElementById("content");
+    const $updatedAt = document.getElementById("updatedAt");
+    const $searchInput = document.getElementById("searchInput");
+    const $searchClear = document.getElementById("searchClear");
+    const $dateSelect = document.getElementById("dateSelect");
+    const $themeBtn = document.getElementById("themeBtn");
+
+    function initTheme() {
+      const saved = localStorage.getItem("daily_hub_theme");
+      const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      const theme = saved || (prefersDark ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+      $themeBtn.textContent = theme === "dark" ? "☀ 浅色" : "☾ 深色";
+    }
+
+    $themeBtn.addEventListener("click", () => {
+      const cur = document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+      const next = cur === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      localStorage.setItem("daily_hub_theme", next);
+      $themeBtn.textContent = next === "dark" ? "☀ 浅色" : "☾ 深色";
+    });
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function highlight(text, q) {
+      const safe = escapeHtml(text);
+      if (!q) return safe;
+      const escapedQ = q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      return safe.replace(new RegExp(`(${escapedQ})`, "gi"), "<mark>$1</mark>");
+    }
+
+    function populateDateFilter() {
+      const dates = Array.from(new Set(state.entries.map(e => e.date).filter(Boolean))).sort().reverse();
+      $dateSelect.innerHTML = '<option value="all">全部日期</option>' +
+        dates.map(d => `<option value="${escapeHtml(d)}">${escapeHtml(d)}</option>`).join("");
+      if (dates.includes(state.date)) {
+        $dateSelect.value = state.date;
+      } else {
+        state.date = "all";
+        $dateSelect.value = "all";
+      }
+    }
+
+    function render() {
+      const q = state.query.trim().toLowerCase();
+      const filteredEntries = [];
+
+      for (const entry of state.entries) {
+        if (state.category !== "all" && entry.category !== state.category) continue;
+        if (state.date !== "all" && entry.date !== state.date) continue;
+
+        if (Array.isArray(entry.items) && entry.items.length > 0) {
+          const matchedItems = q
+            ? entry.items.filter(it => {
+                const hay = `${it.tag} ${it.title} ${it.summary} ${it.badge} ${it.section}`.toLowerCase();
+                return hay.includes(q);
+              })
+            : entry.items;
+          if (matchedItems.length > 0) {
+            filteredEntries.push({ ...entry, items: matchedItems });
+          }
+        } else if (entry.html) {
+          if (!q || (entry.plain_text || "").toLowerCase().includes(q)) {
+            filteredEntries.push(entry);
+          }
+        }
+      }
+
+      if (filteredEntries.length === 0) {
+        $content.innerHTML = `
+          <div class="empty-state">
+            <strong>暂无匹配内容</strong>
+            ${q ? "换个关键词试试，或切换到“全部”板块。" : "等待今日定时任务自动归档。"}
+          </div>`;
+        return;
+      }
+
+      const html = filteredEntries.map(entry => {
+        const cat = entry.category || "ai";
+        const catLabel = CAT_LABELS[cat] || cat;
+        let bodyHtml = "";
+
+        if (Array.isArray(entry.items) && entry.items.length > 0) {
+          let lastSection = "";
+          bodyHtml = entry.items.map(it => {
+            let sectionHtml = "";
+            if (it.section && it.section !== lastSection) {
+              lastSection = it.section;
+              sectionHtml = `<div class="section-title">${escapeHtml(it.section)}</div>`;
+            }
+            const tagHtml = it.tag ? `<span class="pill">${highlight(it.tag, state.query.trim())}</span>` : "";
+            const badgeHtml = it.badge ? `<span class="rating-pill">${highlight(it.badge, state.query.trim())}</span>` : "";
+            const topRow = (tagHtml || badgeHtml) ? `<div class="card-top">${tagHtml}${badgeHtml}</div>` : "";
+            const linkHtml = it.link
+              ? `<div class="card-footer"><a class="card-link" href="${escapeHtml(it.link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(it.link_text || "查看原文 →")}</a></div>`
+              : "";
+            return `${sectionHtml}
+              <article class="card">
+                ${topRow}
+                <h2 class="card-title">${highlight(it.title, state.query.trim())}</h2>
+                <p class="card-summary">${highlight(it.summary, state.query.trim())}</p>
+                ${linkHtml}
+              </article>`;
+          }).join("");
+        } else {
+          bodyHtml = `<div class="raw-html">${entry.html}</div>`;
+        }
+
+        return `
+          <section class="day-group cat-${escapeHtml(cat)}">
+            <div class="day-header">
+              <span class="day-date">${escapeHtml(entry.date)}</span>
+              <span class="day-badge">${escapeHtml(catLabel)}</span>
+            </div>
+            ${bodyHtml}
+          </section>`;
+      }).join("");
+
+      $content.innerHTML = html;
+    }
+
+    async function loadArchive() {
+      try {
+        const resp = await fetch("./data/archive.json?t=" + Date.now(), { cache: "no-store" });
+        if (!resp.ok) throw new Error("HTTP " + resp.status);
+        const data = await resp.json();
+        state.entries = Array.isArray(data.entries) ? data.entries : [];
+        const totalCards = state.entries.reduce((sum, e) => sum + (Array.isArray(e.items) ? e.items.length : 0), 0);
+        $updatedAt.textContent = data.updated_at
+          ? `更新于 ${data.updated_at} · 共 ${state.entries.length} 期 / ${totalCards} 条`
+          : "已就绪";
+        populateDateFilter();
+        render();
+      } catch (err) {
+        $updatedAt.textContent = "等待首次数据写入";
+        $content.innerHTML = `
+          <div class="empty-state">
+            <strong>档案库已就绪</strong>
+            当前暂无历史记录，待下一次早报/晚报执行后会自动展示。
+          </div>`;
+      }
+    }
+
+    document.querySelectorAll(".tab").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.category = btn.dataset.cat;
+        render();
+      });
+    });
+
+    $searchInput.addEventListener("input", e => {
+      state.query = e.target.value;
+      $searchClear.classList.toggle("visible", state.query.length > 0);
+      render();
+    });
+
+    $searchClear.addEventListener("click", () => {
+      $searchInput.value = "";
+      state.query = "";
+      $searchClear.classList.remove("visible");
+      render();
+      $searchInput.focus();
+    });
+
+    $dateSelect.addEventListener("change", e => {
+      state.date = e.target.value;
+      render();
+    });
+
+    initTheme();
+    loadArchive();
+  </script>
+</body>
+</html>
