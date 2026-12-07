@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-07 09:00:44",
+  "updated_at": "2026-12-07 09:47:40",
   "entries": [
+    {
+      "id": "ai-2026-12-07",
+      "category": "ai",
+      "date": "2026-12-07",
+      "created_at": "2026-12-07 09:47:40",
+      "title": "AI 新模型与工具早报 - 2026-12-07",
+      "items": [
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "OpenAI 模型据称推翻广义庞加莱猜想，Lean 形式化验证已通过",
+          "summary": "OpenAI 的模型据报道在广义庞加莱猜想（七大千禧年难题之一）上取得突破，其中一条证明路径已用形式化语言 Lean 验证通过，Anthropic 研究员 Levent Alpöge 也得出类似结果。这是 AI 在前沿数学研究中迄今最重的成果之一，若最终被数学界确认将具有里程碑意义。",
+          "badge": "",
+          "link": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "Anthropic 研究员黎曼猜想形式化证明获克雷研究所认可，但奖金暂不颁发",
+          "summary": "克雷数学研究所称黎曼假设的形式化验证证明是“具有巨大历史意义的时刻”，但百万美元奖金要等数学家理解并接受该证明后才会颁发。同日已有多个团队报告相关进展，AI 驱动的形式化数学正在成为新范式。",
+          "badge": "",
+          "link": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "Ai2 用 17.52 美元搭建的迷你互联网训练出 DR Tulu 2 研究智能体，4B 参数击败百倍大模型",
+          "summary": "Ai2 没有使用商业搜索 API，而是用不到 20 美元成本构建模拟搜索环境训练 DR Tulu 2 研究智能体。仅 40 亿参数的它 10 项测试中 9 项击败更大的开源对手，仅以微弱差距落后于 397B 的 Qwen3.5。适合预算有限的团队复刻低成本智能体训练路线。",
+          "badge": "",
+          "link": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "Datasette 发布 Apps 功能：可在数据集内直接运行自定义 HTML+JS 应用",
+          "summary": "Datasette Apps 是内嵌于 Datasette 的 HTML+JS 应用，在沙箱中以受控权限对挂载数据库执行查询，适合数据分析人员零部署地为自己的数据集构建交互式小工具。属于轻量级开源数据工具链的实用更新。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【新模型】OpenAI 模型据称推翻广义庞加莱猜想，Lean 形式化验证已通过 OpenAI 的模型据报道在广义庞加莱猜想（七大千禧年难题之一）上取得突破，其中一条证明路径已用形式化语言 Lean 验证通过，Anthropic 研究员 Levent Alpöge 也得出类似结果。这是 AI 在前沿数学研究中迄今最重的成果之一，若最终被数学界确认将具有里程碑意义。 查看原文 → 【新模型】Anthropic 研究员黎曼猜想形式化证明获克雷研究所认可，但奖金暂不颁发 克雷数学研究所称黎曼假设的形式化验证证明是“具有巨大历史意义的时刻”，但百万美元奖金要等数学家理解并接受该证明后才会颁发。同日已有多个团队报告相关进展，AI 驱动的形式化数学正在成为新范式。 查看原文 → 【新模型】Ai2 用 17.52 美元搭建的迷你互联网训练出 DR Tulu 2 研究智能体，4B 参数击败百倍大模型 Ai2 没有使用商业搜索 API，而是用不到 20 美元成本构建模拟搜索环境训练 DR Tulu 2 研究智能体。仅 40 亿参数的它 10 项测试中 9 项击败更大的开源对手，仅以微弱差距落后于 397B 的 Qwen3.5。适合预算有限的团队复刻低成本智能体训练路线。 查看原文 → 【新工具】Datasette 发布 Apps 功能：可在数据集内直接运行自定义 HTML+JS 应用 Datasette Apps 是内嵌于 Datasette 的 HTML+JS 应用，在沙箱中以受控权限对挂载数据库执行查询，适合数据分析人员零部署地为自己的数据集构建交互式小工具。属于轻量级开源数据工具链的实用更新。 查看原文 →"
+    },
     {
       "id": "crypto-2026-12-07",
       "category": "crypto",
@@ -65,62 +112,6 @@
       ],
       "html": "",
       "plain_text": "【生态与技术】BN254 曲线安全告急：以太坊基金会、V 神接连发出警告 以太坊基金会 12 月 6 日警告称，零知识证明系统广泛使用的 BN254 椭圆曲线已不应再被视为安全，建议 Tornado Cash 用户在未来数周内提取资金（普通 ETH 持有者无需操作）；V 神随后补充称 BN254 安全强度可能已跌至约 60 位，以太坊验证者所依赖的椭圆曲线密码学“不再稳妥安全”。ZK 生态 Citrea 回应称其多层防护机制可保障用户资金暂无即时风险，但正在评估移除 BN254 依赖。此事件源于 OpenAI 与 Anthropic 披露其模型发现了部分互联网密码学弱点，可能对依赖 BN254 的 ZK 协议与桥接基础设施产生深远影响。 查看原文 → 【生态与技术】量子威胁倒逼行业行动：币安转移 150 亿美元 BTC 至抗量子地址，九名核心开发者拟起草后量子提案 受 AI 与量子计算安全担忧驱动，币安已将约 34 万枚 BTC（价值约 150 亿美元）转入 8 个未暴露公钥的哈希型 SegWit 地址，全行业 BTC 量子暴露率随之下降 3.7%。另据《华尔街日报》报道，九名比特币核心开发者承诺在 2027 年 1 月底前起草提案，推动交易不再完全依赖椭圆曲线密码学；Saylor 亦表示 BTC 密码学当前仍安全，并支持可选的“量子过渡”方案。业界对抗量子地址迁移和后量子密码标准化的共识正在加速形成。 查看原文 → 【宏观与监管】NSA 考虑限制 AI 驱动的密码学研究，Google、OpenAI、Anthropic 暂停相关工作 据 Reuters 报道，在 OpenAI 与 Anthropic 上周六披露其未发布模型已发现部分互联网密码学弱点后，美国国家安全局（NSA）正在权衡限制 AI 驱动的密码学研究，Google、OpenAI 与 Anthropic 已暂停相关工作。部分密码学家和政治人士担忧 AI 可能发现 NSA 早已掌握的攻击手段，该监管动向或将深刻影响后量子密码（PQC）的全球迁移节奏。 查看原文 → 【行业大事件】Coinbase 用户资金被盗黑客动向曝光：斥资 2350 万 USDS 买入 1.6 万枚 ETH 据链上分析师余烬监测，此前从 Coinbase 用户处窃取资金的黑客于 4 小时前花费 2350.7 万枚 USDS 买入 16,272 枚 ETH，买入均价约 1444.6 美元。赃款动向为追踪和冻结提供了线索，也再次凸显中心化交易所托管环节的安全风险。 查看原文 → 【行业大事件】Arbitrum 期权协议 Hegic 遭管理员密钥泄露攻击，损失约 188 万美元 攻击者控制了自 2022 年上线以来一直持有 DEFAULT_ADMIN_ROLE 权限的管理员 EOA 地址，向恶意合约授予 OperationalTreasury 管理员权限，并通过 setBenchmark()、withdraw() 等函数提走资金。事件再次警示协议对长期中心化管理员权限的过度依赖风险。 查看原文 → 【宏观与监管】Payward（Kraken 母公司）获 OCC 有条件批准设立美国国家信托银行 Payward 获得美国货币监理署（OCC）的有条件批准，将建立联邦监管下的银行级托管业务。这是美国加密企业获取全国性银行牌照的又一重要进展，或为机构级合规托管市场带来新的竞争格局。 查看原文 →"
-    },
-    {
-      "id": "ai-2026-12-07",
-      "category": "ai",
-      "date": "2026-12-07",
-      "created_at": "2026-12-07 07:55:25",
-      "title": "AI 新模型与工具早报 - 2026-12-07",
-      "items": [
-        {
-          "section": "",
-          "tag": "新模型",
-          "title": "OpenAI 模型宣称证明广义庞加莱猜想，黎曼猜想证明也获形式化验证",
-          "summary": "OpenAI 模型被曝推翻广义庞加莱猜想（七大千禧年难题之一），其证明思路已在 Lean 形式语言中验证通过。同期 Anthropic 研究员 Levent Alpöge 的黎曼猜想形式化证明被 Clay 数学研究所称为\"历史性时刻\"，但强调需人类数学家理解接受后才发放百万美元奖金。适合关注 AI 数学推理前沿进展的读者。",
-          "badge": "",
-          "link": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
-          "link_text": "相关：黎曼证明报道 →"
-        },
-        {
-          "section": "",
-          "tag": "新模型",
-          "title": "Ai2 发布 DR Tulu 2 研究智能体：40 亿参数小模型靠 $17.52 仿真环境跑赢大体量对手",
-          "summary": "Ai2 用成本仅 $17.52 的自建\"迷你假互联网\"搜索环境训练研究智能体 DR Tulu 2，仅 40 亿参数就在 10 项测试中的 9 项击败更大的开源对手，仅略逊于体量大 100 倍的 Qwen3.5-397B。证明低成本仿真环境可替代昂贵商业搜索 API 做训练，适合想低成本训练 Agent 的开发者参考。",
-          "badge": "",
-          "link": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
-          "link_text": "查看原文 →"
-        },
-        {
-          "section": "",
-          "tag": "新工具",
-          "title": "MSRA 全新开源 Agent 框架：一个 bash 跑赢御三家官方 Harness",
-          "summary": "微软亚洲研究院开源了一个极简 Agent 框架，核心思路是只给模型一个 bash 工具，实测性能超越 OpenAI/Anthropic/Google 三家的官方 Agent Harness。适合构建编码/执行类 Agent 的开发者，印证了\"简单的工具接口反而是苦涩的教训\"这一行业经验。",
-          "badge": "",
-          "link": "https://www.qbitai.com/2026/12/515599.html",
-          "link_text": "查看原文 →"
-        },
-        {
-          "section": "",
-          "tag": "新工具",
-          "title": "Datasette 连发两弹：Agent 数据分析助手 + Apps 沙箱应用框架",
-          "summary": "Simon Willison 的 Datasette Advent 系列连发两个新功能：Datasette Agent 是内嵌的 AI 助手，可对话式分析探索 SQLite 数据库；Datasette Apps 则允许在沙箱中运行自定义 HTML+JS 应用并受控查询附带数据库。适合数据分析师和想在本地数据上快速搭建小工具的用户。",
-          "badge": "",
-          "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
-          "link_text": "Datasette Apps →"
-        },
-        {
-          "section": "",
-          "tag": "实测",
-          "title": "Pangram CEO 自曝：AI 检测器在\"人机混合写作\"场景准确率仅 65%",
-          "summary": "AI 检测工具 Pangram 的 CEO Max Spero 亲自承认人们对该工具过度信任：在公司自测中，针对最常见的\"人机混合写作\"，分类正确率仅 65%。提醒教育、出版等依赖 AI 检测的场景需谨慎使用，误判风险真实存在。",
-          "badge": "",
-          "link": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
-          "link_text": "查看原文 →"
-        }
-      ],
-      "html": "",
-      "plain_text": "【新模型】OpenAI 模型宣称证明广义庞加莱猜想，黎曼猜想证明也获形式化验证 OpenAI 模型被曝推翻广义庞加莱猜想（七大千禧年难题之一），其证明思路已在 Lean 形式语言中验证通过。同期 Anthropic 研究员 Levent Alpöge 的黎曼猜想形式化证明被 Clay 数学研究所称为\"历史性时刻\"，但强调需人类数学家理解接受后才发放百万美元奖金。适合关注 AI 数学推理前沿进展的读者。 查看原文 → 相关：黎曼证明报道 → 【新模型】Ai2 发布 DR Tulu 2 研究智能体：40 亿参数小模型靠 $17.52 仿真环境跑赢大体量对手 Ai2 用成本仅 $17.52 的自建\"迷你假互联网\"搜索环境训练研究智能体 DR Tulu 2，仅 40 亿参数就在 10 项测试中的 9 项击败更大的开源对手，仅略逊于体量大 100 倍的 Qwen3.5-397B。证明低成本仿真环境可替代昂贵商业搜索 API 做训练，适合想低成本训练 Agent 的开发者参考。 查看原文 → 【新工具】MSRA 全新开源 Agent 框架：一个 bash 跑赢御三家官方 Harness 微软亚洲研究院开源了一个极简 Agent 框架，核心思路是只给模型一个 bash 工具，实测性能超越 OpenAI/Anthropic/Google 三家的官方 Agent Harness。适合构建编码/执行类 Agent 的开发者，印证了\"简单的工具接口反而是苦涩的教训\"这一行业经验。 查看原文 → 【新工具】Datasette 连发两弹：Agent 数据分析助手 + Apps 沙箱应用框架 Simon Willison 的 Datasette Advent 系列连发两个新功能：Datasette Agent 是内嵌的 AI 助手，可对话式分析探索 SQLite 数据库；Datasette Apps 则允许在沙箱中运行自定义 HTML+JS 应用并受控查询附带数据库。适合数据分析师和想在本地数据上快速搭建小工具的用户。 查看原文 → Datasette Apps → 【实测】Pangram CEO 自曝：AI 检测器在\"人机混合写作\"场景准确率仅 65% AI 检测工具 Pangram 的 CEO Max Spero 亲自承认人们对该工具过度信任：在公司自测中，针对最常见的\"人机混合写作\"，分类正确率仅 65%。提醒教育、出版等依赖 AI 检测的场景需谨慎使用，误判风险真实存在。 查看原文 →"
     },
     {
       "id": "movie-2026-12-06",
