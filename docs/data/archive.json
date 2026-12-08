@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-08 08:41:11",
+  "updated_at": "2026-12-08 16:44:23",
   "entries": [
+    {
+      "id": "ai-2026-12-08",
+      "category": "ai",
+      "date": "2026-12-08",
+      "created_at": "2026-12-08 16:44:23",
+      "title": "AI 新模型与工具早报 - 2026-12-08",
+      "items": [
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "阿里视频合并首作 HappyWan 发布，实测准 SOTA",
+          "summary": "阿里视频模型合并后的首个作品，45 秒直出、支持 70 个全模态参考输入，实测表现接近 SOTA 水平。适合多模态素材驱动的视频生成场景，创意内容生产者可重点关注。",
+          "badge": "",
+          "link": "https://www.qbitai.com/2026/12/515917.html",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "Cohere 开源 Transcribe 2 语音识别模型，登顶开放权重基准",
+          "summary": "含全尺寸与 Nano 两个版本，均采用 Apache 2.0 许可，在开放权重 ASR 基准中排名第一。已有开发者基于其搭建实时转写 Web 应用，适合需要私有化部署语音转文字的场景。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+          "link_text": "实测应用 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "MiniMax M4 持续发力，KV Cache 成本狂降 99.4%",
+          "summary": "MiniMax 在推理优化上取得重大进展，KV Cache 成本降低 99.4%，大幅压低长上下文推理成本。对部署大模型 API 或自建推理服务的团队有直接成本收益。",
+          "badge": "",
+          "link": "https://www.qbitai.com/2026/12/515883.html",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "OmAI 发布端侧原生多模态决策模型 VLX-Decide",
+          "summary": "面向物理 AI 的端侧通用\"大脑底座\"，主打在设备端完成多模态感知与决策闭环。适合机器人、智能硬件等对低延迟和本地化推理有要求的场景。",
+          "badge": "",
+          "link": "https://www.qbitai.com/2026/12/515914.html",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "蚂蚁链开源零知识证明虚拟机 zkDTVM，单卡实时证明",
+          "summary": "蚂蚁数科自主研发的 ZK 虚拟机正式开源，一张显卡即可实现实时证明。适合区块链、隐私计算等需要高效零知识证明的开发者与团队。",
+          "badge": "",
+          "link": "https://www.qbitai.com/2026/12/515845.html",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "Simon Willison 演示 LLM CLI 工具：支持推理模式与 Datasette 集成",
+          "summary": "开源命令行工具 LLM 新增 reasoning 模型支持、OpenAI 端点接入，并与 Datasette 数据分析生态打通。适合开发者直接在终端调用各家模型做数据处理与自动化任务。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/7/llm/",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【新模型】阿里视频合并首作 HappyWan 发布，实测准 SOTA 阿里视频模型合并后的首个作品，45 秒直出、支持 70 个全模态参考输入，实测表现接近 SOTA 水平。适合多模态素材驱动的视频生成场景，创意内容生产者可重点关注。 查看原文 → 【新模型】Cohere 开源 Transcribe 2 语音识别模型，登顶开放权重基准 含全尺寸与 Nano 两个版本，均采用 Apache 2.0 许可，在开放权重 ASR 基准中排名第一。已有开发者基于其搭建实时转写 Web 应用，适合需要私有化部署语音转文字的场景。 查看原文 → ｜ 实测应用 → 【新模型】MiniMax M4 持续发力，KV Cache 成本狂降 99.4% MiniMax 在推理优化上取得重大进展，KV Cache 成本降低 99.4%，大幅压低长上下文推理成本。对部署大模型 API 或自建推理服务的团队有直接成本收益。 查看原文 → 【新模型】OmAI 发布端侧原生多模态决策模型 VLX-Decide 面向物理 AI 的端侧通用\"大脑底座\"，主打在设备端完成多模态感知与决策闭环。适合机器人、智能硬件等对低延迟和本地化推理有要求的场景。 查看原文 → 【新工具】蚂蚁链开源零知识证明虚拟机 zkDTVM，单卡实时证明 蚂蚁数科自主研发的 ZK 虚拟机正式开源，一张显卡即可实现实时证明。适合区块链、隐私计算等需要高效零知识证明的开发者与团队。 查看原文 → 【新工具】Simon Willison 演示 LLM CLI 工具：支持推理模式与 Datasette 集成 开源命令行工具 LLM 新增 reasoning 模型支持、OpenAI 端点接入，并与 Datasette 数据分析生态打通。适合开发者直接在终端调用各家模型做数据处理与自动化任务。 查看原文 →"
+    },
     {
       "id": "movie-2026-12-08",
       "category": "movie",
