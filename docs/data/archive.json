@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-08 16:44:23",
+  "updated_at": "2026-12-08 19:44:41",
   "entries": [
+    {
+      "id": "crypto-2026-12-08",
+      "category": "crypto",
+      "date": "2026-12-08",
+      "created_at": "2026-12-08 19:44:41",
+      "title": "区块链重要新闻每日早报 - 2026-12-08",
+      "items": [
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "比特币十位核心开发者发布抗量子升级高层设计，进入 BIP 草案阶段",
+          "summary": "以 Pieter Wuille、Gregory Maxwell 等为代表的十位比特币核心开发者与密码学家在 Delving Bitcoin 联合发布密码学升级高层设计，围绕 SHRINCS 签名方案构建，可选 P-521 椭圆曲线，并引入\"tripwire\"机制在相关曲线被攻破时自动禁用受影响签名方案。方案不冻结中本聪老币、不推倒重来，已进入 BIP 草案与代码编写阶段，BlackRock、Coinbase、Strategy 等巨头表态支持。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Anthropic 与 OpenAI 联合发现椭圆曲线密码学\"严重\"弱点，行业进入量子安全战备状态",
+          "summary": "据《纽约时报》报道，两家 AI 公司利用 AI 辅助研究发现了弱化版椭圆曲线密码学的可利用缺陷，且无需量子计算机即可攻击，严重程度与波及曲线范围仍在评估中。叠加 NSA 要求加速向后量子密码迁移、Cloudflare CEO 发出警示，以太坊与 Solana 生态（StarkWare 已在主网演示后量子账户）均加速布局，行业正形成加速推进后量子迁移的共识。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "美比特币现货 ETF 结束净流出，单日净流入 2.14 亿美元，市场静待美联储决议",
+          "summary": "美国现货比特币 ETF 周一净流入 2.14 亿美元，为上周三以来首次转正，其中富达 FBTC 净流入 3.404 亿美元，抵消了贝莱德 IBIT 的 1.196 亿美元净流出。BTC 现报约 4.79 万美元，距上周低点 4.08 万美元有所回升，但 12 月以来 ETF 仍累计净流出约 12 亿美元；期货未平仓合约降至 926 亿美元，市场情绪仍谨慎，焦点转向本周美联储年内最后一次利率决议与美国 CPI。",
+          "badge": "",
+          "link": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Tempo 联合 Coinbase、Stripe、Uniswap 成立\"后量子就绪小组\"，目标 2027 年 Q1 完成迁移",
+          "summary": "由 Stripe、Coinbase、Uniswap 等头部机构组成的后量子安全联盟将统一行业标准，计划在 2027 年第一季度前完成 Tempo 底层基础设施的后量子迁移。这是继 NSA 表态后，主流支付与交易机构首次以联盟形式推进密码学升级，标志后量子安全从研究议题转向工程落地。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "星展银行（DBS）推出 1 克起投的代币化实物黄金，为新加坡首家",
+          "summary": "新加坡最大银行 DBS 联合 POSB 推出 Physical Gold Token，每枚代币由存于 DBS 金库的 1 克实物黄金支撑，客户可通过 digibank App 直接交易。传统银行将 RWA 代币化产品向零售端开放，是代币化资产迈向大众化的重要一步。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "ApeChain 遭 990 万美元攻击后计划重启；Ionic Digital 清仓 BTC 转型 AI 数据中心",
+          "summary": "Yuga Labs 旗下 ApeChain 在遭遇 990 万美元漏洞攻击一周后宣布计划重启，补丁已通过初步测试并进入外部安全审查。另据 The Block，上市挖矿公司 Ionic Digital 以均价 58,446 美元出售全部比特币储备套现 1.75 亿美元，全面转向 AI 数据中心业务——BTC 财库公司在市场低迷期的战略分化（Strategy 增持 500 枚 vs 清仓转型）正持续扩大。",
+          "badge": "",
+          "link": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【生态与技术】比特币十位核心开发者发布抗量子升级高层设计，进入 BIP 草案阶段 以 Pieter Wuille、Gregory Maxwell 等为代表的十位比特币核心开发者与密码学家在 Delving Bitcoin 联合发布密码学升级高层设计，围绕 SHRINCS 签名方案构建，可选 P-521 椭圆曲线，并引入\"tripwire\"机制在相关曲线被攻破时自动禁用受影响签名方案。方案不冻结中本聪老币、不推倒重来，已进入 BIP 草案与代码编写阶段，BlackRock、Coinbase、Strategy 等巨头表态支持。 查看原文 → 【行业大事件】Anthropic 与 OpenAI 联合发现椭圆曲线密码学\"严重\"弱点，行业进入量子安全战备状态 据《纽约时报》报道，两家 AI 公司利用 AI 辅助研究发现了弱化版椭圆曲线密码学的可利用缺陷，且无需量子计算机即可攻击，严重程度与波及曲线范围仍在评估中。叠加 NSA 要求加速向后量子密码迁移、Cloudflare CEO 发出警示，以太坊与 Solana 生态（StarkWare 已在主网演示后量子账户）均加速布局，行业正形成加速推进后量子迁移的共识。 查看原文 → 【宏观与监管】美比特币现货 ETF 结束净流出，单日净流入 2.14 亿美元，市场静待美联储决议 美国现货比特币 ETF 周一净流入 2.14 亿美元，为上周三以来首次转正，其中富达 FBTC 净流入 3.404 亿美元，抵消了贝莱德 IBIT 的 1.196 亿美元净流出。BTC 现报约 4.79 万美元，距上周低点 4.08 万美元有所回升，但 12 月以来 ETF 仍累计净流出约 12 亿美元；期货未平仓合约降至 926 亿美元，市场情绪仍谨慎，焦点转向本周美联储年内最后一次利率决议与美国 CPI。 查看原文 → 【行业大事件】Tempo 联合 Coinbase、Stripe、Uniswap 成立\"后量子就绪小组\"，目标 2027 年 Q1 完成迁移 由 Stripe、Coinbase、Uniswap 等头部机构组成的后量子安全联盟将统一行业标准，计划在 2027 年第一季度前完成 Tempo 底层基础设施的后量子迁移。这是继 NSA 表态后，主流支付与交易机构首次以联盟形式推进密码学升级，标志后量子安全从研究议题转向工程落地。 查看原文 → 【生态与技术】星展银行（DBS）推出 1 克起投的代币化实物黄金，为新加坡首家 新加坡最大银行 DBS 联合 POSB 推出 Physical Gold Token，每枚代币由存于 DBS 金库的 1 克实物黄金支撑，客户可通过 digibank App 直接交易。传统银行将 RWA 代币化产品向零售端开放，是代币化资产迈向大众化的重要一步。 查看原文 → 【行业大事件】ApeChain 遭 990 万美元攻击后计划重启；Ionic Digital 清仓 BTC 转型 AI 数据中心 Yuga Labs 旗下 ApeChain 在遭遇 990 万美元漏洞攻击一周后宣布计划重启，补丁已通过初步测试并进入外部安全审查。另据 The Block，上市挖矿公司 Ionic Digital 以均价 58,446 美元出售全部比特币储备套现 1.75 亿美元，全面转向 AI 数据中心业务——BTC 财库公司在市场低迷期的战略分化（Strategy 增持 500 枚 vs 清仓转型）正持续扩大。 查看原文 →"
+    },
     {
       "id": "ai-2026-12-08",
       "category": "ai",
