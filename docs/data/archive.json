@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-09 06:31:56",
+  "updated_at": "2026-12-09 16:05:09",
   "entries": [
+    {
+      "id": "ai-2026-12-09",
+      "category": "ai",
+      "date": "2026-12-09",
+      "created_at": "2026-12-09 16:05:09",
+      "title": "AI 新模型与工具早报 - 2026-12-09",
+      "items": [
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "Google 发布图像模型 Nano Banana 3，挑战 Photoshop",
+          "summary": "支持将成品图像拆分为最多 6 个独立图层，可导出可编辑 SVG 文件，原生支持透明通道与最高 8K 分辨率。已在 Google 全系服务及 Adobe 相关产品中推送，适合需要分层精修的设计工作流。",
+          "badge": "",
+          "link": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "阿里千问创作上线新一代视频生成模型 HappyWan",
+          "summary": "HappyWan 为阿里最新视频生成大模型，已在千问创作平台首发上线，首次生成限时免费。适合需要快速产出视频内容的创作者尝鲜体验。",
+          "badge": "",
+          "link": "https://www.qbitai.com/2026/12/516091.html",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "Datasette 发布 1.0a48：表格过滤、API 密钥管理大幅增强",
+          "summary": "本次 alpha 版带来新的表格过滤表单（支持外键与常用值的自动补全搜索）、改进的受限 API Token 创建界面，以及配套的 JSON API 视频讲解。适合用 SQLite 发布和探索数据的开发者。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/9/datasette/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "dbshare.town：基于 AT Protocol 分享 SQLite 数据库",
+          "summary": "Alex Garcia 推出的新平台，利用 Bluesky 的 AT Protocol（PDS 个人数据服务器）托管 SQLite 数据库文件并公开分享。将去中心化协议从社交内容扩展到了数据共享场景，适合想跨平台发布小型数据集的用户。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "Earshot：完全本地化的浏览器端语音转文字",
+          "summary": "作者此前用 Cohere Transcript 2 Nano 在 Mac 上实现实时转写，但 933MB 的模型难以在浏览器 WebAssembly 中运行；Earshot 方案让语音识别全程留在设备端、可直接在浏览器使用。适合对隐私敏感的实时转写场景。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/8/earshot/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "实测",
+          "title": "Anthropic 发布 AI Agent 生产落地实战指南",
+          "summary": "基于大量客户实践总结，核心观点：原型搭建只需几天，真正成本在系统权限、安全审查与审批流程。提出五阶段落地方法论，并建议先评估简单代码能否胜任、再考虑上 Agent。适合正在规划 Agent 项目落地的工程团队。",
+          "badge": "",
+          "link": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【新模型】Google 发布图像模型 Nano Banana 3，挑战 Photoshop 支持将成品图像拆分为最多 6 个独立图层，可导出可编辑 SVG 文件，原生支持透明通道与最高 8K 分辨率。已在 Google 全系服务及 Adobe 相关产品中推送，适合需要分层精修的设计工作流。 查看原文 → 【新模型】阿里千问创作上线新一代视频生成模型 HappyWan HappyWan 为阿里最新视频生成大模型，已在千问创作平台首发上线，首次生成限时免费。适合需要快速产出视频内容的创作者尝鲜体验。 查看原文 → 【新工具】Datasette 发布 1.0a48：表格过滤、API 密钥管理大幅增强 本次 alpha 版带来新的表格过滤表单（支持外键与常用值的自动补全搜索）、改进的受限 API Token 创建界面，以及配套的 JSON API 视频讲解。适合用 SQLite 发布和探索数据的开发者。 查看原文 → 【新工具】dbshare.town：基于 AT Protocol 分享 SQLite 数据库 Alex Garcia 推出的新平台，利用 Bluesky 的 AT Protocol（PDS 个人数据服务器）托管 SQLite 数据库文件并公开分享。将去中心化协议从社交内容扩展到了数据共享场景，适合想跨平台发布小型数据集的用户。 查看原文 → 【新工具】Earshot：完全本地化的浏览器端语音转文字 作者此前用 Cohere Transcript 2 Nano 在 Mac 上实现实时转写，但 933MB 的模型难以在浏览器 WebAssembly 中运行；Earshot 方案让语音识别全程留在设备端、可直接在浏览器使用。适合对隐私敏感的实时转写场景。 查看原文 → 【实测】Anthropic 发布 AI Agent 生产落地实战指南 基于大量客户实践总结，核心观点：原型搭建只需几天，真正成本在系统权限、安全审查与审批流程。提出五阶段落地方法论，并建议先评估简单代码能否胜任、再考虑上 Agent。适合正在规划 Agent 项目落地的工程团队。 查看原文 →"
+    },
     {
       "id": "movie-2026-12-09",
       "category": "movie",
