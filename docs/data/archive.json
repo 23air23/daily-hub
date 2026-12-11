@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-11 20:25:12",
+  "updated_at": "2026-12-12 00:12:38",
   "entries": [
+    {
+      "id": "crypto-2026-12-12",
+      "category": "crypto",
+      "date": "2026-12-12",
+      "created_at": "2026-12-12 00:12:38",
+      "title": "区块链重要新闻每日早报 - 2026-12-12",
+      "items": [
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "FDIC 董事会通过 GENIUS 法案支付稳定币最终规则",
+          "summary": "FDIC 董事会批准了落实 GENIUS 法案的稳定币最终规则，强制要求 1:1 储备 backing、两天赎回窗口，并对稳定币储备实施企业存款保险待遇。这标志着美国稳定币监管框架从立法走向落地执行，对合规发行方是重大利好。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "华盛顿州法官裁定 Coinbase 质押服务不构成证券，三年半诉讼落幕",
+          "summary": "华盛顿州法官撤销了对 Coinbase 约 400 万美元的拟议罚款，裁定其质押服务不属于证券发行，终结了长达 3.5 年的法律 battle。该判决为美国质押业务的合规地位再添重要判例，或影响其他州对质押监管的态度。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Ledger 确认旧版 Bitcoin App 存在 Taproot 私钥泄露漏洞，紧急呼吁迁移资金",
+          "summary": "Ledger 证实低于 2.6.0 版本的 Bitcoin App 在特定条件下可能泄露 Taproot 私钥，已有用户地址资金被盗，Galaxy 估算敞口约 1,211 枚 BTC。官方敦促受影响用户今日立即更新设备并转移资金，漏洞已于 11 月补丁修复但未充分披露。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "美联储鹰派加息叠加美元走强，BTC 跌破 4.6 万美元，Q4 多头清算近 100 亿美元",
+          "summary": "美联储鹰派点阵图与 AI 基建融资担忧引发全球风险资产抛售，道指单日暴跌 1,586 点，比特币跌破 46,000 美元，CoinShares 认为量子恐慌加深了跌势。TD Cowen 将 2027 年底 BTC 预测下调至约 10.4 万美元，Q4 多头清算额已接近 100 亿美元。",
+          "badge": "",
+          "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "抗量子竞赛全面加速：Zcash 测试网启用量子安全签名，以太坊提出 pq-orbit 过渡方案",
+          "summary": "Zcash 在测试网激活 NU8 升级的哈希签名 Bonsai 地址并冻结旧 Sapling 池新存款；以太坊研究者提出 pq-orbit 方案，拟保留 Gasper 共识分阶段引入 leanXMSS 抗量子签名；Bittensor 主网升级已支持现有钱包切换抗量子密钥且无需转移 TAO，Coinbase 亦披露其抗量子计划。量子威胁正成为 2027 年前主流公链路线图的最高优先级议题。",
+          "badge": "",
+          "link": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "尼日利亚 SEC 首批完全注册交易所出炉，美国多地加强对加密 ATM 的打击",
+          "summary": "Blockchain.com 与 Luno、Quidax 成为尼日利亚 SEC 首批获得完整注册的加密交易所，非洲最大市场的合规化进程迈出关键一步。同期巴尔的摩市起诉 Bitstop 与 Express BTM 两家比特币 ATM 公司未能阻止诈骗，城市与州层面的加密取款机整治潮正在蔓延。",
+          "badge": "",
+          "link": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【宏观与监管】FDIC 董事会通过 GENIUS 法案支付稳定币最终规则 FDIC 董事会批准了落实 GENIUS 法案的稳定币最终规则，强制要求 1:1 储备 backing、两天赎回窗口，并对稳定币储备实施企业存款保险待遇。这标志着美国稳定币监管框架从立法走向落地执行，对合规发行方是重大利好。 查看原文 → 【宏观与监管】华盛顿州法官裁定 Coinbase 质押服务不构成证券，三年半诉讼落幕 华盛顿州法官撤销了对 Coinbase 约 400 万美元的拟议罚款，裁定其质押服务不属于证券发行，终结了长达 3.5 年的法律 battle。该判决为美国质押业务的合规地位再添重要判例，或影响其他州对质押监管的态度。 查看原文 → 【行业大事件】Ledger 确认旧版 Bitcoin App 存在 Taproot 私钥泄露漏洞，紧急呼吁迁移资金 Ledger 证实低于 2.6.0 版本的 Bitcoin App 在特定条件下可能泄露 Taproot 私钥，已有用户地址资金被盗，Galaxy 估算敞口约 1,211 枚 BTC。官方敦促受影响用户今日立即更新设备并转移资金，漏洞已于 11 月补丁修复但未充分披露。 查看原文 → 【宏观与监管】美联储鹰派加息叠加美元走强，BTC 跌破 4.6 万美元，Q4 多头清算近 100 亿美元 美联储鹰派点阵图与 AI 基建融资担忧引发全球风险资产抛售，道指单日暴跌 1,586 点，比特币跌破 46,000 美元，CoinShares 认为量子恐慌加深了跌势。TD Cowen 将 2027 年底 BTC 预测下调至约 10.4 万美元，Q4 多头清算额已接近 100 亿美元。 查看原文 → 【生态与技术】抗量子竞赛全面加速：Zcash 测试网启用量子安全签名，以太坊提出 pq-orbit 过渡方案 Zcash 在测试网激活 NU8 升级的哈希签名 Bonsai 地址并冻结旧 Sapling 池新存款；以太坊研究者提出 pq-orbit 方案，拟保留 Gasper 共识分阶段引入 leanXMSS 抗量子签名；Bittensor 主网升级已支持现有钱包切换抗量子密钥且无需转移 TAO，Coinbase 亦披露其抗量子计划。量子威胁正成为 2027 年前主流公链路线图的最高优先级议题。 查看原文 → 【宏观与监管】尼日利亚 SEC 首批完全注册交易所出炉，美国多地加强对加密 ATM 的打击 Blockchain.com 与 Luno、Quidax 成为尼日利亚 SEC 首批获得完整注册的加密交易所，非洲最大市场的合规化进程迈出关键一步。同期巴尔的摩市起诉 Bitstop 与 Express BTM 两家比特币 ATM 公司未能阻止诈骗，城市与州层面的加密取款机整治潮正在蔓延。 查看原文 →"
+    },
     {
       "id": "ai-2026-12-11",
       "category": "ai",
