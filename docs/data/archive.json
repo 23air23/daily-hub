@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-11 12:35:36",
+  "updated_at": "2026-12-11 20:25:12",
   "entries": [
+    {
+      "id": "ai-2026-12-11",
+      "category": "ai",
+      "date": "2026-12-11",
+      "created_at": "2026-12-11 20:25:12",
+      "title": "AI 新模型与工具早报 - 2026-12-11",
+      "items": [
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "Black Forest Labs 发布 Flung 8B：首个用 Flux 扩散技术构建的语言模型",
+          "summary": "区别于逐词生成，该模型像图像生成器一样从噪声中“塑形”文本，单次最多产出 6.5 个 token，且质量损失低于同类的扩散式语言模型。适合关注新范式的开发者与研究者实测。",
+          "badge": "",
+          "link": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "Google 发布 Gemini Transcribe 1 / Transcribe Live 1，更快更准且降价 36%",
+          "summary": "两款语音识别模型相比前代速度更快、错误率更低，价格最高便宜 36%；Live 流式版在 Artificial Analysis 流式基准上排第三。适合做语音转写、实时字幕和会议记录类应用。",
+          "badge": "",
+          "link": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "Swiss 创业公司 Weight Space Labs 发布 Theta：用 5 万个神经网络的权重训练而成",
+          "summary": "Theta 直接在模型权重空间上训练，可将模型体积减半、重建模型，并让新网络训练速度提升近 3 倍。长期目标是减少对传统训练方式的依赖，属于值得关注的新方向。",
+          "badge": "",
+          "link": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "Anthropic 的 Claude Duet 正式在 150+ 国家上线，取消候补名单",
+          "summary": "这款主动式 AI 工作代理基于 Claude Opus 5.5，自带云端浏览器，支持超过 15,000 个集成连接。适合想让 AI 自主执行多步骤工作任务的用户，欧洲经济区等地区可能仍有功能限制。",
+          "badge": "",
+          "link": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "sqlite-utils 4.3：CLI 直接创建和管理数据库迁移",
+          "summary": "新版本把 7 月引入的迁移功能扩展到命令行，可通过 CLI 创建表、生成和更新迁移文件，让 SQLite 的 schema 变更可重复执行。适合数据工程和轻量后端开发场景。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "实测/安全提醒",
+          "title": "orjson 被曝未修复的严重漏洞，处理不可信 JSON 需警惕",
+          "summary": "Trail of Bits 在流行的 Python/C JSON 库 orjson 中发现严重漏洞，但维护者迟迟未发布修复版本。若用它解析来自不可信来源的 JSON（非常常见的用法），建议评估替代方案或临时防护措施。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【新模型】Black Forest Labs 发布 Flung 8B：首个用 Flux 扩散技术构建的语言模型 区别于逐词生成，该模型像图像生成器一样从噪声中“塑形”文本，单次最多产出 6.5 个 token，且质量损失低于同类的扩散式语言模型。适合关注新范式的开发者与研究者实测。 查看原文 → 【新模型】Google 发布 Gemini Transcribe 1 / Transcribe Live 1，更快更准且降价 36% 两款语音识别模型相比前代速度更快、错误率更低，价格最高便宜 36%；Live 流式版在 Artificial Analysis 流式基准上排第三。适合做语音转写、实时字幕和会议记录类应用。 查看原文 → 【新模型】Swiss 创业公司 Weight Space Labs 发布 Theta：用 5 万个神经网络的权重训练而成 Theta 直接在模型权重空间上训练，可将模型体积减半、重建模型，并让新网络训练速度提升近 3 倍。长期目标是减少对传统训练方式的依赖，属于值得关注的新方向。 查看原文 → 【新工具】Anthropic 的 Claude Duet 正式在 150+ 国家上线，取消候补名单 这款主动式 AI 工作代理基于 Claude Opus 5.5，自带云端浏览器，支持超过 15,000 个集成连接。适合想让 AI 自主执行多步骤工作任务的用户，欧洲经济区等地区可能仍有功能限制。 查看原文 → 【新工具】sqlite-utils 4.3：CLI 直接创建和管理数据库迁移 新版本把 7 月引入的迁移功能扩展到命令行，可通过 CLI 创建表、生成和更新迁移文件，让 SQLite 的 schema 变更可重复执行。适合数据工程和轻量后端开发场景。 查看原文 → 【实测/安全提醒】orjson 被曝未修复的严重漏洞，处理不可信 JSON 需警惕 Trail of Bits 在流行的 Python/C JSON 库 orjson 中发现严重漏洞，但维护者迟迟未发布修复版本。若用它解析来自不可信来源的 JSON（非常常见的用法），建议评估替代方案或临时防护措施。 查看原文 →"
+    },
     {
       "id": "movie-2026-12-11",
       "category": "movie",
