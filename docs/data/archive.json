@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-12 00:12:38",
+  "updated_at": "2026-12-12 12:25:38",
   "entries": [
+    {
+      "id": "movie-2026-12-12",
+      "category": "movie",
+      "date": "2026-12-12",
+      "created_at": "2026-12-12 12:25:38",
+      "title": "海外影视流媒体 & 蓝光每日推送 - 2026-12-12",
+      "items": [
+        {
+          "section": "🎬 海外流媒体 & 蓝光新上线",
+          "tag": "流媒体上线",
+          "title": "我演洛奇（I Play Rocky）",
+          "summary": "Amazon MGM Studios 确认传记片《I Play Rocky》将于 2026 年 12 月 15 日登陆 PVOD 数字平台，4K/蓝光/DVD 实体版随后发行。影片讲述青年史泰龙坚持自编自演《洛奇》的幕后故事，对影迷和励志片爱好者颇有吸引力。",
+          "badge": "",
+          "link": "https://whentostream.com/amazon-mgm-studios-confirms-i-play-rocky-digital-release-date-sets-4k-blu-ray-dvd-launch/",
+          "link_text": "查看发行详情 →"
+        },
+        {
+          "section": "🎬 海外流媒体 & 蓝光新上线",
+          "tag": "流媒体上线",
+          "title": "最后一击（One Last Shot）",
+          "summary": "动作惊悚片《One Last Shot》将于 2026 年 12 月 22 日在 Netflix 开启 SVOD 首播。由 James Nunn 执导，此前已上线数字平台，喜欢紧张刺激的动作题材的观众可以关注这部流媒体新宠。",
+          "badge": "",
+          "link": "https://whentostream.com/action-thriller-one-last-shot-sets-netflix-streaming-premiere-date/",
+          "link_text": "查看发行详情 →"
+        },
+        {
+          "section": "⭐ 海外热门电影 & 剧集（豆瓣 ≥ 6.5）",
+          "tag": "海外剧集",
+          "title": "槲寄生谋杀案 第三季",
+          "summary": "轻松诙谐的美式轻喜剧悬疑探案剧，新的一季延续小岛小镇上的连环谜案。适合喜欢温馨幽默氛围、想看侦探搭档斗嘴破案的观众，作为冬日暖心下饭剧再合适不过。",
+          "badge": "豆瓣 7.7",
+          "link": "https://movie.douban.com/subject/38351748/",
+          "link_text": "查看豆瓣详情 →"
+        },
+        {
+          "section": "⭐ 海外热门电影 & 剧集（豆瓣 ≥ 6.5）",
+          "tag": "海外剧集",
+          "title": "代考风暴",
+          "summary": "聚焦教育竞争与青少年压力的韩剧，围绕一场代考风波展开紧张又不失现实关怀的故事。适合关注教育议题、喜欢节奏紧凑的社会派剧情向韩剧的观众。",
+          "badge": "豆瓣 7.6",
+          "link": "https://movie.douban.com/subject/37441663/",
+          "link_text": "查看豆瓣详情 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "🎬 海外流媒体 & 蓝光新上线 【流媒体上线】我演洛奇（I Play Rocky） Amazon MGM Studios 确认传记片《I Play Rocky》将于 2026 年 12 月 15 日登陆 PVOD 数字平台，4K/蓝光/DVD 实体版随后发行。影片讲述青年史泰龙坚持自编自演《洛奇》的幕后故事，对影迷和励志片爱好者颇有吸引力。 查看发行详情 → 【流媒体上线】最后一击（One Last Shot） 动作惊悚片《One Last Shot》将于 2026 年 12 月 22 日在 Netflix 开启 SVOD 首播。由 James Nunn 执导，此前已上线数字平台，喜欢紧张刺激的动作题材的观众可以关注这部流媒体新宠。 查看发行详情 → ⭐ 海外热门电影 & 剧集（豆瓣 ≥ 6.5） 【海外剧集】槲寄生谋杀案 第三季 豆瓣 7.7 轻松诙谐的美式轻喜剧悬疑探案剧，新的一季延续小岛小镇上的连环谜案。适合喜欢温馨幽默氛围、想看侦探搭档斗嘴破案的观众，作为冬日暖心下饭剧再合适不过。 查看豆瓣详情 → 【海外剧集】代考风暴 豆瓣 7.6 聚焦教育竞争与青少年压力的韩剧，围绕一场代考风波展开紧张又不失现实关怀的故事。适合关注教育议题、喜欢节奏紧凑的社会派剧情向韩剧的观众。 查看豆瓣详情 →"
+    },
     {
       "id": "crypto-2026-12-12",
       "category": "crypto",
