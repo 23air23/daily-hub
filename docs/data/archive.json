@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-12 20:34:34",
+  "updated_at": "2026-12-12 23:28:54",
   "entries": [
+    {
+      "id": "crypto-2026-12-12",
+      "category": "crypto",
+      "date": "2026-12-12",
+      "created_at": "2026-12-12 23:28:54",
+      "title": "区块链重要新闻每日早报 - 2026-12-12",
+      "items": [
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Claude 协助发现 Zcash 隐私池四年关键漏洞，可无限伪造 ZEC",
+          "summary": "Anthropic 的 Claude 模型协助安全研究员 Taylor Hornby 发现 Zcash 隐私组件 Orchard 存在一个潜伏四年的零知识证明数学缺陷，可在隐私池内无限伪造 ZEC，并于私有测试环境完成验证。开发者已在数日内完成修复。该事件凸显 AI 正深度介入密码学安全审计，但同样可能被攻击者优先利用，行业攻防格局正在改变。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/newsflash/546160",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Ledger 确认比特币 App 私钥漏洞，波及范围扩大至 7 款应用",
+          "summary": "Ledger 确认其比特币应用存在 Taproot 相关私钥漏洞，随后排查发现 Kaspa、Qtum 等另有 7 款应用受同一漏洞影响，已陆续推送安全更新。持有相关资产的硬件钱包用户应尽快升级固件并按官方指引迁移，切勿轻信第三方“紧急迁移”链接，谨防借机钓鱼。",
+          "badge": "",
+          "link": "https://www.cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "CFTC 主席明确不会追究软件开发商责任，并拟提供豁免框架",
+          "summary": "CFTC 主席 Michael Selig 表示，委员会无意追究区块链软件开发商责任，也不会强制其注册为中介机构，将明确区分交易所运营者与纯技术服务主体，并计划为开发者提供监管豁免框架。与此同时，美国众议员 Dina Titus 正推动推翻 CFTC 的预测市场事件合约新规，认为其侵蚀各州对体育博彩的监管权，该框架后续仍存变数。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/newsflash/546146",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "高盛撤回比特币溢价收益 ETF 申请",
+          "summary": "高盛在完成对收益型 ETF 发行商 NEOS Investments 的收购八天后，向 SEC 撤回了已七次延迟的比特币溢价收益 ETF（Bitcoin Premium Income ETF）申请。其新收购的比特币基金面临资产与派息缩水，显示机构正调整加密收益产品的布局策略，而非单纯看淡该赛道。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "后量子密码升温：Tether CEO 称 BTC 将支持后量子签名，欧央行设计“密码敏捷”数字欧元",
+          "summary": "Tether CEO Paolo Ardoino 表示比特币很快会支持后量子密码学升级；欧洲央行也在研究采用“cryptoagility”架构的数字欧元，允许灵活替换密码算法。行业分析指出，目前尚无公开证据表明 BTC/ETH 主流密码体系被实际攻破——比特币仍处提案讨论阶段，以太坊已进入 Devnet 原型测试、目标 2027 年 Q1 主网升级，用户应警惕借“量子焦虑”传播的钓鱼迁移骗局。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/post/5214397",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "比特币矿工收入承压：hashprice 较 2022 熊市低点再跌 63%",
+          "summary": "The Block 数据显示，比特币矿工 hashprice 已较 2022 年熊市低点下跌 63%，矿工收入被大幅挤压。摩根大通上月预警称矿工可能正在出售比特币储备以维持运营，或为转向 AI 基础设施筹资，矿业的抛压与转型动向值得持续关注。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【行业大事件】Claude 协助发现 Zcash 隐私池四年关键漏洞，可无限伪造 ZEC Anthropic 的 Claude 模型协助安全研究员 Taylor Hornby 发现 Zcash 隐私组件 Orchard 存在一个潜伏四年的零知识证明数学缺陷，可在隐私池内无限伪造 ZEC，并于私有测试环境完成验证。开发者已在数日内完成修复。该事件凸显 AI 正深度介入密码学安全审计，但同样可能被攻击者优先利用，行业攻防格局正在改变。 查看原文 → 【行业大事件】Ledger 确认比特币 App 私钥漏洞，波及范围扩大至 7 款应用 Ledger 确认其比特币应用存在 Taproot 相关私钥漏洞，随后排查发现 Kaspa、Qtum 等另有 7 款应用受同一漏洞影响，已陆续推送安全更新。持有相关资产的硬件钱包用户应尽快升级固件并按官方指引迁移，切勿轻信第三方“紧急迁移”链接，谨防借机钓鱼。 查看原文 → 【宏观与监管】CFTC 主席明确不会追究软件开发商责任，并拟提供豁免框架 CFTC 主席 Michael Selig 表示，委员会无意追究区块链软件开发商责任，也不会强制其注册为中介机构，将明确区分交易所运营者与纯技术服务主体，并计划为开发者提供监管豁免框架。与此同时，美国众议员 Dina Titus 正推动推翻 CFTC 的预测市场事件合约新规，认为其侵蚀各州对体育博彩的监管权，该框架后续仍存变数。 查看原文 → 【行业大事件】高盛撤回比特币溢价收益 ETF 申请 高盛在完成对收益型 ETF 发行商 NEOS Investments 的收购八天后，向 SEC 撤回了已七次延迟的比特币溢价收益 ETF（Bitcoin Premium Income ETF）申请。其新收购的比特币基金面临资产与派息缩水，显示机构正调整加密收益产品的布局策略，而非单纯看淡该赛道。 查看原文 → 【生态与技术】后量子密码升温：Tether CEO 称 BTC 将支持后量子签名，欧央行设计“密码敏捷”数字欧元 Tether CEO Paolo Ardoino 表示比特币很快会支持后量子密码学升级；欧洲央行也在研究采用“cryptoagility”架构的数字欧元，允许灵活替换密码算法。行业分析指出，目前尚无公开证据表明 BTC/ETH 主流密码体系被实际攻破——比特币仍处提案讨论阶段，以太坊已进入 Devnet 原型测试、目标 2027 年 Q1 主网升级，用户应警惕借“量子焦虑”传播的钓鱼迁移骗局。 查看原文 → 【生态与技术】比特币矿工收入承压：hashprice 较 2022 熊市低点再跌 63% The Block 数据显示，比特币矿工 hashprice 已较 2022 年熊市低点下跌 63%，矿工收入被大幅挤压。摩根大通上月预警称矿工可能正在出售比特币储备以维持运营，或为转向 AI 基础设施筹资，矿业的抛压与转型动向值得持续关注。 查看原文 →"
+    },
     {
       "id": "ai-2026-12-12",
       "category": "ai",
@@ -112,71 +177,6 @@
       ],
       "html": "",
       "plain_text": "🎬 海外流媒体 & 蓝光新上线 【流媒体上线】我演洛奇（I Play Rocky） Amazon MGM Studios 确认传记片《I Play Rocky》将于 2026 年 12 月 15 日登陆 PVOD 数字平台，4K/蓝光/DVD 实体版随后发行。影片讲述青年史泰龙坚持自编自演《洛奇》的幕后故事，对影迷和励志片爱好者颇有吸引力。 查看发行详情 → 【流媒体上线】最后一击（One Last Shot） 动作惊悚片《One Last Shot》将于 2026 年 12 月 22 日在 Netflix 开启 SVOD 首播。由 James Nunn 执导，此前已上线数字平台，喜欢紧张刺激的动作题材的观众可以关注这部流媒体新宠。 查看发行详情 → ⭐ 海外热门电影 & 剧集（豆瓣 ≥ 6.5） 【海外剧集】槲寄生谋杀案 第三季 豆瓣 7.7 轻松诙谐的美式轻喜剧悬疑探案剧，新的一季延续小岛小镇上的连环谜案。适合喜欢温馨幽默氛围、想看侦探搭档斗嘴破案的观众，作为冬日暖心下饭剧再合适不过。 查看豆瓣详情 → 【海外剧集】代考风暴 豆瓣 7.6 聚焦教育竞争与青少年压力的韩剧，围绕一场代考风波展开紧张又不失现实关怀的故事。适合关注教育议题、喜欢节奏紧凑的社会派剧情向韩剧的观众。 查看豆瓣详情 →"
-    },
-    {
-      "id": "crypto-2026-12-12",
-      "category": "crypto",
-      "date": "2026-12-12",
-      "created_at": "2026-12-12 00:12:38",
-      "title": "区块链重要新闻每日早报 - 2026-12-12",
-      "items": [
-        {
-          "section": "",
-          "tag": "宏观与监管",
-          "title": "FDIC 董事会通过 GENIUS 法案支付稳定币最终规则",
-          "summary": "FDIC 董事会批准了落实 GENIUS 法案的稳定币最终规则，强制要求 1:1 储备 backing、两天赎回窗口，并对稳定币储备实施企业存款保险待遇。这标志着美国稳定币监管框架从立法走向落地执行，对合规发行方是重大利好。",
-          "badge": "",
-          "link": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
-          "link_text": "查看原文 →"
-        },
-        {
-          "section": "",
-          "tag": "宏观与监管",
-          "title": "华盛顿州法官裁定 Coinbase 质押服务不构成证券，三年半诉讼落幕",
-          "summary": "华盛顿州法官撤销了对 Coinbase 约 400 万美元的拟议罚款，裁定其质押服务不属于证券发行，终结了长达 3.5 年的法律 battle。该判决为美国质押业务的合规地位再添重要判例，或影响其他州对质押监管的态度。",
-          "badge": "",
-          "link": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
-          "link_text": "查看原文 →"
-        },
-        {
-          "section": "",
-          "tag": "行业大事件",
-          "title": "Ledger 确认旧版 Bitcoin App 存在 Taproot 私钥泄露漏洞，紧急呼吁迁移资金",
-          "summary": "Ledger 证实低于 2.6.0 版本的 Bitcoin App 在特定条件下可能泄露 Taproot 私钥，已有用户地址资金被盗，Galaxy 估算敞口约 1,211 枚 BTC。官方敦促受影响用户今日立即更新设备并转移资金，漏洞已于 11 月补丁修复但未充分披露。",
-          "badge": "",
-          "link": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
-          "link_text": "查看原文 →"
-        },
-        {
-          "section": "",
-          "tag": "宏观与监管",
-          "title": "美联储鹰派加息叠加美元走强，BTC 跌破 4.6 万美元，Q4 多头清算近 100 亿美元",
-          "summary": "美联储鹰派点阵图与 AI 基建融资担忧引发全球风险资产抛售，道指单日暴跌 1,586 点，比特币跌破 46,000 美元，CoinShares 认为量子恐慌加深了跌势。TD Cowen 将 2027 年底 BTC 预测下调至约 10.4 万美元，Q4 多头清算额已接近 100 亿美元。",
-          "badge": "",
-          "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
-          "link_text": "查看原文 →"
-        },
-        {
-          "section": "",
-          "tag": "生态与技术",
-          "title": "抗量子竞赛全面加速：Zcash 测试网启用量子安全签名，以太坊提出 pq-orbit 过渡方案",
-          "summary": "Zcash 在测试网激活 NU8 升级的哈希签名 Bonsai 地址并冻结旧 Sapling 池新存款；以太坊研究者提出 pq-orbit 方案，拟保留 Gasper 共识分阶段引入 leanXMSS 抗量子签名；Bittensor 主网升级已支持现有钱包切换抗量子密钥且无需转移 TAO，Coinbase 亦披露其抗量子计划。量子威胁正成为 2027 年前主流公链路线图的最高优先级议题。",
-          "badge": "",
-          "link": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
-          "link_text": "查看原文 →"
-        },
-        {
-          "section": "",
-          "tag": "宏观与监管",
-          "title": "尼日利亚 SEC 首批完全注册交易所出炉，美国多地加强对加密 ATM 的打击",
-          "summary": "Blockchain.com 与 Luno、Quidax 成为尼日利亚 SEC 首批获得完整注册的加密交易所，非洲最大市场的合规化进程迈出关键一步。同期巴尔的摩市起诉 Bitstop 与 Express BTM 两家比特币 ATM 公司未能阻止诈骗，城市与州层面的加密取款机整治潮正在蔓延。",
-          "badge": "",
-          "link": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "link_text": "查看原文 →"
-        }
-      ],
-      "html": "",
-      "plain_text": "【宏观与监管】FDIC 董事会通过 GENIUS 法案支付稳定币最终规则 FDIC 董事会批准了落实 GENIUS 法案的稳定币最终规则，强制要求 1:1 储备 backing、两天赎回窗口，并对稳定币储备实施企业存款保险待遇。这标志着美国稳定币监管框架从立法走向落地执行，对合规发行方是重大利好。 查看原文 → 【宏观与监管】华盛顿州法官裁定 Coinbase 质押服务不构成证券，三年半诉讼落幕 华盛顿州法官撤销了对 Coinbase 约 400 万美元的拟议罚款，裁定其质押服务不属于证券发行，终结了长达 3.5 年的法律 battle。该判决为美国质押业务的合规地位再添重要判例，或影响其他州对质押监管的态度。 查看原文 → 【行业大事件】Ledger 确认旧版 Bitcoin App 存在 Taproot 私钥泄露漏洞，紧急呼吁迁移资金 Ledger 证实低于 2.6.0 版本的 Bitcoin App 在特定条件下可能泄露 Taproot 私钥，已有用户地址资金被盗，Galaxy 估算敞口约 1,211 枚 BTC。官方敦促受影响用户今日立即更新设备并转移资金，漏洞已于 11 月补丁修复但未充分披露。 查看原文 → 【宏观与监管】美联储鹰派加息叠加美元走强，BTC 跌破 4.6 万美元，Q4 多头清算近 100 亿美元 美联储鹰派点阵图与 AI 基建融资担忧引发全球风险资产抛售，道指单日暴跌 1,586 点，比特币跌破 46,000 美元，CoinShares 认为量子恐慌加深了跌势。TD Cowen 将 2027 年底 BTC 预测下调至约 10.4 万美元，Q4 多头清算额已接近 100 亿美元。 查看原文 → 【生态与技术】抗量子竞赛全面加速：Zcash 测试网启用量子安全签名，以太坊提出 pq-orbit 过渡方案 Zcash 在测试网激活 NU8 升级的哈希签名 Bonsai 地址并冻结旧 Sapling 池新存款；以太坊研究者提出 pq-orbit 方案，拟保留 Gasper 共识分阶段引入 leanXMSS 抗量子签名；Bittensor 主网升级已支持现有钱包切换抗量子密钥且无需转移 TAO，Coinbase 亦披露其抗量子计划。量子威胁正成为 2027 年前主流公链路线图的最高优先级议题。 查看原文 → 【宏观与监管】尼日利亚 SEC 首批完全注册交易所出炉，美国多地加强对加密 ATM 的打击 Blockchain.com 与 Luno、Quidax 成为尼日利亚 SEC 首批获得完整注册的加密交易所，非洲最大市场的合规化进程迈出关键一步。同期巴尔的摩市起诉 Bitstop 与 Express BTM 两家比特币 ATM 公司未能阻止诈骗，城市与州层面的加密取款机整治潮正在蔓延。 查看原文 →"
     },
     {
       "id": "ai-2026-12-11",
