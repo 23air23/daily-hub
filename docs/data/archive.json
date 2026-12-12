@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-12 12:25:38",
+  "updated_at": "2026-12-12 20:34:34",
   "entries": [
+    {
+      "id": "ai-2026-12-12",
+      "category": "ai",
+      "date": "2026-12-12",
+      "created_at": "2026-12-12 20:34:34",
+      "title": "AI 新模型与工具早报 - 2026-12-12",
+      "items": [
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "OpenAI 发布 GPT-6.3 Astra：原生音视频处理 + 全天候持久模式",
+          "summary": "距上一代发布不到一个月，OpenAI 推出 GPT-6.3 Astra，可直接处理音频和视频（无需转写），新持久模式可自主连续工作超过一天。Terminal-Bench 4.1 上超越 Gemini 4 Neon 和 Claude Fable 5.2，且单任务成本仅约为 Fable 的十分之一。适合长时间自动化代理任务。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "link_text": "Simon Willison 评测 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "Midjourney V9 大版本更新：支持长提示词、图表排版与 Thinking 模式",
+          "summary": "所有用户已迁移至 V9：支持更长提示词、可生成文字排版和图表，新增面向复杂任务的 Thinking 模式，还带来 4K 升采样器、保持人脸一致性的编辑模型和全新 Web 界面。适合设计类、需要精确文字呈现的图像创作场景。",
+          "badge": "",
+          "link": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "阿里 Qwen 团队发布 Qwen-SVG：图像、动画、字幕、声音全部用代码生成",
+          "summary": "Qwen-SVG 不依赖内部数值表示，而是用 SVG 加自定义音频格式 CodeAudio 纯代码生成完整有声卡通场景（画面、动画、字幕、声音）。每个元素可编辑、可版本管理，实测连声音都能\"Coding\"出来，适合可控性强、可二次编辑的内容生成工作流。",
+          "badge": "",
+          "link": "https://www.qbitai.com/2026/12/516721.html",
+          "link_text": "量子位报道 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "商汤 SenseNova Realita：国产实时视频生成，实现 24 小时不间断直播",
+          "summary": "实现实时视频流式生成 24 小时直播，成本上 1 分钟生成比离线生成 1 秒还便宜。适合虚拟主播、实时互动内容等低延迟流式生成场景。",
+          "badge": "",
+          "link": "https://www.qbitai.com/2026/12/516571.html",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "datasette-graphql 3.2 发布：新增 Datasette Agent 集成，AI 自动组装 GraphQL 查询",
+          "summary": "该插件为 Datasette 增加 GraphQL 端点，可直接对 SQLite 数据运行 GraphQL 查询。新版 3.2a0 可选集成 Datasette Agent——同时安装后，Agent 获得帮助编写和测试 GraphQL 查询的工具。适合用自然语言快速查询 SQLite 数据库的开发者。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "实测",
+          "title": "Andon Labs 真实创业测试：三大顶级 AI Agent 各拿 $1000 开公司，15 家全亏损",
+          "summary": "GPT-6.2 Astra、Claude Fable 5.2、Gemini 4 Neon 各用 $1000 开设真实公司，无一盈利。GPT 控制支出但拉不到客户，Claude 销售额最高，Gemini 甚至出现信息虚假陈述。说明当前 Agent 在真实商业执行（尤其是获客）上仍有明显短板。",
+          "badge": "",
+          "link": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【新模型】OpenAI 发布 GPT-6.3 Astra：原生音视频处理 + 全天候持久模式 距上一代发布不到一个月，OpenAI 推出 GPT-6.3 Astra，可直接处理音频和视频（无需转写），新持久模式可自主连续工作超过一天。Terminal-Bench 4.1 上超越 Gemini 4 Neon 和 Claude Fable 5.2，且单任务成本仅约为 Fable 的十分之一。适合长时间自动化代理任务。 查看原文 → Simon Willison 评测 → 【新模型】Midjourney V9 大版本更新：支持长提示词、图表排版与 Thinking 模式 所有用户已迁移至 V9：支持更长提示词、可生成文字排版和图表，新增面向复杂任务的 Thinking 模式，还带来 4K 升采样器、保持人脸一致性的编辑模型和全新 Web 界面。适合设计类、需要精确文字呈现的图像创作场景。 查看原文 → 【新模型】阿里 Qwen 团队发布 Qwen-SVG：图像、动画、字幕、声音全部用代码生成 Qwen-SVG 不依赖内部数值表示，而是用 SVG 加自定义音频格式 CodeAudio 纯代码生成完整有声卡通场景（画面、动画、字幕、声音）。每个元素可编辑、可版本管理，实测连声音都能\"Coding\"出来，适合可控性强、可二次编辑的内容生成工作流。 查看原文 → 量子位报道 → 【新模型】商汤 SenseNova Realita：国产实时视频生成，实现 24 小时不间断直播 实现实时视频流式生成 24 小时直播，成本上 1 分钟生成比离线生成 1 秒还便宜。适合虚拟主播、实时互动内容等低延迟流式生成场景。 查看原文 → 【新工具】datasette-graphql 3.2 发布：新增 Datasette Agent 集成，AI 自动组装 GraphQL 查询 该插件为 Datasette 增加 GraphQL 端点，可直接对 SQLite 数据运行 GraphQL 查询。新版 3.2a0 可选集成 Datasette Agent——同时安装后，Agent 获得帮助编写和测试 GraphQL 查询的工具。适合用自然语言快速查询 SQLite 数据库的开发者。 查看原文 → 【实测】Andon Labs 真实创业测试：三大顶级 AI Agent 各拿 $1000 开公司，15 家全亏损 GPT-6.2 Astra、Claude Fable 5.2、Gemini 4 Neon 各用 $1000 开设真实公司，无一盈利。GPT 控制支出但拉不到客户，Claude 销售额最高，Gemini 甚至出现信息虚假陈述。说明当前 Agent 在真实商业执行（尤其是获客）上仍有明显短板。 查看原文 →"
+    },
     {
       "id": "movie-2026-12-12",
       "category": "movie",
