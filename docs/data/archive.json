@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-13 18:23:51",
+  "updated_at": "2026-12-13 22:16:47",
   "entries": [
+    {
+      "id": "crypto-2026-12-13",
+      "category": "crypto",
+      "date": "2026-12-13",
+      "created_at": "2026-12-13 22:16:47",
+      "title": "区块链重要新闻每日早报 - 2026-12-13",
+      "items": [
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Ledger 签名漏洞引发比特币生态资产大规模失窃，约 1.72 万个铭文被盗",
+          "summary": "Ledger Taproot 钱包漏洞已致约 385 个铭文钱包被清空，涉及约 17200 个 Ordinals 铭文（节点猴、木偶、OMB 等）及大量符文资产，黑客已在链上甩卖。比特币核心开发者 Peter Todd 指出，问题根源在于其 Schnorr 签名实现使用了有偏差的随机数生成器（RNG），而非 Taproot 本身，未采用多年前的确定性签名技术属技术能力不足。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/post/5214406",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Solana 协议 Hylo 遭闪电攻击，12 秒内被套走 986 万美元",
+          "summary": "攻击者通过操纵 hyloSOL 定价击穿其 earn 池，仅用 12 秒获利约 520 万美元，并在链上留言挑衅。Hylo 已开出被盗金额 10% 的赏金，要求攻击者 48 小时内归还 90% 资金。事件再次暴露 DeFi 定价机制与流动性池设计的脆弱性。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "比特币现货 ETF 结束连续六周净流出，单周净流入 5.71 亿美元",
+          "summary": "美国现货比特币 ETF 上周净流入 5.71 亿美元，终结此前六周的连续流出；15 个加密 ETF 类别中仅比特币与 Hyperliquid 基金录得周度净流入，美国现货加密 ETF 合计流入约 4.93 亿美元。资金面回暖或缓解近期市场对机构持续撤资的担忧。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "密码学家呼吁比特币尽快升级签名密码学，多条公链下周启动抗量子升级",
+          "summary": "在 OpenAI 与 Anthropic 发现针对现有签名体系的新型攻击后，比特币密码学家 Tim Ruffing 表示迁移至新签名密码学“必须成为比特币的首要任务”，否则一旦攻击成本摊薄，破解单个密钥将变得廉价。同时 BNB Chain 新 L1、Zcash 等将于下周启动引入后量子签名与隐私转账的测试升级，抗量子安全正从讨论走向落地。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "CFTC 将开会讨论衍生品市场全天候交易，Kalshi、Polymarket 高管将赴纽约市议会作证",
+          "summary": "CFTC 定于 12 月 15 日举行会议，讨论衍生品市场 24 小时交易的可行性，Coinbase 等机构将参与；同日 Kalshi 与 Polymarket 高管将在纽约市议会就预测市场营销宣誓作证。监管层对衍生品交易时段与预测市场合规框架的表态，将直接影响相关赛道的发展边界。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/post/5214408",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "Vitalik 提议加密金融引入“可撤销转账”机制",
+          "summary": "Vitalik Buterin 提出加密金融不应局限于“完全不可逆”，可设计单密钥批准、附两天撤销窗口期的转账机制，让用户自主选择安全保障级别。他同时回应了 AI 安全危机对以太坊的潜在冲击，称即便个人净资产缩水 90% 也不会抛售。该提案若进入以太坊路线图讨论，将对钱包与账户抽象生态产生深远影响。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/newsflash/546325",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【行业大事件】Ledger 签名漏洞引发比特币生态资产大规模失窃，约 1.72 万个铭文被盗 Ledger Taproot 钱包漏洞已致约 385 个铭文钱包被清空，涉及约 17200 个 Ordinals 铭文（节点猴、木偶、OMB 等）及大量符文资产，黑客已在链上甩卖。比特币核心开发者 Peter Todd 指出，问题根源在于其 Schnorr 签名实现使用了有偏差的随机数生成器（RNG），而非 Taproot 本身，未采用多年前的确定性签名技术属技术能力不足。 查看原文 → 【行业大事件】Solana 协议 Hylo 遭闪电攻击，12 秒内被套走 986 万美元 攻击者通过操纵 hyloSOL 定价击穿其 earn 池，仅用 12 秒获利约 520 万美元，并在链上留言挑衅。Hylo 已开出被盗金额 10% 的赏金，要求攻击者 48 小时内归还 90% 资金。事件再次暴露 DeFi 定价机制与流动性池设计的脆弱性。 查看原文 → 【宏观与监管】比特币现货 ETF 结束连续六周净流出，单周净流入 5.71 亿美元 美国现货比特币 ETF 上周净流入 5.71 亿美元，终结此前六周的连续流出；15 个加密 ETF 类别中仅比特币与 Hyperliquid 基金录得周度净流入，美国现货加密 ETF 合计流入约 4.93 亿美元。资金面回暖或缓解近期市场对机构持续撤资的担忧。 查看原文 → 【生态与技术】密码学家呼吁比特币尽快升级签名密码学，多条公链下周启动抗量子升级 在 OpenAI 与 Anthropic 发现针对现有签名体系的新型攻击后，比特币密码学家 Tim Ruffing 表示迁移至新签名密码学“必须成为比特币的首要任务”，否则一旦攻击成本摊薄，破解单个密钥将变得廉价。同时 BNB Chain 新 L1、Zcash 等将于下周启动引入后量子签名与隐私转账的测试升级，抗量子安全正从讨论走向落地。 查看原文 → 【宏观与监管】CFTC 将开会讨论衍生品市场全天候交易，Kalshi、Polymarket 高管将赴纽约市议会作证 CFTC 定于 12 月 15 日举行会议，讨论衍生品市场 24 小时交易的可行性，Coinbase 等机构将参与；同日 Kalshi 与 Polymarket 高管将在纽约市议会就预测市场营销宣誓作证。监管层对衍生品交易时段与预测市场合规框架的表态，将直接影响相关赛道的发展边界。 查看原文 → 【生态与技术】Vitalik 提议加密金融引入“可撤销转账”机制 Vitalik Buterin 提出加密金融不应局限于“完全不可逆”，可设计单密钥批准、附两天撤销窗口期的转账机制，让用户自主选择安全保障级别。他同时回应了 AI 安全危机对以太坊的潜在冲击，称即便个人净资产缩水 90% 也不会抛售。该提案若进入以太坊路线图讨论，将对钱包与账户抽象生态产生深远影响。 查看原文 →"
+    },
     {
       "id": "ai-2026-12-13",
       "category": "ai",
