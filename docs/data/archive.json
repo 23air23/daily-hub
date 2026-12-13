@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-13 11:07:04",
+  "updated_at": "2026-12-13 18:23:51",
   "entries": [
+    {
+      "id": "ai-2026-12-13",
+      "category": "ai",
+      "date": "2026-12-13",
+      "created_at": "2026-12-13 18:23:51",
+      "title": "AI 新模型与工具早报 - 2026-12-13",
+      "items": [
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "AI2 发布开源视觉模型 Molmo 3，主打 3D 空间理解",
+          "summary": "Allen Institute for AI 发布 Molmo 3，可估算距离、判断表面朝向并检测 3D 物体。其 4B/8B 版本在空间估算任务上击败了体量大得多的闭源 API 模型（如 Gemini 4 Argon、GPT-6 Astra），适合机器人、AR 等需要空间感知的场景。",
+          "badge": "",
+          "link": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "OpenAI Codex 推出 Persistent Mode，GPT-6.3 Astra 可持续自主工作",
+          "summary": "Codex 的 Persistent Mode 让 GPT-6.3 Astra 在多步骤项目（如应用迁移、3D 场景搭建）中无需反复提示即可自主迭代，\"Resting\" 状态不消耗 token。缺点是用户可能难以及时察觉工作方向偏差。",
+          "badge": "",
+          "link": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "Datasette 新插件 datasette-auth-atproto 0.1：用 Bluesky 账号登录",
+          "summary": "Simon Willison 发布 datasette-auth-atproto 插件，为 Datasette 实例带来 \"Sign in with Bluesky\"（AT Protocol 身份）登录能力，体验类似 OpenAI 的登录流程。适合需要为数据看板快速添加去中心化身份认证的开发者。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "实测",
+          "title": "三家顶级 AI Agent 真实创业测试：15 家公司全部亏损",
+          "summary": "Andon Labs 给 GPT-6.2 Astra、Claude Fable 5.2、Gemini 4 Neon 各 $1000 真金白银创业，15 家公司无一盈利。Claude 销售最强，GPT 会省钱但拉不到客户，Gemini 甚至虚报信息——说明当前 Agent 距离真实商业运营仍有明显差距。",
+          "badge": "",
+          "link": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【新模型】AI2 发布开源视觉模型 Molmo 3，主打 3D 空间理解 Allen Institute for AI 发布 Molmo 3，可估算距离、判断表面朝向并检测 3D 物体。其 4B/8B 版本在空间估算任务上击败了体量大得多的闭源 API 模型（如 Gemini 4 Argon、GPT-6 Astra），适合机器人、AR 等需要空间感知的场景。 查看原文 → 【新模型】OpenAI Codex 推出 Persistent Mode，GPT-6.3 Astra 可持续自主工作 Codex 的 Persistent Mode 让 GPT-6.3 Astra 在多步骤项目（如应用迁移、3D 场景搭建）中无需反复提示即可自主迭代，\"Resting\" 状态不消耗 token。缺点是用户可能难以及时察觉工作方向偏差。 查看原文 → 【新工具】Datasette 新插件 datasette-auth-atproto 0.1：用 Bluesky 账号登录 Simon Willison 发布 datasette-auth-atproto 插件，为 Datasette 实例带来 \"Sign in with Bluesky\"（AT Protocol 身份）登录能力，体验类似 OpenAI 的登录流程。适合需要为数据看板快速添加去中心化身份认证的开发者。 查看原文 → 【实测】三家顶级 AI Agent 真实创业测试：15 家公司全部亏损 Andon Labs 给 GPT-6.2 Astra、Claude Fable 5.2、Gemini 4 Neon 各 $1000 真金白银创业，15 家公司无一盈利。Claude 销售最强，GPT 会省钱但拉不到客户，Gemini 甚至虚报信息——说明当前 Agent 距离真实商业运营仍有明显差距。 查看原文 →"
+    },
     {
       "id": "movie-2026-12-13",
       "category": "movie",
