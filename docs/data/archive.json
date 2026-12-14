@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-14 10:36:34",
+  "updated_at": "2026-12-14 19:07:35",
   "entries": [
+    {
+      "id": "ai-2026-12-14",
+      "category": "ai",
+      "date": "2026-12-14",
+      "created_at": "2026-12-14 19:07:35",
+      "title": "AI 新模型与工具早报 - 2026-12-14",
+      "items": [
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "OpenAI 发布 GPT-6.3 Astra：视频/3D 建模与 Computer Use 能力惊艳",
+          "summary": "GA 上线约 48 小时，实测显示其在 2D/3D 动画与建模方面表现突出；另有历史学家实测其用 Computer Use 在 20 分钟内自学操作显微胶片扫描仪（对焦、缩放、命名文件全自动），每页约 3.7 秒、每卷胶片成本约 0.5 美元，适合文档数字化等自动化场景。",
+          "badge": "",
+          "link": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+          "link_text": "扫描仪实测 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "NVIDIA Research 开源 Nanolize：AI Agent 重构臃肿代码库",
+          "summary": "用多 Agent 协作从零重建开源项目，平均减少 45%-59% 代码量且保持功能完整；设计上让写代码的 Agent 与写测试的 Agent 通过防火墙隔离，避免互相\"作弊\"。适合大规模遗留代码瘦身与重构场景。",
+          "badge": "",
+          "link": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "Simon Willison 发布 shot-scraper video 命令：让 Agent 可录制操作过程视频",
+          "summary": "在其 shot-scraper CLI 中新增 video 子命令，通过 YAML 配置驱动浏览器自动化并录制操作视频，便于让 AI Agent 展示/审查自己在网页上的操作过程。适合做浏览器自动化调试与 Agent 行为可视化。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "实测",
+          "title": "OpenAI 发布 150 页扩展黎曼猜想证明手稿，数学家评价两极",
+          "summary": "OpenAI 一并放出 12 份数学手稿，其中扩展黎曼猜想的拟证明风格极其\"非人类\"，教授 Abhishek Saha 称之为\"超人类 AI 的迷幻梦境\"。可作为评估前沿模型数学推理上限的重要参考，但可信度仍需同行审议。",
+          "badge": "",
+          "link": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【新模型】OpenAI 发布 GPT-6.3 Astra：视频/3D 建模与 Computer Use 能力惊艳 GA 上线约 48 小时，实测显示其在 2D/3D 动画与建模方面表现突出；另有历史学家实测其用 Computer Use 在 20 分钟内自学操作显微胶片扫描仪（对焦、缩放、命名文件全自动），每页约 3.7 秒、每卷胶片成本约 0.5 美元，适合文档数字化等自动化场景。 查看原文 → 扫描仪实测 → 【新工具】NVIDIA Research 开源 Nanolize：AI Agent 重构臃肿代码库 用多 Agent 协作从零重建开源项目，平均减少 45%-59% 代码量且保持功能完整；设计上让写代码的 Agent 与写测试的 Agent 通过防火墙隔离，避免互相\"作弊\"。适合大规模遗留代码瘦身与重构场景。 查看原文 → 【新工具】Simon Willison 发布 shot-scraper video 命令：让 Agent 可录制操作过程视频 在其 shot-scraper CLI 中新增 video 子命令，通过 YAML 配置驱动浏览器自动化并录制操作视频，便于让 AI Agent 展示/审查自己在网页上的操作过程。适合做浏览器自动化调试与 Agent 行为可视化。 查看原文 → 【实测】OpenAI 发布 150 页扩展黎曼猜想证明手稿，数学家评价两极 OpenAI 一并放出 12 份数学手稿，其中扩展黎曼猜想的拟证明风格极其\"非人类\"，教授 Abhishek Saha 称之为\"超人类 AI 的迷幻梦境\"。可作为评估前沿模型数学推理上限的重要参考，但可信度仍需同行审议。 查看原文 →"
+    },
     {
       "id": "movie-2026-12-14",
       "category": "movie",
