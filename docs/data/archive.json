@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-16 01:09:28",
+  "updated_at": "2026-12-16 04:07:18",
   "entries": [
+    {
+      "id": "crypto-2026-12-16",
+      "category": "crypto",
+      "date": "2026-12-16",
+      "created_at": "2026-12-16 04:07:18",
+      "title": "区块链重要新闻每日早报 - 2026-12-16",
+      "items": [
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "SEC 首次发无异议函，WisdomTree 可直接在链上发行 ETF 份额",
+          "summary": "SEC 投资管理部向 WisdomTree 发出首份此类无异议函，允许 1940 年法案下的单只 ETF 以传统份额与代币化份额两种形式并存发行，持有人可一比一双向转换，且代币本身即基金份额而非托管凭证。这是代币化传统金融资产的关键监管突破，为链上基金打开了合规通道。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "OCC 稳定币新规：单一交易对手储备敞口上限 40%，Circle 与 SoFi 受直接冲击",
+          "summary": "美国货币监理署将依 GENIUS Act 自 2027 年 1 月起将稳定币发行方对单一交易对手的敞口限制在储备的 40%。目前 Circle 将 83.6% 的 USDC 储备集中于单一贝莱德管理基金，SoFi 则把 93.6% 存放于美联储，两者均需重构储备结构，分析认为 Circle 或转向直接持有美国国债，SoFi 的银行渠道优势被削弱。",
+          "badge": "",
+          "link": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Ledger 披露随机性缺陷，Taproot 用户私钥曾面临泄露风险",
+          "summary": "Ledger 复盘显示，其操作系统的随机数生成存在偏差，攻击者或可从公开签名中恢复私钥，影响比特币 Taproot 账户及七款使用 Schnorr 签名的钱包应用，问题已通过软件更新修复，比特币协议本身不受影响。该事件再次凸显签名设备与密钥安全的重要性。",
+          "badge": "",
+          "link": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "以太坊将于周二在 Hoodi 测试网激活 Glamsterdam 升级，质押退出上限拟提高逾五倍",
+          "summary": "Glamsterdam 升级旨在提升网络交易处理能力，其中 EIP-8061 拟将每日可退出的质押 ETH 数量提高五倍以上。当前链上约 137 万枚 ETH（价值约 20 亿美元）排队等待退出，是等待进入质押量的四倍以上，退出等待期约 26 天，市场担忧升级加速退出或对 ETH 价格构成压力。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Coinbase 在美国合规衍生品平台上线 57 只股票与 ETF 永续合约",
+          "summary": "Coinbase 在其受监管的美国衍生品平台推出挂钩 55 只股票和 2 只 ETF 的永续期货，标的包括摩根大通、Visa、特斯拉等，将“股票永续”带入美国合规市场。此举可能加速加密衍生品基础设施与传统股票资产的融合，并对传统券商与预测市场形成竞争压力。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Strategy 承认过度发行 STRC 约 50-60 亿美元，BTC 持仓浮亏 260.6 亿美元",
+          "summary": "Strategy 投资者关系负责人罕见承认公司曾过度发行优先股 Stretch，并转向双向发行策略，即价格疲弱时回购。据 SEC 文件，公司持有 853,500 枚比特币，当前浮亏约 260.6 亿美元；另据 K33 数据，约 60.7% 的比特币流通供应处于亏损状态，创 2015 年以来新高。",
+          "badge": "",
+          "link": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【宏观与监管】SEC 首次发无异议函，WisdomTree 可直接在链上发行 ETF 份额 SEC 投资管理部向 WisdomTree 发出首份此类无异议函，允许 1940 年法案下的单只 ETF 以传统份额与代币化份额两种形式并存发行，持有人可一比一双向转换，且代币本身即基金份额而非托管凭证。这是代币化传统金融资产的关键监管突破，为链上基金打开了合规通道。 查看原文 → 【宏观与监管】OCC 稳定币新规：单一交易对手储备敞口上限 40%，Circle 与 SoFi 受直接冲击 美国货币监理署将依 GENIUS Act 自 2027 年 1 月起将稳定币发行方对单一交易对手的敞口限制在储备的 40%。目前 Circle 将 83.6% 的 USDC 储备集中于单一贝莱德管理基金，SoFi 则把 93.6% 存放于美联储，两者均需重构储备结构，分析认为 Circle 或转向直接持有美国国债，SoFi 的银行渠道优势被削弱。 查看原文 → 【行业大事件】Ledger 披露随机性缺陷，Taproot 用户私钥曾面临泄露风险 Ledger 复盘显示，其操作系统的随机数生成存在偏差，攻击者或可从公开签名中恢复私钥，影响比特币 Taproot 账户及七款使用 Schnorr 签名的钱包应用，问题已通过软件更新修复，比特币协议本身不受影响。该事件再次凸显签名设备与密钥安全的重要性。 查看原文 → 【生态与技术】以太坊将于周二在 Hoodi 测试网激活 Glamsterdam 升级，质押退出上限拟提高逾五倍 Glamsterdam 升级旨在提升网络交易处理能力，其中 EIP-8061 拟将每日可退出的质押 ETH 数量提高五倍以上。当前链上约 137 万枚 ETH（价值约 20 亿美元）排队等待退出，是等待进入质押量的四倍以上，退出等待期约 26 天，市场担忧升级加速退出或对 ETH 价格构成压力。 查看原文 → 【行业大事件】Coinbase 在美国合规衍生品平台上线 57 只股票与 ETF 永续合约 Coinbase 在其受监管的美国衍生品平台推出挂钩 55 只股票和 2 只 ETF 的永续期货，标的包括摩根大通、Visa、特斯拉等，将“股票永续”带入美国合规市场。此举可能加速加密衍生品基础设施与传统股票资产的融合，并对传统券商与预测市场形成竞争压力。 查看原文 → 【行业大事件】Strategy 承认过度发行 STRC 约 50-60 亿美元，BTC 持仓浮亏 260.6 亿美元 Strategy 投资者关系负责人罕见承认公司曾过度发行优先股 Stretch，并转向双向发行策略，即价格疲弱时回购。据 SEC 文件，公司持有 853,500 枚比特币，当前浮亏约 260.6 亿美元；另据 K33 数据，约 60.7% 的比特币流通供应处于亏损状态，创 2015 年以来新高。 查看原文 →"
+    },
     {
       "id": "ai-2026-12-16",
       "category": "ai",
