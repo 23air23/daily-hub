@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-15 16:52:02",
+  "updated_at": "2026-12-16 01:09:28",
   "entries": [
+    {
+      "id": "ai-2026-12-16",
+      "category": "ai",
+      "date": "2026-12-16",
+      "created_at": "2026-12-16 01:09:28",
+      "title": "AI 新模型与工具早报 - 2026-12-16",
+      "items": [
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "Google 发布 Gemini Agent 与 Gemini 4 Live，AI 变身自主助手",
+          "summary": "Gemini Agent 将提问、计划和后台任务整合进一段持续对话，可连接 Google 全家桶应用并主动每日晨间汇报，已在四个国家/地区率先上线。适合需要长期任务托管和跨应用自动化的重度 Google 生态用户。",
+          "badge": "",
+          "link": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "OpenAI 推出 Skydive：ChatGPT 通过实时视频流控制电脑",
+          "summary": "macOS 版 ChatGPT 新增 Skydive 功能，不再逐张截图分析，而是直接观看屏幕实时画面，大幅提升计算机操作类任务的速度与连贯性。适合桌面自动化、跨应用操作等 Agent 场景。",
+          "badge": "",
+          "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "字节跳动 Seed3D 3.0：4K 几何 + 8K 纹理的 3D 物体生成",
+          "summary": "支持五档精度选择，可覆盖从设计草图到 3D 打印的不同需求，并能将复杂物体拆分为独立可编辑部件、输出仿真模式。适合游戏美术、工业设计与 3D 打印相关工作流。",
+          "badge": "",
+          "link": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "快手可灵 Preview 视频模型登顶 SOTA：45 秒一镜到底",
+          "summary": "可灵最新 Preview 版本在 AI 视频基准上做到 SOTA，可生成 45 秒一镜到底镜头，高难度打斗动作戏表现达到专业影视级。适合影视预演、广告与短视频高动作密度场景。",
+          "badge": "",
+          "link": "https://www.qbitai.com/2026/12/517263.html",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "阿里发布世界模型 HappyOyster 1.5：实时文本指令控制，画面 1 秒响应",
+          "summary": "新一代世界模型新增实时文本指令控制能力，对画面变更可在 1 秒内响应。适合交互式内容生成、仿真与具身智能相关研究与开发场景。",
+          "badge": "",
+          "link": "https://www.qbitai.com/2026/12/517377.html",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "实测",
+          "title": "Perplexity 实测：强模型+廉价模型配对优于自动模型路由（Agent 任务）",
+          "summary": "Perplexity 的测试显示，在 Agent 任务中让强模型将子任务委派给廉价模型，效果优于两个自动模型路由方案。这对 Claude Enterprise 新上线的自动路由器（Haiku/Sonnet/Opus 自动选择）提供了有价值的替代思路：显式分层编排可能比自动路由更省钱且更有效。",
+          "badge": "",
+          "link": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【新模型】Google 发布 Gemini Agent 与 Gemini 4 Live，AI 变身自主助手 Gemini Agent 将提问、计划和后台任务整合进一段持续对话，可连接 Google 全家桶应用并主动每日晨间汇报，已在四个国家/地区率先上线。适合需要长期任务托管和跨应用自动化的重度 Google 生态用户。 查看原文 → 【新工具】OpenAI 推出 Skydive：ChatGPT 通过实时视频流控制电脑 macOS 版 ChatGPT 新增 Skydive 功能，不再逐张截图分析，而是直接观看屏幕实时画面，大幅提升计算机操作类任务的速度与连贯性。适合桌面自动化、跨应用操作等 Agent 场景。 查看原文 → 【新模型】字节跳动 Seed3D 3.0：4K 几何 + 8K 纹理的 3D 物体生成 支持五档精度选择，可覆盖从设计草图到 3D 打印的不同需求，并能将复杂物体拆分为独立可编辑部件、输出仿真模式。适合游戏美术、工业设计与 3D 打印相关工作流。 查看原文 → 【新模型】快手可灵 Preview 视频模型登顶 SOTA：45 秒一镜到底 可灵最新 Preview 版本在 AI 视频基准上做到 SOTA，可生成 45 秒一镜到底镜头，高难度打斗动作戏表现达到专业影视级。适合影视预演、广告与短视频高动作密度场景。 查看原文 → 【新模型】阿里发布世界模型 HappyOyster 1.5：实时文本指令控制，画面 1 秒响应 新一代世界模型新增实时文本指令控制能力，对画面变更可在 1 秒内响应。适合交互式内容生成、仿真与具身智能相关研究与开发场景。 查看原文 → 【实测】Perplexity 实测：强模型+廉价模型配对优于自动模型路由（Agent 任务） Perplexity 的测试显示，在 Agent 任务中让强模型将子任务委派给廉价模型，效果优于两个自动模型路由方案。这对 Claude Enterprise 新上线的自动路由器（Haiku/Sonnet/Opus 自动选择）提供了有价值的替代思路：显式分层编排可能比自动路由更省钱且更有效。 查看原文 →"
+    },
     {
       "id": "movie-2026-12-15",
       "category": "movie",
