@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-16 13:09:24",
+  "updated_at": "2026-12-16 18:22:30",
   "entries": [
+    {
+      "id": "ai-2026-12-16",
+      "category": "ai",
+      "date": "2026-12-16",
+      "created_at": "2026-12-16 18:22:30",
+      "title": "AI 新模型与工具早报 - 2026-12-16",
+      "items": [
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "DeepSeek V4.1 Flash 1214 登顶安全攻防测试榜，性价比碾压对手",
+          "summary": "在 Blackbox Arena 榜单上，这款开源权重模型解决了 100 个黑客任务中的 37 个，超越 Amazon Ergo 1.0 和 Claude Opus 5，且单任务成本仅 $1.08，为榜单最低价。适合安全测试场景，但需注意其在安全策略上几乎不拒绝请求，使用需谨慎。",
+          "badge": "",
+          "link": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "可灵 Kling 4.5 Preview 发布：单次生成最长 45 秒视频",
+          "summary": "新版本支持单次直出 3-45 秒视频，内置数十种语言的口型同步对白、立体声音乐和音效，无需后期拼接。适合短视频内容创作和营销素材生产，长镜头一体化生成是显著进步。",
+          "badge": "",
+          "link": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "Google 发布音乐模型 Lyria 4：可基于用户哼唱和吉他片段创作完整歌曲",
+          "summary": "用户可上传自己的录音（如吉他 riff、哼唱旋律）作为起点，并通过文本提示编辑歌曲的单独段落、歌词和音轨（stems），无需重新生成整首歌。适合音乐人与创作者做辅助编曲和混音迭代。",
+          "badge": "",
+          "link": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "Fly Sprites 2.0 + Datasette Agent 沙箱插件：给 AI Agent 提供安全代码执行环境",
+          "summary": "Fly.io 发布 Sprites 2.0 沙箱产品，Simon Willison 同步开源了 datasette-agent-sandbox-sprites 0.1a0 等多个插件，让 AI Agent 会话可在隔离沙箱中执行代码，并支持实例内加密管理 API 密钥。适合需要让 Agent 跑代码又担心安全风险的开发者。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "Datasette 1.0a49 发布：新增列提取到新表功能",
+          "summary": "新版本最大亮点是列提取（column extraction），可选中表中一列或多列并抽取为通过外键引用的另一张表，便于数据规范化整理。适合日常用 SQLite 做数据分析的场景。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/16/datasette/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "Google 向免费版 Gemini Mac 用户开放后台 Computer Use 能力",
+          "summary": "免费用户现在可让 AI 在后台完成填表单、修图等电脑操作，不占用屏幕和鼠标，同时新增 Apple Mail 集成、文件创建，以及 Windows 端 Alt+G 唤起的迷你聊天窗口。适合想让 AI 代办重复操作的桌面用户。",
+          "badge": "",
+          "link": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【新模型】DeepSeek V4.1 Flash 1214 登顶安全攻防测试榜，性价比碾压对手 在 Blackbox Arena 榜单上，这款开源权重模型解决了 100 个黑客任务中的 37 个，超越 Amazon Ergo 1.0 和 Claude Opus 5，且单任务成本仅 $1.08，为榜单最低价。适合安全测试场景，但需注意其在安全策略上几乎不拒绝请求，使用需谨慎。 查看原文 → 【新模型】可灵 Kling 4.5 Preview 发布：单次生成最长 45 秒视频 新版本支持单次直出 3-45 秒视频，内置数十种语言的口型同步对白、立体声音乐和音效，无需后期拼接。适合短视频内容创作和营销素材生产，长镜头一体化生成是显著进步。 查看原文 → 【新模型】Google 发布音乐模型 Lyria 4：可基于用户哼唱和吉他片段创作完整歌曲 用户可上传自己的录音（如吉他 riff、哼唱旋律）作为起点，并通过文本提示编辑歌曲的单独段落、歌词和音轨（stems），无需重新生成整首歌。适合音乐人与创作者做辅助编曲和混音迭代。 查看原文 → 【新工具】Fly Sprites 2.0 + Datasette Agent 沙箱插件：给 AI Agent 提供安全代码执行环境 Fly.io 发布 Sprites 2.0 沙箱产品，Simon Willison 同步开源了 datasette-agent-sandbox-sprites 0.1a0 等多个插件，让 AI Agent 会话可在隔离沙箱中执行代码，并支持实例内加密管理 API 密钥。适合需要让 Agent 跑代码又担心安全风险的开发者。 查看原文 → 【新工具】Datasette 1.0a49 发布：新增列提取到新表功能 新版本最大亮点是列提取（column extraction），可选中表中一列或多列并抽取为通过外键引用的另一张表，便于数据规范化整理。适合日常用 SQLite 做数据分析的场景。 查看原文 → 【新工具】Google 向免费版 Gemini Mac 用户开放后台 Computer Use 能力 免费用户现在可让 AI 在后台完成填表单、修图等电脑操作，不占用屏幕和鼠标，同时新增 Apple Mail 集成、文件创建，以及 Windows 端 Alt+G 唤起的迷你聊天窗口。适合想让 AI 代办重复操作的桌面用户。 查看原文 →"
+    },
     {
       "id": "movie-2026-12-16",
       "category": "movie",
@@ -148,71 +213,6 @@
       ],
       "html": "",
       "plain_text": "【宏观与监管】SEC 首次发无异议函，WisdomTree 可直接在链上发行 ETF 份额 SEC 投资管理部向 WisdomTree 发出首份此类无异议函，允许 1940 年法案下的单只 ETF 以传统份额与代币化份额两种形式并存发行，持有人可一比一双向转换，且代币本身即基金份额而非托管凭证。这是代币化传统金融资产的关键监管突破，为链上基金打开了合规通道。 查看原文 → 【宏观与监管】OCC 稳定币新规：单一交易对手储备敞口上限 40%，Circle 与 SoFi 受直接冲击 美国货币监理署将依 GENIUS Act 自 2027 年 1 月起将稳定币发行方对单一交易对手的敞口限制在储备的 40%。目前 Circle 将 83.6% 的 USDC 储备集中于单一贝莱德管理基金，SoFi 则把 93.6% 存放于美联储，两者均需重构储备结构，分析认为 Circle 或转向直接持有美国国债，SoFi 的银行渠道优势被削弱。 查看原文 → 【行业大事件】Ledger 披露随机性缺陷，Taproot 用户私钥曾面临泄露风险 Ledger 复盘显示，其操作系统的随机数生成存在偏差，攻击者或可从公开签名中恢复私钥，影响比特币 Taproot 账户及七款使用 Schnorr 签名的钱包应用，问题已通过软件更新修复，比特币协议本身不受影响。该事件再次凸显签名设备与密钥安全的重要性。 查看原文 → 【生态与技术】以太坊将于周二在 Hoodi 测试网激活 Glamsterdam 升级，质押退出上限拟提高逾五倍 Glamsterdam 升级旨在提升网络交易处理能力，其中 EIP-8061 拟将每日可退出的质押 ETH 数量提高五倍以上。当前链上约 137 万枚 ETH（价值约 20 亿美元）排队等待退出，是等待进入质押量的四倍以上，退出等待期约 26 天，市场担忧升级加速退出或对 ETH 价格构成压力。 查看原文 → 【行业大事件】Coinbase 在美国合规衍生品平台上线 57 只股票与 ETF 永续合约 Coinbase 在其受监管的美国衍生品平台推出挂钩 55 只股票和 2 只 ETF 的永续期货，标的包括摩根大通、Visa、特斯拉等，将“股票永续”带入美国合规市场。此举可能加速加密衍生品基础设施与传统股票资产的融合，并对传统券商与预测市场形成竞争压力。 查看原文 → 【行业大事件】Strategy 承认过度发行 STRC 约 50-60 亿美元，BTC 持仓浮亏 260.6 亿美元 Strategy 投资者关系负责人罕见承认公司曾过度发行优先股 Stretch，并转向双向发行策略，即价格疲弱时回购。据 SEC 文件，公司持有 853,500 枚比特币，当前浮亏约 260.6 亿美元；另据 K33 数据，约 60.7% 的比特币流通供应处于亏损状态，创 2015 年以来新高。 查看原文 →"
-    },
-    {
-      "id": "ai-2026-12-16",
-      "category": "ai",
-      "date": "2026-12-16",
-      "created_at": "2026-12-16 01:09:28",
-      "title": "AI 新模型与工具早报 - 2026-12-16",
-      "items": [
-        {
-          "section": "",
-          "tag": "新模型",
-          "title": "Google 发布 Gemini Agent 与 Gemini 4 Live，AI 变身自主助手",
-          "summary": "Gemini Agent 将提问、计划和后台任务整合进一段持续对话，可连接 Google 全家桶应用并主动每日晨间汇报，已在四个国家/地区率先上线。适合需要长期任务托管和跨应用自动化的重度 Google 生态用户。",
-          "badge": "",
-          "link": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
-          "link_text": "查看原文 →"
-        },
-        {
-          "section": "",
-          "tag": "新工具",
-          "title": "OpenAI 推出 Skydive：ChatGPT 通过实时视频流控制电脑",
-          "summary": "macOS 版 ChatGPT 新增 Skydive 功能，不再逐张截图分析，而是直接观看屏幕实时画面，大幅提升计算机操作类任务的速度与连贯性。适合桌面自动化、跨应用操作等 Agent 场景。",
-          "badge": "",
-          "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-          "link_text": "查看原文 →"
-        },
-        {
-          "section": "",
-          "tag": "新模型",
-          "title": "字节跳动 Seed3D 3.0：4K 几何 + 8K 纹理的 3D 物体生成",
-          "summary": "支持五档精度选择，可覆盖从设计草图到 3D 打印的不同需求，并能将复杂物体拆分为独立可编辑部件、输出仿真模式。适合游戏美术、工业设计与 3D 打印相关工作流。",
-          "badge": "",
-          "link": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
-          "link_text": "查看原文 →"
-        },
-        {
-          "section": "",
-          "tag": "新模型",
-          "title": "快手可灵 Preview 视频模型登顶 SOTA：45 秒一镜到底",
-          "summary": "可灵最新 Preview 版本在 AI 视频基准上做到 SOTA，可生成 45 秒一镜到底镜头，高难度打斗动作戏表现达到专业影视级。适合影视预演、广告与短视频高动作密度场景。",
-          "badge": "",
-          "link": "https://www.qbitai.com/2026/12/517263.html",
-          "link_text": "查看原文 →"
-        },
-        {
-          "section": "",
-          "tag": "新模型",
-          "title": "阿里发布世界模型 HappyOyster 1.5：实时文本指令控制，画面 1 秒响应",
-          "summary": "新一代世界模型新增实时文本指令控制能力，对画面变更可在 1 秒内响应。适合交互式内容生成、仿真与具身智能相关研究与开发场景。",
-          "badge": "",
-          "link": "https://www.qbitai.com/2026/12/517377.html",
-          "link_text": "查看原文 →"
-        },
-        {
-          "section": "",
-          "tag": "实测",
-          "title": "Perplexity 实测：强模型+廉价模型配对优于自动模型路由（Agent 任务）",
-          "summary": "Perplexity 的测试显示，在 Agent 任务中让强模型将子任务委派给廉价模型，效果优于两个自动模型路由方案。这对 Claude Enterprise 新上线的自动路由器（Haiku/Sonnet/Opus 自动选择）提供了有价值的替代思路：显式分层编排可能比自动路由更省钱且更有效。",
-          "badge": "",
-          "link": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
-          "link_text": "查看原文 →"
-        }
-      ],
-      "html": "",
-      "plain_text": "【新模型】Google 发布 Gemini Agent 与 Gemini 4 Live，AI 变身自主助手 Gemini Agent 将提问、计划和后台任务整合进一段持续对话，可连接 Google 全家桶应用并主动每日晨间汇报，已在四个国家/地区率先上线。适合需要长期任务托管和跨应用自动化的重度 Google 生态用户。 查看原文 → 【新工具】OpenAI 推出 Skydive：ChatGPT 通过实时视频流控制电脑 macOS 版 ChatGPT 新增 Skydive 功能，不再逐张截图分析，而是直接观看屏幕实时画面，大幅提升计算机操作类任务的速度与连贯性。适合桌面自动化、跨应用操作等 Agent 场景。 查看原文 → 【新模型】字节跳动 Seed3D 3.0：4K 几何 + 8K 纹理的 3D 物体生成 支持五档精度选择，可覆盖从设计草图到 3D 打印的不同需求，并能将复杂物体拆分为独立可编辑部件、输出仿真模式。适合游戏美术、工业设计与 3D 打印相关工作流。 查看原文 → 【新模型】快手可灵 Preview 视频模型登顶 SOTA：45 秒一镜到底 可灵最新 Preview 版本在 AI 视频基准上做到 SOTA，可生成 45 秒一镜到底镜头，高难度打斗动作戏表现达到专业影视级。适合影视预演、广告与短视频高动作密度场景。 查看原文 → 【新模型】阿里发布世界模型 HappyOyster 1.5：实时文本指令控制，画面 1 秒响应 新一代世界模型新增实时文本指令控制能力，对画面变更可在 1 秒内响应。适合交互式内容生成、仿真与具身智能相关研究与开发场景。 查看原文 → 【实测】Perplexity 实测：强模型+廉价模型配对优于自动模型路由（Agent 任务） Perplexity 的测试显示，在 Agent 任务中让强模型将子任务委派给廉价模型，效果优于两个自动模型路由方案。这对 Claude Enterprise 新上线的自动路由器（Haiku/Sonnet/Opus 自动选择）提供了有价值的替代思路：显式分层编排可能比自动路由更省钱且更有效。 查看原文 →"
     },
     {
       "id": "movie-2026-12-15",
