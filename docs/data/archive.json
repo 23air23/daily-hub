@@ -1,6 +1,89 @@
 {
-  "updated_at": "2026-12-16 04:07:18",
+  "updated_at": "2026-12-16 13:09:24",
   "entries": [
+    {
+      "id": "movie-2026-12-16",
+      "category": "movie",
+      "date": "2026-12-16",
+      "created_at": "2026-12-16 13:09:24",
+      "title": "海外影视流媒体 & 蓝光每日推送 - 2026-12-16",
+      "items": [
+        {
+          "section": "🎬 海外流媒体 & 蓝光新上线",
+          "tag": "流媒体上线",
+          "title": "纳尼亚传奇：魔法师的外甥（Narnia: The Magician's Nephew）",
+          "summary": "Netflix 已发布新官方预告与海报，影片定档 2027 年 2 月 12 日北美院线上映，2027 年 4 月 2 日上线 Netflix 流媒体。由 Greta Gerwig 执导的史诗奇幻新作，改编自 C.S. 刘易斯经典系列的开篇故事，被视为 Netflix 重磅年度巨制。",
+          "badge": "",
+          "link": "https://whentostream.com/netflix-unveils-new-official-trailer-poster-for-greta-gerwigs-narnia-the-magicians-nephew/",
+          "link_text": "查看发行详情 →"
+        },
+        {
+          "section": "🎬 海外流媒体 & 蓝光新上线",
+          "tag": "流媒体上线",
+          "title": "星条红与皇室金 2（Red, White & Royal Wedding）",
+          "summary": "Amazon MGM 曝光首张海报，这部大热浪漫喜剧续作将于 2027 年 2 月 10 日上线 Prime Video。延续前作「美国总统之子 × 英国王子」的高人气 CP 设定，续集将聚焦皇室婚礼，备受腐女与浪漫喜剧爱好者期待。",
+          "badge": "",
+          "link": "https://whentostream.com/amazon-mgm-studios-unveils-first-poster-sets-prime-video-streaming-premiere-date-for-red-white-royal-wedding/",
+          "link_text": "查看发行详情 →"
+        },
+        {
+          "section": "🎬 海外流媒体 & 蓝光新上线",
+          "tag": "新发蓝光",
+          "title": "蜘蛛侠：崭新之日（Spider-Man: Brand New Day）4K/蓝光",
+          "summary": "索尼 2026 年新片，12 月 15 日发行 4K 蓝光与标准蓝光。讲述被遗忘的彼得·帕克独自以蜘蛛侠身份生活，在重重压力下面临危险转变与强敌现身，是该系列的全新篇章。",
+          "badge": "",
+          "link": "https://www.blu-ray.com/movies/Spider-Man-Brand-New-Day-4K-Blu-ray/414973/",
+          "link_text": "查看发行详情 →"
+        },
+        {
+          "section": "🎬 海外流媒体 & 蓝光新上线",
+          "tag": "新发蓝光",
+          "title": "黑道家族：完整剧集 4K（The Sopranos: The Complete Series 4K）",
+          "summary": "华纳将于 12 月 15 日发行这部 HBO 传奇美剧的完整剧集 4K 蓝光套装，全剧近 78 小时。作为公认的美剧巅峰之作，黑帮大佬 Tony Soprano 的家庭与江湖双重人生首次以 4K 画质完整呈现，收藏价值极高。",
+          "badge": "",
+          "link": "https://www.blu-ray.com/movies/The-Sopranos-The-Complete-Series-4K-Blu-ray/415363/",
+          "link_text": "查看发行详情 →"
+        },
+        {
+          "section": "⭐ 海外热门电影 & 剧集（豆瓣 ≥ 6.5）",
+          "tag": "海外电影",
+          "title": "海豹小子",
+          "summary": "欧美近期新片，以人与海洋动物之间的羁绊为核心的情感故事，画面清新治愈。适合喜欢温暖系、动物题材，想在轻松氛围中获得一段情感抚慰的观众。",
+          "badge": "豆瓣 6.7",
+          "link": "https://movie.douban.com/subject/36877090/",
+          "link_text": "查看豆瓣详情 →"
+        },
+        {
+          "section": "⭐ 海外热门电影 & 剧集（豆瓣 ≥ 6.5）",
+          "tag": "海外电影",
+          "title": "泥面人",
+          "summary": "欧美口碑新作，以强烈的视觉风格与社会隐喻著称，讲述底层小人物在困境中挣扎求生的故事，观感生猛且后劲十足。适合偏爱作者性表达、不惧粗粝质感的资深影迷。",
+          "badge": "豆瓣 7.6",
+          "link": "https://movie.douban.com/subject/37154591/",
+          "link_text": "查看豆瓣详情 →"
+        },
+        {
+          "section": "⭐ 海外热门电影 & 剧集（豆瓣 ≥ 6.5）",
+          "tag": "海外剧集",
+          "title": "伦敦只有谋杀",
+          "summary": "英式悬疑剧集，将伦敦的城市风情与精巧的推理叙事巧妙结合，角色群像鲜活、节奏松弛有度。适合喜欢《只有谋杀在纽约》式轻幽默悬疑，享受解谜趣味又不想压力过大的观众。",
+          "badge": "豆瓣 8.1",
+          "link": "https://movie.douban.com/subject/37809855/",
+          "link_text": "查看豆瓣详情 →"
+        },
+        {
+          "section": "⭐ 海外热门电影 & 剧集（豆瓣 ≥ 6.5）",
+          "tag": "海外剧集",
+          "title": "恋爱陷阱大实验",
+          "summary": "日剧新作，以「恋爱实验」为设定切入现代年轻人的情感关系，既甜蜜又带点心机博弈的趣味。适合日剧爱好者与喜欢观察两性心理、追求轻松追剧体验的观众。",
+          "badge": "豆瓣 8.1",
+          "link": "https://movie.douban.com/subject/39061738/",
+          "link_text": "查看豆瓣详情 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "🎬 海外流媒体 & 蓝光新上线 【流媒体上线】纳尼亚传奇：魔法师的外甥（Narnia: The Magician's Nephew） Netflix 已发布新官方预告与海报，影片定档 2027 年 2 月 12 日北美院线上映，2027 年 4 月 2 日上线 Netflix 流媒体。由 Greta Gerwig 执导的史诗奇幻新作，改编自 C.S. 刘易斯经典系列的开篇故事，被视为 Netflix 重磅年度巨制。 查看发行详情 → 【流媒体上线】星条红与皇室金 2（Red, White & Royal Wedding） Amazon MGM 曝光首张海报，这部大热浪漫喜剧续作将于 2027 年 2 月 10 日上线 Prime Video。延续前作「美国总统之子 × 英国王子」的高人气 CP 设定，续集将聚焦皇室婚礼，备受腐女与浪漫喜剧爱好者期待。 查看发行详情 → 【新发蓝光】蜘蛛侠：崭新之日（Spider-Man: Brand New Day）4K/蓝光 索尼 2026 年新片，12 月 15 日发行 4K 蓝光与标准蓝光。讲述被遗忘的彼得·帕克独自以蜘蛛侠身份生活，在重重压力下面临危险转变与强敌现身，是该系列的全新篇章。 查看发行详情 → 【新发蓝光】黑道家族：完整剧集 4K（The Sopranos: The Complete Series 4K） 华纳将于 12 月 15 日发行这部 HBO 传奇美剧的完整剧集 4K 蓝光套装，全剧近 78 小时。作为公认的美剧巅峰之作，黑帮大佬 Tony Soprano 的家庭与江湖双重人生首次以 4K 画质完整呈现，收藏价值极高。 查看发行详情 → ⭐ 海外热门电影 & 剧集（豆瓣 ≥ 6.5） 【海外电影】海豹小子 豆瓣 6.7 欧美近期新片，以人与海洋动物之间的羁绊为核心的情感故事，画面清新治愈。适合喜欢温暖系、动物题材，想在轻松氛围中获得一段情感抚慰的观众。 查看豆瓣详情 → 【海外电影】泥面人 豆瓣 7.6 欧美口碑新作，以强烈的视觉风格与社会隐喻著称，讲述底层小人物在困境中挣扎求生的故事，观感生猛且后劲十足。适合偏爱作者性表达、不惧粗粝质感的资深影迷。 查看豆瓣详情 → 【海外剧集】伦敦只有谋杀 豆瓣 8.1 英式悬疑剧集，将伦敦的城市风情与精巧的推理叙事巧妙结合，角色群像鲜活、节奏松弛有度。适合喜欢《只有谋杀在纽约》式轻幽默悬疑，享受解谜趣味又不想压力过大的观众。 查看豆瓣详情 → 【海外剧集】恋爱陷阱大实验 豆瓣 8.1 日剧新作，以「恋爱实验」为设定切入现代年轻人的情感关系，既甜蜜又带点心机博弈的趣味。适合日剧爱好者与喜欢观察两性心理、追求轻松追剧体验的观众。 查看豆瓣详情 →"
+    },
     {
       "id": "crypto-2026-12-16",
       "category": "crypto",
