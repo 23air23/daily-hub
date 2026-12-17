@@ -1,6 +1,62 @@
 {
-  "updated_at": "2026-12-17 04:24:19",
+  "updated_at": "2026-12-17 11:37:08",
   "entries": [
+    {
+      "id": "ai-2026-12-17",
+      "category": "ai",
+      "date": "2026-12-17",
+      "created_at": "2026-12-17 11:37:08",
+      "title": "AI 新模型与工具早报 - 2026-12-17",
+      "items": [
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "Google DeepMind 发布网络安全专用模型 Gemini Titanium",
+          "summary": "专为网络防御打造的垂直领域模型，官方称 5 名安全研究员借助它在 48 小时内发现超过 100 个此前未知的零日漏洞。适合渗透测试、漏洞挖掘等安全场景，但双刃剑属性也带来攻防滥用风险。",
+          "badge": "",
+          "link": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "Google 发布音乐模型 Lyria 4：可基于用户哼唱/吉他片段生成完整歌曲",
+          "summary": "支持上传自己的录音（如吉他 riff、哼唱旋律）作为起点，并可通过文本提示单独编辑歌曲段落、歌词和分轨（stems），无需整轨重新生成。适合音乐创作者快速编曲与迭代，已开始灰度推送。",
+          "badge": "",
+          "link": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "实测",
+          "title": "花钱实测谷歌 Nano Banana 3 拆图层：国产 RabbitVis 更能打",
+          "summary": "量子位实测对比图像图层拆分能力：早 4 个月发布的国产 RabbitVis 可拆 122 层且成本仅为约一半，Nano Banana 3 在该细分能力上仍有差距。适合需要精细图像分层编辑的设计场景参考。",
+          "badge": "",
+          "link": "https://www.qbitai.com/2026/12/517585.html",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "模思智能发布全双工实时交互系统 MOSS-Live 1.1",
+          "summary": "MOSS-Live 1.1 迭代版聚焦\"持续在线\"的全双工实时语音交互，可支撑语音助手、AI 陪伴类硬件等低延迟对话场景。适合关注端侧/实时多模态交互产品的开发者关注。",
+          "badge": "",
+          "link": "https://www.qbitai.com/2026/12/517531.html",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "Datasette 生态密集更新：Enrichments 0.7a0 支持 Agent、核心版 1.0a49 新增列提取",
+          "summary": "Simon Willison 连发多个版本：datasette-enrichments 0.7a0 新增 Datasette Agent 支持，可让 AI Agent 自动对表格逐行做地理编码、正则抽取等富化操作；核心版 1.0a49 支持将列提取为带外键引用的新表。适合做数据分析与 AI 自动化数据处理的用户。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【新模型】Google DeepMind 发布网络安全专用模型 Gemini Titanium 专为网络防御打造的垂直领域模型，官方称 5 名安全研究员借助它在 48 小时内发现超过 100 个此前未知的零日漏洞。适合渗透测试、漏洞挖掘等安全场景，但双刃剑属性也带来攻防滥用风险。 查看原文 → 【新模型】Google 发布音乐模型 Lyria 4：可基于用户哼唱/吉他片段生成完整歌曲 支持上传自己的录音（如吉他 riff、哼唱旋律）作为起点，并可通过文本提示单独编辑歌曲段落、歌词和分轨（stems），无需整轨重新生成。适合音乐创作者快速编曲与迭代，已开始灰度推送。 查看原文 → 【实测】花钱实测谷歌 Nano Banana 3 拆图层：国产 RabbitVis 更能打 量子位实测对比图像图层拆分能力：早 4 个月发布的国产 RabbitVis 可拆 122 层且成本仅为约一半，Nano Banana 3 在该细分能力上仍有差距。适合需要精细图像分层编辑的设计场景参考。 查看原文 → 【新模型】模思智能发布全双工实时交互系统 MOSS-Live 1.1 MOSS-Live 1.1 迭代版聚焦\"持续在线\"的全双工实时语音交互，可支撑语音助手、AI 陪伴类硬件等低延迟对话场景。适合关注端侧/实时多模态交互产品的开发者关注。 查看原文 → 【新工具】Datasette 生态密集更新：Enrichments 0.7a0 支持 Agent、核心版 1.0a49 新增列提取 Simon Willison 连发多个版本：datasette-enrichments 0.7a0 新增 Datasette Agent 支持，可让 AI Agent 自动对表格逐行做地理编码、正则抽取等富化操作；核心版 1.0a49 支持将列提取为带外键引用的新表。适合做数据分析与 AI 自动化数据处理的用户。 查看原文 →"
+    },
     {
       "id": "movie-2026-12-17",
       "category": "movie",
