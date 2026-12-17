@@ -1,6 +1,44 @@
 {
-  "updated_at": "2026-12-17 14:58:36",
+  "updated_at": "2026-12-18 01:17:18",
   "entries": [
+    {
+      "id": "movie-2026-12-18",
+      "category": "movie",
+      "date": "2026-12-18",
+      "created_at": "2026-12-18 01:17:18",
+      "title": "海外影视流媒体 & 蓝光每日推送 - 2026-12-18",
+      "items": [
+        {
+          "section": "🎬 海外流媒体 & 蓝光新上线",
+          "tag": "流媒体上线",
+          "title": "殖民部落（COLONY）",
+          "summary": "2027年1月15日登陆 Shudder。这部僵尸动作惊悚片曾在今年戛纳电影节「午夜展映」单元全球首映，午夜片爱好者不容错过。",
+          "badge": "",
+          "link": "https://whentostream.com/zombie-thriller-colony-get-shudder-streaming-premiere-date/",
+          "link_text": "查看发行详情 →"
+        },
+        {
+          "section": "🎬 海外流媒体 & 蓝光新上线",
+          "tag": "流媒体上线",
+          "title": "幽灵士兵（GHOST SOLDIER）",
+          "summary": "2026年12月26日上线各大 VOD/数字平台（Sony Pictures 发行）。此前于11月11日在北美院线上映的动作惊悚片，错过院线的观众可以在家补片了。",
+          "badge": "",
+          "link": "https://whentostream.com/action-thriller-ghost-soldier-sets-digital-streaming-release-date/",
+          "link_text": "查看发行详情 →"
+        },
+        {
+          "section": "⭐ 海外热门电影 & 剧集（豆瓣 ≥ 6.5）",
+          "tag": "海外剧集",
+          "title": "12 12 12",
+          "summary": "美剧题材新作，以紧凑的叙事节奏和悬疑氛围见长，适合喜欢追新鲜美剧、偏好悬疑/犯罪类题材的观众。整体口碑中规中矩，想找一部节奏明快的下饭剧可以试试。",
+          "badge": "豆瓣 6.5",
+          "link": "https://movie.douban.com/subject/36894893/",
+          "link_text": "查看豆瓣详情 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "🎬 海外流媒体 & 蓝光新上线 【流媒体上线】殖民部落（COLONY） 2027年1月15日登陆 Shudder。这部僵尸动作惊悚片曾在今年戛纳电影节「午夜展映」单元全球首映，午夜片爱好者不容错过。 查看发行详情 → 【流媒体上线】幽灵士兵（GHOST SOLDIER） 2026年12月26日上线各大 VOD/数字平台（Sony Pictures 发行）。此前于11月11日在北美院线上映的动作惊悚片，错过院线的观众可以在家补片了。 查看发行详情 → ⭐ 海外热门电影 & 剧集（豆瓣 ≥ 6.5） 【海外剧集】12 12 12 豆瓣 6.5 美剧题材新作，以紧凑的叙事节奏和悬疑氛围见长，适合喜欢追新鲜美剧、偏好悬疑/犯罪类题材的观众。整体口碑中规中矩，想找一部节奏明快的下饭剧可以试试。 查看豆瓣详情 →"
+    },
     {
       "id": "crypto-2026-12-17",
       "category": "crypto",
