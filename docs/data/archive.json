@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-17 11:37:08",
+  "updated_at": "2026-12-17 14:58:36",
   "entries": [
+    {
+      "id": "crypto-2026-12-17",
+      "category": "crypto",
+      "date": "2026-12-17",
+      "created_at": "2026-12-17 14:58:36",
+      "title": "区块链重要新闻每日早报 - 2026-12-17",
+      "items": [
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "比特币跌破 4.3 万美元，ETF 四日持续净流出近 8 亿美元",
+          "summary": "比特币跌破 4.3 万美元，现货 ETF 连续四日净流出合计约 7.8 亿美元，几乎抹平上周 8.09 亿美元净流入。市场担忧情绪升至\"极度恐惧\"区间，触发因素包括本周英国、日本可能的加息以及中美贸易紧张再起，技术上若失守支撑，年底前或下探 4 万美元。",
+          "badge": "",
+          "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "SEC 员工表态：部分 DeFi 借贷活动无需注册为证券",
+          "summary": "SEC 员工澄清，某些 DeFi 借贷池不在证券注册要求范围之内，这是监管机构对去中心化借贷监管框架的重要表态。目前去中心化借贷协议锁仓量近 370 亿美元，Aave 和 Morpho 占据市场一半以上，该声明将为行业合规方向提供关键参照，后续保险库（vaults）的监管路径仍待明确。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Tether 累计购入超 11 万枚 BTC，持仓价值约 56.8 亿美元",
+          "summary": "据 Arkham 监测，Tether 自 2022 年 9 月以来通过 Bitfinex 完成 21 次购买，累计购入 111,561 枚 BTC，平均买入价约 50,944 美元。稳定币发行方持续增持 BTC，被视为行业长期信心的重要信号，也为比特币提供了机构级需求支撑。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/newsflash/548035",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Robinhood 向 OCC 申请联邦信托银行牌照，瞄准加密托管业务",
+          "summary": "继 OKX 和 MoonPay 之后，Robinhood 也向美国货币监理署（OCC）申请全国信托银行牌照，以提供加密资产托管服务。主流金融科技公司密集申请联邦牌照，反映行业正加速嵌入美国正规银行监管体系，为合规托管和机构业务铺路。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "量子风险敞口 BTC 减少 91.9 万枚，交易所主导大规模地址迁移",
+          "summary": "据 CryptoQuant 数据，面临量子计算攻击风险的比特币供应量减少 91.9 万枚，其中大部分来自 Binance 和 Upbit 将超 70 万枚 BTC 转入隐藏公钥的地址。与此同时，AI 辅助研究声称在破解椭圆曲线密码学上取得理论进展，但方法仍不实用，以太坊基金会 Justin Drake 呼吁 Tornado Cash 用户数日内撤出资金，抗量子迁移正成为全行业议题。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Initia 遭遇第三次攻击，损失 350 万美元，两个月累计损失 680 万美元",
+          "summary": "公链项目 Initia 再遭 350 万美元漏洞攻击，这是自 10 月底以来的第三次安全事件，累计损失约 680 万美元。频繁的安全漏洞凸显新兴公链基础设施的审计与风控短板，对同类项目的安全建设敲响警钟。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【宏观与监管】比特币跌破 4.3 万美元，ETF 四日持续净流出近 8 亿美元 比特币跌破 4.3 万美元，现货 ETF 连续四日净流出合计约 7.8 亿美元，几乎抹平上周 8.09 亿美元净流入。市场担忧情绪升至\"极度恐惧\"区间，触发因素包括本周英国、日本可能的加息以及中美贸易紧张再起，技术上若失守支撑，年底前或下探 4 万美元。 查看原文 → 【宏观与监管】SEC 员工表态：部分 DeFi 借贷活动无需注册为证券 SEC 员工澄清，某些 DeFi 借贷池不在证券注册要求范围之内，这是监管机构对去中心化借贷监管框架的重要表态。目前去中心化借贷协议锁仓量近 370 亿美元，Aave 和 Morpho 占据市场一半以上，该声明将为行业合规方向提供关键参照，后续保险库（vaults）的监管路径仍待明确。 查看原文 → 【行业大事件】Tether 累计购入超 11 万枚 BTC，持仓价值约 56.8 亿美元 据 Arkham 监测，Tether 自 2022 年 9 月以来通过 Bitfinex 完成 21 次购买，累计购入 111,561 枚 BTC，平均买入价约 50,944 美元。稳定币发行方持续增持 BTC，被视为行业长期信心的重要信号，也为比特币提供了机构级需求支撑。 查看原文 → 【行业大事件】Robinhood 向 OCC 申请联邦信托银行牌照，瞄准加密托管业务 继 OKX 和 MoonPay 之后，Robinhood 也向美国货币监理署（OCC）申请全国信托银行牌照，以提供加密资产托管服务。主流金融科技公司密集申请联邦牌照，反映行业正加速嵌入美国正规银行监管体系，为合规托管和机构业务铺路。 查看原文 → 【生态与技术】量子风险敞口 BTC 减少 91.9 万枚，交易所主导大规模地址迁移 据 CryptoQuant 数据，面临量子计算攻击风险的比特币供应量减少 91.9 万枚，其中大部分来自 Binance 和 Upbit 将超 70 万枚 BTC 转入隐藏公钥的地址。与此同时，AI 辅助研究声称在破解椭圆曲线密码学上取得理论进展，但方法仍不实用，以太坊基金会 Justin Drake 呼吁 Tornado Cash 用户数日内撤出资金，抗量子迁移正成为全行业议题。 查看原文 → 【行业大事件】Initia 遭遇第三次攻击，损失 350 万美元，两个月累计损失 680 万美元 公链项目 Initia 再遭 350 万美元漏洞攻击，这是自 10 月底以来的第三次安全事件，累计损失约 680 万美元。频繁的安全漏洞凸显新兴公链基础设施的审计与风控短板，对同类项目的安全建设敲响警钟。 查看原文 →"
+    },
     {
       "id": "ai-2026-12-17",
       "category": "ai",
