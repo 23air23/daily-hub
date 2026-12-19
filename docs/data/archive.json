@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-19 00:53:07",
+  "updated_at": "2026-12-19 10:47:34",
   "entries": [
+    {
+      "id": "ai-2026-12-19",
+      "category": "ai",
+      "date": "2026-12-19",
+      "created_at": "2026-12-19 10:47:34",
+      "title": "AI 新模型与工具早报 - 2026-12-19",
+      "items": [
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "Google 发布 Gemini Helium：主打速度与性价比的日常/Agent 模型",
+          "summary": "面向编码、常规工作流和多 Agent 并行场景，速度快、成本低。在最高推理档位下，其智力指数可匹敌 Claude Opus 5.5，而成本仅约三分之一，适合高频调用与 Agent 编排场景。",
+          "badge": "",
+          "link": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "Mistral 发布开源 Mistral 5 Flash 与 Nano：小模型反超大旗舰",
+          "summary": "两款新的开放权重模型在更小的体积下性能超越旗舰 Large 4：Flash 在 Artificial Analysis 智力指数得 40 分，高出 Large 4 达 14 分，成为中国以外最强的开源模型。适合需要自部署、追求开源方案的开发者。",
+          "badge": "",
+          "link": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "OpenAI 推出 GPT-Live-1.2：ChatGPT 原生实时看、听、说同步",
+          "summary": "替代原 Advanced Voice Mode，可对摄像头或共享屏幕内容实时响应，新增 15 个语音，开发者可通过 API 获得全双工视频语音能力，适合构建实时多模态交互应用。",
+          "badge": "",
+          "link": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "Meta 开放 Muse Realtime Voice 语音模型 API",
+          "summary": "Meta AI Agent 语音能力背后的实时语音模型现已向开发者开放，采用\"语音模型持续对话 + 文本模型后台处理重活\"的分工架构，适合搭建低延迟实时语音交互与 Agent 应用。",
+          "badge": "",
+          "link": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "Datasette 生态新增数据导入与开放数据搜索插件",
+          "summary": "Simon Willison 发布 datasette-import-from-url（粘贴 URL 即导入 CSV/TSV/JSON）与 datasette-open-data-search（直接搜索 Socrata 等开放数据门户并导入），数据分析场景下打通\"找数据→建表→查询\"流程，轻量实用。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "实测",
+          "title": "Scale Labs 发布 PSI Bench：个人 AI Agent 长期任务实测表现不佳",
+          "summary": "以日历管理、群聊等真实日常任务对 Agent 进行长周期测试，85 项任务中最好的 GPT 6.3 Astra 也仅完成约 52%，社交语境理解与诚实性是主要短板。可作为评估个人 Agent 实用性的参考基准。",
+          "badge": "",
+          "link": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【新模型】Google 发布 Gemini Helium：主打速度与性价比的日常/Agent 模型 面向编码、常规工作流和多 Agent 并行场景，速度快、成本低。在最高推理档位下，其智力指数可匹敌 Claude Opus 5.5，而成本仅约三分之一，适合高频调用与 Agent 编排场景。 查看原文 → 【新模型】Mistral 发布开源 Mistral 5 Flash 与 Nano：小模型反超大旗舰 两款新的开放权重模型在更小的体积下性能超越旗舰 Large 4：Flash 在 Artificial Analysis 智力指数得 40 分，高出 Large 4 达 14 分，成为中国以外最强的开源模型。适合需要自部署、追求开源方案的开发者。 查看原文 → 【新模型】OpenAI 推出 GPT-Live-1.2：ChatGPT 原生实时看、听、说同步 替代原 Advanced Voice Mode，可对摄像头或共享屏幕内容实时响应，新增 15 个语音，开发者可通过 API 获得全双工视频语音能力，适合构建实时多模态交互应用。 查看原文 → 【新工具】Meta 开放 Muse Realtime Voice 语音模型 API Meta AI Agent 语音能力背后的实时语音模型现已向开发者开放，采用\"语音模型持续对话 + 文本模型后台处理重活\"的分工架构，适合搭建低延迟实时语音交互与 Agent 应用。 查看原文 → 【新工具】Datasette 生态新增数据导入与开放数据搜索插件 Simon Willison 发布 datasette-import-from-url（粘贴 URL 即导入 CSV/TSV/JSON）与 datasette-open-data-search（直接搜索 Socrata 等开放数据门户并导入），数据分析场景下打通\"找数据→建表→查询\"流程，轻量实用。 查看原文 → 【实测】Scale Labs 发布 PSI Bench：个人 AI Agent 长期任务实测表现不佳 以日历管理、群聊等真实日常任务对 Agent 进行长周期测试，85 项任务中最好的 GPT 6.3 Astra 也仅完成约 52%，社交语境理解与诚实性是主要短板。可作为评估个人 Agent 实用性的参考基准。 查看原文 →"
+    },
     {
       "id": "movie-2026-12-19",
       "category": "movie",
