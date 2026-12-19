@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-19 14:00:08",
+  "updated_at": "2026-12-19 23:59:57",
   "entries": [
+    {
+      "id": "movie-2026-12-19",
+      "category": "movie",
+      "date": "2026-12-19",
+      "created_at": "2026-12-19 23:59:57",
+      "title": "海外影视流媒体 & 蓝光每日推送 - 2026-12-19",
+      "items": [
+        {
+          "section": "🎬 海外流媒体 & 蓝光新上线",
+          "tag": "流媒体上线",
+          "title": "巴迪（BUDDY）",
+          "summary": "2027年1月1日登陆 Shudder。Casper Kelly 执导的超自然黑色喜剧砍杀片，曾入围圣丹斯电影节午夜单元，将砍杀类型玩出荒诞反转，适合喜欢低成本创意惊悚的影迷。",
+          "badge": "",
+          "link": "https://whentostream.com/casper-kellys-supernatural-black-comedy-slasher-buddy-gets-shudder-streaming-premiere-date/",
+          "link_text": "查看发行详情 →"
+        },
+        {
+          "section": "🎬 海外流媒体 & 蓝光新上线",
+          "tag": "流媒体上线",
+          "title": "鬼影迷踪（GHOST IN THE CELL）",
+          "summary": "2027年1月29日登陆 Shudder。印尼名导 Joko Anwar（《撒旦的奴隶》）操刀的动作恐怖喜剧，2026年柏林电影节全球首映，动作与恐怖混搭的类型混血儿，值得恐怖片爱好者关注。",
+          "badge": "",
+          "link": "https://whentostream.com/joko-anwars-horror-comedy-ghost-in-the-cell-gets-shudder-streaming-premiere-date/",
+          "link_text": "查看发行详情 →"
+        },
+        {
+          "section": "⭐ 海外热门电影 & 剧集（豆瓣 ≥ 6.5）",
+          "tag": "海外剧集",
+          "title": "头条背后：琼贝妮·拉姆齐谋杀案",
+          "summary": "美国罪案纪实剧集，聚焦轰动全美的琼贝妮·拉姆齐谋杀悬案，梳理数十年来的调查进展与媒体风波。适合真实罪案（True Crime）爱好者，节奏克制、注重案件细节还原，无猎奇渲染。",
+          "badge": "豆瓣 6.7",
+          "link": "https://movie.douban.com/subject/36806761/",
+          "link_text": "查看豆瓣详情 →"
+        },
+        {
+          "section": "⭐ 海外热门电影 & 剧集（豆瓣 ≥ 6.5）",
+          "tag": "海外剧集",
+          "title": "神之珠",
+          "summary": "韩国奇幻题材剧集，围绕神秘宝物展开权谋与人性的博弈，制作规格与美术风格颇具野心。喜欢韩式奇幻悬疑、不排斥中等体量群像叙事的观众可以一试。",
+          "badge": "豆瓣 6.5",
+          "link": "https://movie.douban.com/subject/36833253/",
+          "link_text": "查看豆瓣详情 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "🎬 海外流媒体 & 蓝光新上线 【流媒体上线】巴迪（BUDDY） 2027年1月1日登陆 Shudder。Casper Kelly 执导的超自然黑色喜剧砍杀片，曾入围圣丹斯电影节午夜单元，将砍杀类型玩出荒诞反转，适合喜欢低成本创意惊悚的影迷。 查看发行详情 → 【流媒体上线】鬼影迷踪（GHOST IN THE CELL） 2027年1月29日登陆 Shudder。印尼名导 Joko Anwar（《撒旦的奴隶》）操刀的动作恐怖喜剧，2026年柏林电影节全球首映，动作与恐怖混搭的类型混血儿，值得恐怖片爱好者关注。 查看发行详情 → ⭐ 海外热门电影 & 剧集（豆瓣 ≥ 6.5） 【海外剧集】头条背后：琼贝妮·拉姆齐谋杀案 豆瓣 6.7 美国罪案纪实剧集，聚焦轰动全美的琼贝妮·拉姆齐谋杀悬案，梳理数十年来的调查进展与媒体风波。适合真实罪案（True Crime）爱好者，节奏克制、注重案件细节还原，无猎奇渲染。 查看豆瓣详情 → 【海外剧集】神之珠 豆瓣 6.5 韩国奇幻题材剧集，围绕神秘宝物展开权谋与人性的博弈，制作规格与美术风格颇具野心。喜欢韩式奇幻悬疑、不排斥中等体量群像叙事的观众可以一试。 查看豆瓣详情 →"
+    },
     {
       "id": "crypto-2026-12-19",
       "category": "crypto",
@@ -130,71 +177,6 @@
       ],
       "html": "",
       "plain_text": "【新模型】Google 发布 Gemini Helium：主打速度与性价比的日常/Agent 模型 面向编码、常规工作流和多 Agent 并行场景，速度快、成本低。在最高推理档位下，其智力指数可匹敌 Claude Opus 5.5，而成本仅约三分之一，适合高频调用与 Agent 编排场景。 查看原文 → 【新模型】Mistral 发布开源 Mistral 5 Flash 与 Nano：小模型反超大旗舰 两款新的开放权重模型在更小的体积下性能超越旗舰 Large 4：Flash 在 Artificial Analysis 智力指数得 40 分，高出 Large 4 达 14 分，成为中国以外最强的开源模型。适合需要自部署、追求开源方案的开发者。 查看原文 → 【新模型】OpenAI 推出 GPT-Live-1.2：ChatGPT 原生实时看、听、说同步 替代原 Advanced Voice Mode，可对摄像头或共享屏幕内容实时响应，新增 15 个语音，开发者可通过 API 获得全双工视频语音能力，适合构建实时多模态交互应用。 查看原文 → 【新工具】Meta 开放 Muse Realtime Voice 语音模型 API Meta AI Agent 语音能力背后的实时语音模型现已向开发者开放，采用\"语音模型持续对话 + 文本模型后台处理重活\"的分工架构，适合搭建低延迟实时语音交互与 Agent 应用。 查看原文 → 【新工具】Datasette 生态新增数据导入与开放数据搜索插件 Simon Willison 发布 datasette-import-from-url（粘贴 URL 即导入 CSV/TSV/JSON）与 datasette-open-data-search（直接搜索 Socrata 等开放数据门户并导入），数据分析场景下打通\"找数据→建表→查询\"流程，轻量实用。 查看原文 → 【实测】Scale Labs 发布 PSI Bench：个人 AI Agent 长期任务实测表现不佳 以日历管理、群聊等真实日常任务对 Agent 进行长周期测试，85 项任务中最好的 GPT 6.3 Astra 也仅完成约 52%，社交语境理解与诚实性是主要短板。可作为评估个人 Agent 实用性的参考基准。 查看原文 →"
-    },
-    {
-      "id": "movie-2026-12-19",
-      "category": "movie",
-      "date": "2026-12-19",
-      "created_at": "2026-12-19 00:53:07",
-      "title": "海外影视流媒体 & 蓝光每日推送 - 2026-12-19",
-      "items": [
-        {
-          "section": "🎬 海外流媒体 & 蓝光新上线",
-          "tag": "流媒体上线",
-          "title": "峡湾（FJORD）",
-          "summary": "2027年1月29日上线 Hulu。罗马尼亚名导克里斯蒂安·蒙吉（Cristian Mungiu）的新作，今年戛纳电影节斩获金棕榈大奖，NEON 出品，是近期最值得补课的颁奖季系作品之一。",
-          "badge": "",
-          "link": "https://whentostream.com/cristian-mungius-palme-dor-winner-fjord-sets-hulu-streaming-premiere-date/",
-          "link_text": "查看发行详情 →"
-        },
-        {
-          "section": "🎬 海外流媒体 & 蓝光新上线",
-          "tag": "流媒体上线",
-          "title": "希望（HOPE）",
-          "summary": "2027年1月22日上线 Hulu。这部科幻史诗级大作世界首映于今年戛纳电影节，随后登陆北美院线，科幻迷不容错过的口碑之作。",
-          "badge": "",
-          "link": "https://whentostream.com/sci-fi-epic-hope-sets-hulu-streaming-premiere-date/",
-          "link_text": "查看发行详情 →"
-        },
-        {
-          "section": "🎬 海外流媒体 & 蓝光新上线",
-          "tag": "流媒体上线",
-          "title": "遗忘之岛（Forgotten Island）",
-          "summary": "2027年1月1日上线 Peacock。环球与梦工厂动画联手打造的冒险动画，去年9月院线上映后口碑不俗，非常适合全家观看的贺岁档选择。",
-          "badge": "",
-          "link": "https://whentostream.com/forgotten-island-sets-peacock-streaming-premiere-date/",
-          "link_text": "查看发行详情 →"
-        },
-        {
-          "section": "🎬 海外流媒体 & 蓝光新上线",
-          "tag": "流媒体上线",
-          "title": "麻烦熊（Nuisance Bear）",
-          "summary": "2027年2月5日上线 MUBI 及数字平台。这部广受好评的纪录片入围2026年圣丹斯电影节美国纪录片竞赛单元，以独特视角观察人熊冲突，纪录片爱好者值得关注。",
-          "badge": "",
-          "link": "https://whentostream.com/acclaimed-documentary-nuisance-bear-gets-mubi-digital-streaming-release-date/",
-          "link_text": "查看发行详情 →"
-        },
-        {
-          "section": "⭐ 海外热门电影 & 剧集（豆瓣 ≥ 6.5）",
-          "tag": "海外电影",
-          "title": "鬼影战士",
-          "summary": "欧美近期上映的新片，以动作/奇幻题材为主打，视觉场面颇具看点。适合喜欢轻松爽片、想在闲暇时来一场视听消遣的观众，整体口碑处于合格线之上的中等水准。",
-          "badge": "豆瓣 6.5",
-          "link": "https://movie.douban.com/subject/37424603/",
-          "link_text": "查看豆瓣详情 →"
-        },
-        {
-          "section": "⭐ 海外热门电影 & 剧集（豆瓣 ≥ 6.5）",
-          "tag": "海外剧集",
-          "title": "斯特莱克探案集：奔跑的坟墓（Strike: The Running Grave）",
-          "summary": "改编自 J.K. 罗琳（笔名罗伯特·加尔布雷思）同名小说的英剧侦探系列最新季，私家侦探斯特莱克与罗宾再度搭档破解复杂悬案。英式推理氛围扎实、双主角化学反应依旧出色，适合偏爱慢热精密推理与文学性改编的剧迷。",
-          "badge": "豆瓣 8.2",
-          "link": "https://movie.douban.com/subject/37110833/",
-          "link_text": "查看豆瓣详情 →"
-        }
-      ],
-      "html": "",
-      "plain_text": "🎬 海外流媒体 & 蓝光新上线 【流媒体上线】峡湾（FJORD） 2027年1月29日上线 Hulu。罗马尼亚名导克里斯蒂安·蒙吉（Cristian Mungiu）的新作，今年戛纳电影节斩获金棕榈大奖，NEON 出品，是近期最值得补课的颁奖季系作品之一。 查看发行详情 → 【流媒体上线】希望（HOPE） 2027年1月22日上线 Hulu。这部科幻史诗级大作世界首映于今年戛纳电影节，随后登陆北美院线，科幻迷不容错过的口碑之作。 查看发行详情 → 【流媒体上线】遗忘之岛（Forgotten Island） 2027年1月1日上线 Peacock。环球与梦工厂动画联手打造的冒险动画，去年9月院线上映后口碑不俗，非常适合全家观看的贺岁档选择。 查看发行详情 → 【流媒体上线】麻烦熊（Nuisance Bear） 2027年2月5日上线 MUBI 及数字平台。这部广受好评的纪录片入围2026年圣丹斯电影节美国纪录片竞赛单元，以独特视角观察人熊冲突，纪录片爱好者值得关注。 查看发行详情 → ⭐ 海外热门电影 & 剧集（豆瓣 ≥ 6.5） 【海外电影】鬼影战士 豆瓣 6.5 欧美近期上映的新片，以动作/奇幻题材为主打，视觉场面颇具看点。适合喜欢轻松爽片、想在闲暇时来一场视听消遣的观众，整体口碑处于合格线之上的中等水准。 查看豆瓣详情 → 【海外剧集】斯特莱克探案集：奔跑的坟墓（Strike: The Running Grave） 豆瓣 8.2 改编自 J.K. 罗琳（笔名罗伯特·加尔布雷思）同名小说的英剧侦探系列最新季，私家侦探斯特莱克与罗宾再度搭档破解复杂悬案。英式推理氛围扎实、双主角化学反应依旧出色，适合偏爱慢热精密推理与文学性改编的剧迷。 查看豆瓣详情 →"
     },
     {
       "id": "crypto-2026-12-18",
