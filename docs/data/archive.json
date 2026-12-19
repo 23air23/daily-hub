@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-19 10:47:34",
+  "updated_at": "2026-12-19 14:00:08",
   "entries": [
+    {
+      "id": "crypto-2026-12-19",
+      "category": "crypto",
+      "date": "2026-12-19",
+      "created_at": "2026-12-19 14:00:08",
+      "title": "区块链重要新闻每日早报 - 2026-12-19",
+      "items": [
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "SEC 出具无行动函，批准 Equiniti 与 Bullish 将传统股票转换为代币",
+          "summary": "SEC 员工向股票登记机构 Equiniti 与交易所 Bullish 发出无行动函，允许其将传统股票份额转换为链上代币，且不会建议采取执法行动。这是继本周 WisdomTree 之后SEC 第二次为代币化证券提供监管豁免，被视为美国在真实世界资产（RWA）代币化监管上进一步松绑的重要信号。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "比特币现货 ETF 终结连续六日净流出，以太坊 ETF 单日净流入 4300 万美元",
+          "summary": "据 SoSoValue 数据，12 月 18 日比特币现货 ETF 总净流入 1255.18 万美元，终结此前连续六日净流出，其中贝莱德 IBIT 净流入 1856.95 万美元（历史累计达 595.57 亿美元）。同日以太坊现货 ETF 总净流入 4299.98 万美元，贝莱德 ETHA 贡献 3790 万美元。机构资金回流或缓解近期抛压。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/newsflash/548883",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "比特币开发者修订抗量子升级方案“Waystone”，移除争议性“绊线”机制",
+          "summary": "由 Pieter Wuille 等核心开发者提出的比特币抗量子升级方案 \"Waystone\" 应对社区反弹作出修订，移除了原方案中未来强制禁用旧签名算法的 \"Tripwire\" 机制，改为优先让用户以更低门槛采用更强的密码学签名，将保护旧资产的控制权交还用户。该方案被视为 BTC 应对量子计算威胁的关键基础设施布局。",
+          "badge": "",
+          "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "以太坊开发者砍掉 20 项 Hegotá 提案，全力优先后量子安全迁移",
+          "summary": "以太坊开发者决定放弃 Hegotá 硬分叉中的 20 项改进提案，以集中资源优先推进网络的后量子密码学迁移。同日，去中心化 AI 网络 Bittensor 也宣布将验证节点签名迁移至抗量子算法，并可在治理决策后 5 分钟内激活紧急\"熔断开关\"。抗量子安全已从讨论议题升级为各主流协议的工程优先级。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Chainalysis：2026 年加密盗窃金额破纪录超 100 亿美元，朝鲜占约 86%",
+          "summary": "Chainalysis 报告显示，2026 年加密资产被盗金额突破 100 亿美元，是 2025 年的两倍以上，其中约 86% 与朝鲜黑客组织相关，攻击者越来越多地锁定大额持有钱包。同期 FBI 警告朝鲜 TraderTraitor 组织假冒\"CITA Lab\"公司，通过虚假招聘和恶意代码测试向加密公司 DevOps 员工植入木马，各机构需警惕供应链与社工攻击。",
+          "badge": "",
+          "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "日本执政党提议放宽信托型稳定币税务申报，为链上自由流通铺路",
+          "summary": "日本执政联盟提出放宽信托型（日元）稳定币的税务申报要求，现行规则导致此类稳定币难以在外部钱包间自由转移。若落地，将打通合规日元稳定币的链上流通瓶颈，为日本本土支付与 RWA 场景打开空间；另据消息，法国 2027 预算案最终未纳入稳定币兑换征税条款。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【宏观与监管】SEC 出具无行动函，批准 Equiniti 与 Bullish 将传统股票转换为代币 SEC 员工向股票登记机构 Equiniti 与交易所 Bullish 发出无行动函，允许其将传统股票份额转换为链上代币，且不会建议采取执法行动。这是继本周 WisdomTree 之后SEC 第二次为代币化证券提供监管豁免，被视为美国在真实世界资产（RWA）代币化监管上进一步松绑的重要信号。 查看原文 → 【宏观与监管】比特币现货 ETF 终结连续六日净流出，以太坊 ETF 单日净流入 4300 万美元 据 SoSoValue 数据，12 月 18 日比特币现货 ETF 总净流入 1255.18 万美元，终结此前连续六日净流出，其中贝莱德 IBIT 净流入 1856.95 万美元（历史累计达 595.57 亿美元）。同日以太坊现货 ETF 总净流入 4299.98 万美元，贝莱德 ETHA 贡献 3790 万美元。机构资金回流或缓解近期抛压。 查看原文 → 【生态与技术】比特币开发者修订抗量子升级方案“Waystone”，移除争议性“绊线”机制 由 Pieter Wuille 等核心开发者提出的比特币抗量子升级方案 \"Waystone\" 应对社区反弹作出修订，移除了原方案中未来强制禁用旧签名算法的 \"Tripwire\" 机制，改为优先让用户以更低门槛采用更强的密码学签名，将保护旧资产的控制权交还用户。该方案被视为 BTC 应对量子计算威胁的关键基础设施布局。 查看原文 → 【生态与技术】以太坊开发者砍掉 20 项 Hegotá 提案，全力优先后量子安全迁移 以太坊开发者决定放弃 Hegotá 硬分叉中的 20 项改进提案，以集中资源优先推进网络的后量子密码学迁移。同日，去中心化 AI 网络 Bittensor 也宣布将验证节点签名迁移至抗量子算法，并可在治理决策后 5 分钟内激活紧急\"熔断开关\"。抗量子安全已从讨论议题升级为各主流协议的工程优先级。 查看原文 → 【行业大事件】Chainalysis：2026 年加密盗窃金额破纪录超 100 亿美元，朝鲜占约 86% Chainalysis 报告显示，2026 年加密资产被盗金额突破 100 亿美元，是 2025 年的两倍以上，其中约 86% 与朝鲜黑客组织相关，攻击者越来越多地锁定大额持有钱包。同期 FBI 警告朝鲜 TraderTraitor 组织假冒\"CITA Lab\"公司，通过虚假招聘和恶意代码测试向加密公司 DevOps 员工植入木马，各机构需警惕供应链与社工攻击。 查看原文 → 【宏观与监管】日本执政党提议放宽信托型稳定币税务申报，为链上自由流通铺路 日本执政联盟提出放宽信托型（日元）稳定币的税务申报要求，现行规则导致此类稳定币难以在外部钱包间自由转移。若落地，将打通合规日元稳定币的链上流通瓶颈，为日本本土支付与 RWA 场景打开空间；另据消息，法国 2027 预算案最终未纳入稳定币兑换征税条款。 查看原文 →"
+    },
     {
       "id": "ai-2026-12-19",
       "category": "ai",
