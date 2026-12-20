@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-20 10:29:27",
+  "updated_at": "2026-12-20 13:58:22",
   "entries": [
+    {
+      "id": "crypto-2026-12-20",
+      "category": "crypto",
+      "date": "2026-12-20",
+      "created_at": "2026-12-20 13:58:22",
+      "title": "区块链重要新闻每日早报 - 2026-12-20",
+      "items": [
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "SEC 首次明确界定链上借贷池监管边界：不可更改合约无需注册",
+          "summary": "SEC 公司财务部发布《链上借贷池声明》，首次明确出借非证券类加密资产的特定无许可借贷池不构成证券发售，无需注册或豁免。判断核心在于\"回报控制权\"——合约不可更改或管理员权限不足以影响出借人收益的池子即被涵盖。这为 DeFi 借贷协议在美国的合规化运营提供了关键监管确定性。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/post/5214500",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "法国兴业银行将欧元稳定币 EURCV 纳入集团资金结算",
+          "summary": "法国兴业银行已将 SG-FORGE 发行的合规欧元稳定币 EURCV 整合至集团财资管理业务，用于内部资金流动结算，并借助 Cash-to-Stable 服务实现欧元 7×24 小时即时兑换。EURCV 符合欧盟 MiCA 法规，流通量约 6.68 亿枚、市值约 7.12 亿美元，12 月 16 日在以太坊上新铸 5 亿枚，标志着大型传统银行在真实资金结算场景中落地稳定币的重要一步。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/newsflash/549074",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "迪拜 VARA 向 Bitget 颁发交易所牌照，涵盖零售保证金交易",
+          "summary": "迪拜虚拟资产监管局（VARA）于 12 月 16 日向 Bitget 当地实体 BTGT MENA FZE 签发加密交易所服务牌照，授权向零售、合格及机构投资者提供现货与保证金交易，并支持迪拉姆充提。Bitget 表示上线前仍需取得运营批准。这是主流交易所合规化进入中东市场的又一进展。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/newsflash/549075",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "Canton Network 激活后量子签名，Base 与 Arbitrum 亦推进抗量子升级",
+          "summary": "面向金融机构的 Canton Network 在快速推进部署 11 天后正式激活后量子签名，但用户需将资产转入兼容钱包才能获得保护。与此同时，以太坊二层网络 Base 与 Arbitrum 也在推动量子-resistant 钱包升级，目标 2027 年前完成。抗量子安全正从议题变为头部基础设施的实际工程动作。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Gala 遭攻击损失 450 万美元，已审计 DeFi 协议 Panoptic、EVAA 各遭漏洞利用",
+          "summary": "Gala Games 的以太坊桥遭攻击损失约 450 万美元，团队暂停桥后被攻击者重新开启并继续抽走资金，研究人员将其与近期 Fusionist 攻击关联到同一团伙。同日，经过审计的 DeFi 协议 Panoptic 与 EVAA 在两起独立攻击中合计损失超 150 万美元，凸显审计对新型漏洞的局限性，跨协议关联攻击值得警惕。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "币安将于 12 月 21 日上线 USDC 结算的 TradFi 永续合约",
+          "summary": "币安计划于 12 月 21 日推出以 USDC 结算的\"TradFi 永续合约\"首批产品，将传统金融标的引入加密永续合约交易体系。此举进一步模糊 CeFi 与传统金融的边界，可能推动股票类、商品类资产的链上/平台化衍生品交易放量，是交易所产品线的标志性扩张。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/post/5214503",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【宏观与监管】SEC 首次明确界定链上借贷池监管边界：不可更改合约无需注册 SEC 公司财务部发布《链上借贷池声明》，首次明确出借非证券类加密资产的特定无许可借贷池不构成证券发售，无需注册或豁免。判断核心在于\"回报控制权\"——合约不可更改或管理员权限不足以影响出借人收益的池子即被涵盖。这为 DeFi 借贷协议在美国的合规化运营提供了关键监管确定性。 查看原文 → 【生态与技术】法国兴业银行将欧元稳定币 EURCV 纳入集团资金结算 法国兴业银行已将 SG-FORGE 发行的合规欧元稳定币 EURCV 整合至集团财资管理业务，用于内部资金流动结算，并借助 Cash-to-Stable 服务实现欧元 7×24 小时即时兑换。EURCV 符合欧盟 MiCA 法规，流通量约 6.68 亿枚、市值约 7.12 亿美元，12 月 16 日在以太坊上新铸 5 亿枚，标志着大型传统银行在真实资金结算场景中落地稳定币的重要一步。 查看原文 → 【宏观与监管】迪拜 VARA 向 Bitget 颁发交易所牌照，涵盖零售保证金交易 迪拜虚拟资产监管局（VARA）于 12 月 16 日向 Bitget 当地实体 BTGT MENA FZE 签发加密交易所服务牌照，授权向零售、合格及机构投资者提供现货与保证金交易，并支持迪拉姆充提。Bitget 表示上线前仍需取得运营批准。这是主流交易所合规化进入中东市场的又一进展。 查看原文 → 【生态与技术】Canton Network 激活后量子签名，Base 与 Arbitrum 亦推进抗量子升级 面向金融机构的 Canton Network 在快速推进部署 11 天后正式激活后量子签名，但用户需将资产转入兼容钱包才能获得保护。与此同时，以太坊二层网络 Base 与 Arbitrum 也在推动量子-resistant 钱包升级，目标 2027 年前完成。抗量子安全正从议题变为头部基础设施的实际工程动作。 查看原文 → 【行业大事件】Gala 遭攻击损失 450 万美元，已审计 DeFi 协议 Panoptic、EVAA 各遭漏洞利用 Gala Games 的以太坊桥遭攻击损失约 450 万美元，团队暂停桥后被攻击者重新开启并继续抽走资金，研究人员将其与近期 Fusionist 攻击关联到同一团伙。同日，经过审计的 DeFi 协议 Panoptic 与 EVAA 在两起独立攻击中合计损失超 150 万美元，凸显审计对新型漏洞的局限性，跨协议关联攻击值得警惕。 查看原文 → 【行业大事件】币安将于 12 月 21 日上线 USDC 结算的 TradFi 永续合约 币安计划于 12 月 21 日推出以 USDC 结算的\"TradFi 永续合约\"首批产品，将传统金融标的引入加密永续合约交易体系。此举进一步模糊 CeFi 与传统金融的边界，可能推动股票类、商品类资产的链上/平台化衍生品交易放量，是交易所产品线的标志性扩张。 查看原文 →"
+    },
     {
       "id": "ai-2026-12-20",
       "category": "ai",
