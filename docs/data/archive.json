@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-20 13:58:22",
+  "updated_at": "2026-12-21 00:17:00",
   "entries": [
+    {
+      "id": "movie-2026-12-21",
+      "category": "movie",
+      "date": "2026-12-21",
+      "created_at": "2026-12-21 00:17:00",
+      "title": "海外影视流媒体 & 蓝光每日推送 - 2026-12-21",
+      "items": [
+        {
+          "section": "🎬 海外流媒体 & 蓝光新上线",
+          "tag": "流媒体上线",
+          "title": "埃比尼泽（EBENEZER）",
+          "summary": "12 月 29 日登陆各数字/VOD 平台（Paramount Pictures 发行）。恐怖大师 Ti West 挑战的圣诞奇幻题材新作，11 月刚在北美院线上映，想在家看节日氛围片的观众可以关注。",
+          "badge": "",
+          "link": "https://whentostream.com/ti-wests-ebenezer-digital-streaming-release-date-revealed/",
+          "link_text": "查看发行详情 →"
+        },
+        {
+          "section": "🎬 海外流媒体 & 蓝光新上线",
+          "tag": "流媒体上线",
+          "title": "重量（THE WEIGHT）",
+          "summary": "12 月 30 日上线 Paramount+。伊桑·霍克（Ethan Hawke）主演的剧情片，曾在今年圣丹斯电影节世界首映，随后登陆北美院线，喜欢演技派现实主义题材的观众不容错过。",
+          "badge": "",
+          "link": "https://whentostream.com/ethan-hawke-drama-the-weight-sets-paramount-streaming-premiere-date/",
+          "link_text": "查看发行详情 →"
+        },
+        {
+          "section": "⭐ 海外热门电影 & 剧集（豆瓣 ≥ 6.5）",
+          "tag": "海外电影",
+          "title": "蜡笔小新：离奇古怪！我的妖怪假期",
+          "summary": "日本最新剧场版动画，以「妖怪」为主题打造一场怪奇又爆笑的夏日冒险，延续蜡笔小新系列一贯的家庭温情与无厘头喜剧风格。适合全家观看，老粉与想轻松解压的观众都能看得开心。",
+          "badge": "豆瓣 7.4",
+          "link": "https://movie.douban.com/subject/37937711/",
+          "link_text": "查看豆瓣详情 →"
+        },
+        {
+          "section": "⭐ 海外热门电影 & 剧集（豆瓣 ≥ 6.5）",
+          "tag": "海外剧集",
+          "title": "天赋",
+          "summary": "全新韩剧，以「天赋」为核心设定的题材剧情，探讨天赋与人性之间的张力，是近期话题度不错的韩剧新作。适合喜欢韩剧题材创新、想追一部节奏轻快的连载剧集的观众。",
+          "badge": "豆瓣 6.5",
+          "link": "https://movie.douban.com/subject/37469806/",
+          "link_text": "查看豆瓣详情 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "🎬 海外流媒体 & 蓝光新上线 【流媒体上线】埃比尼泽（EBENEZER） 12 月 29 日登陆各数字/VOD 平台（Paramount Pictures 发行）。恐怖大师 Ti West 挑战的圣诞奇幻题材新作，11 月刚在北美院线上映，想在家看节日氛围片的观众可以关注。 查看发行详情 → 【流媒体上线】重量（THE WEIGHT） 12 月 30 日上线 Paramount+。伊桑·霍克（Ethan Hawke）主演的剧情片，曾在今年圣丹斯电影节世界首映，随后登陆北美院线，喜欢演技派现实主义题材的观众不容错过。 查看发行详情 → ⭐ 海外热门电影 & 剧集（豆瓣 ≥ 6.5） 【海外电影】蜡笔小新：离奇古怪！我的妖怪假期 豆瓣 7.4 日本最新剧场版动画，以「妖怪」为主题打造一场怪奇又爆笑的夏日冒险，延续蜡笔小新系列一贯的家庭温情与无厘头喜剧风格。适合全家观看，老粉与想轻松解压的观众都能看得开心。 查看豆瓣详情 → 【海外剧集】天赋 豆瓣 6.5 全新韩剧，以「天赋」为核心设定的题材剧情，探讨天赋与人性之间的张力，是近期话题度不错的韩剧新作。适合喜欢韩剧题材创新、想追一部节奏轻快的连载剧集的观众。 查看豆瓣详情 →"
+    },
     {
       "id": "crypto-2026-12-20",
       "category": "crypto",
