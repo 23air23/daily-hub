@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-21 10:48:01",
+  "updated_at": "2026-12-21 15:00:30",
   "entries": [
+    {
+      "id": "crypto-2026-12-21",
+      "category": "crypto",
+      "date": "2026-12-21",
+      "created_at": "2026-12-21 15:00:30",
+      "title": "区块链重要新闻每日早报 - 2026-12-21",
+      "items": [
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "美国参议院确认 4 名 SEC 及 CFTC 委员，加密与预测市场监管框架渐近",
+          "summary": "美国参议院周日投票通过特朗普提名的 4 名 SEC 与 CFTC 委员，两大监管机构人事尘埃落定。随着加密资产与预测市场监管职责边界临近落地，此举为后续立法与监管细则推进铺平道路，被视为对行业合规化的关键一步。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "Kakao Pay 携手 Coinbase 推进韩元稳定币",
+          "summary": "韩国支付巨头 Kakao Pay 宣布与 Coinbase 达成战略合作，共同推进韩元稳定币落地，并探索扩大其全球市场准入的路径。韩元稳定币是当前亚洲合规稳定币竞争的焦点方向，此举或加速韩元法币背书的链上支付基础设施发展。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "摩根大通向日本银行开放 Kinexys 区块链存款账户",
+          "summary": "摩根大通区块链部门 Kinexys 的区块链存款账户（BDA）将首次向日本银行开放，已有 1 家银行决定采用，企业客户可实现海外分支间美元与日元近乎即时划转。Kinexys 目前日均交易额达 100 亿美元，摩根大通未来还拟向日企及日本银行提供 JPM Coin，RWA 与银行链上结算渗透持续加速。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/newsflash/549323",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "跨链桥安全事件频发：TAC 桥被盗 497 万美元，doge.gay 桥遭虚假铸造套现约 500 万美元",
+          "summary": "慢雾预警称 TAC 跨链桥遭攻击损失约 497 万美元，疑因 1-of-1 投票共识中唯一投票者私钥泄露所致；同日，攻击者通过 doge.gay 桥的签名缺陷铸造约 2 后亿枚（2 septillion）虚假 DOGE 并套现约 500 万美元。跨链桥签名与消息验证机制再度暴露系统性风险，桥类基础设施安全审计需求凸显。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "比特币抗量子升级方案现分歧：Hashstone 与 Waystone 两大提案之争",
+          "summary": "针对量子计算威胁下新比特币钱包的抗量子安全，开发者社区围绕 Hashstone 与 Waystone 两个竞争性升级方案产生激烈分歧，Waystone 联合作者警告强行推进或构成“系统性风险”。Michael Saylor 则表示量子攻击尚远，无需强制持币者迁移资金。该议题或成为未来比特币核心协议升级的重要分叉争议点。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Ondo 创始人遗产纠纷获特拉华州判决，代币 24 小时跌近 14%",
+          "summary": "据 WSJ 报道，RWA 头部协议 Ondo 已故创始人的母亲在特拉华州法院裁决中获胜，获得对该代币化公司的控制权争夺关键进展。受治理不确定性冲击，ONDO 代币 24 小时内下跌近 14%，事件为 RWA 项目治理与股权传承风险敲响警钟。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【宏观与监管】美国参议院确认 4 名 SEC 及 CFTC 委员，加密与预测市场监管框架渐近 美国参议院周日投票通过特朗普提名的 4 名 SEC 与 CFTC 委员，两大监管机构人事尘埃落定。随着加密资产与预测市场监管职责边界临近落地，此举为后续立法与监管细则推进铺平道路，被视为对行业合规化的关键一步。 查看原文 → 【生态与技术】Kakao Pay 携手 Coinbase 推进韩元稳定币 韩国支付巨头 Kakao Pay 宣布与 Coinbase 达成战略合作，共同推进韩元稳定币落地，并探索扩大其全球市场准入的路径。韩元稳定币是当前亚洲合规稳定币竞争的焦点方向，此举或加速韩元法币背书的链上支付基础设施发展。 查看原文 → 【生态与技术】摩根大通向日本银行开放 Kinexys 区块链存款账户 摩根大通区块链部门 Kinexys 的区块链存款账户（BDA）将首次向日本银行开放，已有 1 家银行决定采用，企业客户可实现海外分支间美元与日元近乎即时划转。Kinexys 目前日均交易额达 100 亿美元，摩根大通未来还拟向日企及日本银行提供 JPM Coin，RWA 与银行链上结算渗透持续加速。 查看原文 → 【行业大事件】跨链桥安全事件频发：TAC 桥被盗 497 万美元，doge.gay 桥遭虚假铸造套现约 500 万美元 慢雾预警称 TAC 跨链桥遭攻击损失约 497 万美元，疑因 1-of-1 投票共识中唯一投票者私钥泄露所致；同日，攻击者通过 doge.gay 桥的签名缺陷铸造约 2 后亿枚（2 septillion）虚假 DOGE 并套现约 500 万美元。跨链桥签名与消息验证机制再度暴露系统性风险，桥类基础设施安全审计需求凸显。 查看原文 → 【生态与技术】比特币抗量子升级方案现分歧：Hashstone 与 Waystone 两大提案之争 针对量子计算威胁下新比特币钱包的抗量子安全，开发者社区围绕 Hashstone 与 Waystone 两个竞争性升级方案产生激烈分歧，Waystone 联合作者警告强行推进或构成“系统性风险”。Michael Saylor 则表示量子攻击尚远，无需强制持币者迁移资金。该议题或成为未来比特币核心协议升级的重要分叉争议点。 查看原文 → 【行业大事件】Ondo 创始人遗产纠纷获特拉华州判决，代币 24 小时跌近 14% 据 WSJ 报道，RWA 头部协议 Ondo 已故创始人的母亲在特拉华州法院裁决中获胜，获得对该代币化公司的控制权争夺关键进展。受治理不确定性冲击，ONDO 代币 24 小时内下跌近 14%，事件为 RWA 项目治理与股权传承风险敲响警钟。 查看原文 →"
+    },
     {
       "id": "ai-2026-12-21",
       "category": "ai",
