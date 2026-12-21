@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-21 00:17:00",
+  "updated_at": "2026-12-21 10:48:01",
   "entries": [
+    {
+      "id": "ai-2026-12-21",
+      "category": "ai",
+      "date": "2026-12-21",
+      "created_at": "2026-12-21 10:48:01",
+      "title": "AI 新模型与工具早报 - 2026-12-21",
+      "items": [
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "OpenAI 内部模型证明 60 年未解数学难题（BSD 猜想弱形式）",
+          "summary": "OpenAI 宣称其内部 AI 模型给出了千禧年大奖难题\"Birch and Swinnerton-Dyer 猜想\"弱形式的证明，Lean 形式化版本与自然语言证明已上传 GitHub。这是继前次数学突破后的又一进展，但证明仍待专家独立验证，实际严谨性需观望。",
+          "badge": "",
+          "link": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "实测",
+          "title": "OpenAI 模型为陌生芯片架构自写推理代码，单算子达 97% 性能上限",
+          "summary": "OpenAI 模型在 28 小时内为训练数据中不存在的 Etched 芯片架构编写推理内核，单算子达估算性能上限的 97%，对 DeepSeek-V3.1 输出生成提速最高 116%。展示了模型自主优化底层代码的能力，对推理成本优化场景极具参考价值。",
+          "badge": "",
+          "link": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "实测",
+          "title": "Anthropic 研究：简单 Claude Agent 找逻辑 Bug 远胜传统分析工具",
+          "summary": "Anthropic 发布研究显示，基于 Claude 的简单 Agent 在发现软件逻辑漏洞方面显著超越传统静态分析工具，并实际挖出 macOS、Linux 内核、Rust 编译器中此前未知的漏洞。适合安全审计与代码质量检查场景借鉴。",
+          "badge": "",
+          "link": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "实测",
+          "title": "剑桥 & Google 研究：优化后的单 Agent 可匹敌甚至超越多 Agent 团队",
+          "summary": "在 Claude Sonnet 5 和 Gemini 3.8 Flash 上的测试表明，经过优化的单个 Agent 在所有任务上持平或击败多 Agent 团队，成本有时仅为后者的几分之一。对正在搭建 Agent 系统的团队是重要提醒：先优化单 Agent，别急着上多 Agent 架构。",
+          "badge": "",
+          "link": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "华为盘古重写三大核心算子并全开源，昇腾上最高加速 3.5 倍",
+          "summary": "华为开源了重写的三大核心算子，思路从\"算得更少\"转向\"硬件代价最小\"，在昇腾平台上实现最高 3.5 倍加速。适合在昇腾生态做训练/推理优化的开发者直接取用。",
+          "badge": "",
+          "link": "https://www.qbitai.com/2026/12/518186.html",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "Datasette Lite 发布 <datasette-lite> Web Component，浏览器内运行数据分析",
+          "summary": "Simon Willison 推出 Web Component 封装，让 Datasette Lite 可一键嵌入任意网页，完全基于 Pyodide + WebAssembly 在浏览器本地运行 SQLite 数据分析，无需后端。适合快速分享可交互数据集和搭建零部署的数据探索页面。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【新模型】OpenAI 内部模型证明 60 年未解数学难题（BSD 猜想弱形式） OpenAI 宣称其内部 AI 模型给出了千禧年大奖难题\"Birch and Swinnerton-Dyer 猜想\"弱形式的证明，Lean 形式化版本与自然语言证明已上传 GitHub。这是继前次数学突破后的又一进展，但证明仍待专家独立验证，实际严谨性需观望。 查看原文 → 【实测】OpenAI 模型为陌生芯片架构自写推理代码，单算子达 97% 性能上限 OpenAI 模型在 28 小时内为训练数据中不存在的 Etched 芯片架构编写推理内核，单算子达估算性能上限的 97%，对 DeepSeek-V3.1 输出生成提速最高 116%。展示了模型自主优化底层代码的能力，对推理成本优化场景极具参考价值。 查看原文 → 【实测】Anthropic 研究：简单 Claude Agent 找逻辑 Bug 远胜传统分析工具 Anthropic 发布研究显示，基于 Claude 的简单 Agent 在发现软件逻辑漏洞方面显著超越传统静态分析工具，并实际挖出 macOS、Linux 内核、Rust 编译器中此前未知的漏洞。适合安全审计与代码质量检查场景借鉴。 查看原文 → 【实测】剑桥 & Google 研究：优化后的单 Agent 可匹敌甚至超越多 Agent 团队 在 Claude Sonnet 5 和 Gemini 3.8 Flash 上的测试表明，经过优化的单个 Agent 在所有任务上持平或击败多 Agent 团队，成本有时仅为后者的几分之一。对正在搭建 Agent 系统的团队是重要提醒：先优化单 Agent，别急着上多 Agent 架构。 查看原文 → 【新工具】华为盘古重写三大核心算子并全开源，昇腾上最高加速 3.5 倍 华为开源了重写的三大核心算子，思路从\"算得更少\"转向\"硬件代价最小\"，在昇腾平台上实现最高 3.5 倍加速。适合在昇腾生态做训练/推理优化的开发者直接取用。 查看原文 → 【新工具】Datasette Lite 发布 <datasette-lite> Web Component，浏览器内运行数据分析 Simon Willison 推出 Web Component 封装，让 Datasette Lite 可一键嵌入任意网页，完全基于 Pyodide + WebAssembly 在浏览器本地运行 SQLite 数据分析，无需后端。适合快速分享可交互数据集和搭建零部署的数据探索页面。 查看原文 →"
+    },
     {
       "id": "movie-2026-12-21",
       "category": "movie",
