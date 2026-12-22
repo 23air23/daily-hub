@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-22 15:24:59",
+  "updated_at": "2026-12-23 02:07:19",
   "entries": [
+    {
+      "id": "movie-2026-12-23",
+      "category": "movie",
+      "date": "2026-12-23",
+      "created_at": "2026-12-23 02:07:19",
+      "title": "海外影视流媒体 & 蓝光每日推送 - 2026-12-23",
+      "items": [
+        {
+          "section": "🎬 海外流媒体 & 蓝光新上线",
+          "tag": "流媒体上线",
+          "title": "冥界音乐剧官摄版（Hadestown: The Musical）",
+          "summary": "现已上线 Amazon Broadway HD 频道，曾在翠贝卡电影节全球首映并登陆北美院线。这部托尼奖获奖音乐剧以民谣与爵士重构俄耳甫斯与欧律狄刻的希腊神话，官摄版完整保留了原版卡司的舞台魅力，音乐剧爱好者不容错过。",
+          "badge": "",
+          "link": "https://whentostream.com/pro-shot-hadestown-the-musical-now-available-to-stream-on-amazons-broadway-hd-channel/",
+          "link_text": "查看发行详情 →"
+        },
+        {
+          "section": "🎬 海外流媒体 & 蓝光新上线",
+          "tag": "流媒体上线",
+          "title": "装死（Play Dead）",
+          "summary": "Netflix 官宣流媒体首播定档 2027 年 2 月 5 日，并发布首批剧照。本片由《鲨滩》《孤儿怨》导演 Jaume Collet-Serra 执导的战争惊悚题材新作，擅长高压类型片的他这次又带来一部紧张感拉满的作品，值得期待。",
+          "badge": "",
+          "link": "https://whentostream.com/netflix-releases-first-look-images-sets-streaming-premiere-date-for-jaume-collet-serras-play-dead/",
+          "link_text": "查看发行详情 →"
+        },
+        {
+          "section": "🎬 海外流媒体 & 蓝光新上线",
+          "tag": "流媒体上线/新发蓝光",
+          "title": "福克家亲家（Focker-in-Law）",
+          "summary": "环球影业确认这部经典喜剧系列《拜见岳父大人》的最新续集将于 12 月 29 日上线 VOD 及数字平台，4K/蓝光/DVD 同步发行。延续老牌卡司的家庭喜剧招牌，适合想重温该系列笑点的观众。",
+          "badge": "",
+          "link": "https://whentostream.com/universal-pictures-sets-digital-streaming-4k-blu-ray-dvd-release-dates-for-comedy-focker-in-law/",
+          "link_text": "查看发行详情 →"
+        },
+        {
+          "section": "🎬 海外流媒体 & 蓝光新上线",
+          "tag": "新发蓝光",
+          "title": "绅士们 4K（The Gentlemen 4K）",
+          "summary": "盖·里奇的招牌黑帮群像喜剧 12 月 22 日由 Lionsgate 发行 4K 蓝光，讲述伦敦大麻帝国引发各方争夺的黑色幽默故事。影片节奏凌厉、台词机锋不断，画质升级后收藏价值更高。",
+          "badge": "",
+          "link": "https://www.blu-ray.com/movies/The-Gentlemen-4K-Blu-ray/423458/",
+          "link_text": "查看发行详情 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "🎬 海外流媒体 & 蓝光新上线 【流媒体上线】冥界音乐剧官摄版（Hadestown: The Musical） 现已上线 Amazon Broadway HD 频道，曾在翠贝卡电影节全球首映并登陆北美院线。这部托尼奖获奖音乐剧以民谣与爵士重构俄耳甫斯与欧律狄刻的希腊神话，官摄版完整保留了原版卡司的舞台魅力，音乐剧爱好者不容错过。 查看发行详情 → 【流媒体上线】装死（Play Dead） Netflix 官宣流媒体首播定档 2027 年 2 月 5 日，并发布首批剧照。本片由《鲨滩》《孤儿怨》导演 Jaume Collet-Serra 执导的战争惊悚题材新作，擅长高压类型片的他这次又带来一部紧张感拉满的作品，值得期待。 查看发行详情 → 【流媒体上线/新发蓝光】福克家亲家（Focker-in-Law） 环球影业确认这部经典喜剧系列《拜见岳父大人》的最新续集将于 12 月 29 日上线 VOD 及数字平台，4K/蓝光/DVD 同步发行。延续老牌卡司的家庭喜剧招牌，适合想重温该系列笑点的观众。 查看发行详情 → 【新发蓝光】绅士们 4K（The Gentlemen 4K） 盖·里奇的招牌黑帮群像喜剧 12 月 22 日由 Lionsgate 发行 4K 蓝光，讲述伦敦大麻帝国引发各方争夺的黑色幽默故事。影片节奏凌厉、台词机锋不断，画质升级后收藏价值更高。 查看发行详情 →"
+    },
     {
       "id": "crypto-2026-12-22",
       "category": "crypto",
