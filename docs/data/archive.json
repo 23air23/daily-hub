@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-22 04:23:40",
+  "updated_at": "2026-12-22 12:28:49",
   "entries": [
+    {
+      "id": "ai-2026-12-22",
+      "category": "ai",
+      "date": "2026-12-22",
+      "created_at": "2026-12-22 12:28:49",
+      "title": "AI 新模型与工具早报 - 2026-12-22",
+      "items": [
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "Anthropic 发布 Claude Opus 5.6 / Sonnet 5.6",
+          "summary": "两模型定价与上一代持平但能力大幅升级：Opus 5.6 以不到一半的单任务成本登顶 Artificial Analysis 智能指数（65分，+3），agentic 编程双超 GPT-6.3 Astra；Sonnet 5.6 改进 computer use 与空间推理，成为免费用户默认模型。同时用量额度翻倍、免费额度提升，适合重度编程与 Agent 工作流用户。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "link_text": "Simon Willison 评测 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "OpenAI 发布实验性模型 GPT-Ada（Voyager 计划）",
+          "summary": "面向可玩 3D 世界快速生成的实验模型，两周内独立做出两款游戏演示；自主 48 小时构建的扑克 AI 被 Noam Brown 评为 heads-up no-limit hold'em 最强，还解开了 Brown 博士六年未解的优化难题。可优化 AI 软硬件、控制机器人，但访问仅限 Voyager 合作伙伴，普通用户暂难体验。",
+          "badge": "",
+          "link": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "实测",
+          "title": "Codex、Claude Code 等五款 Agent 冲击硬件级任务：仅一款通过率超 50%",
+          "summary": "AI Coding 竞赛已从写软件延伸到电路板设计，实测显示五款主流编程 Agent 中仅一款在硬件设计任务上通过率过半，暴露当前模型在电路/EDA 领域的明显短板。适合关注 Agent 能力边界与硬件自动化方向的团队参考。",
+          "badge": "",
+          "link": "https://www.qbitai.com/2026/12/518294.html",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "紫东太初开源 4B 具身智能模型：参数砍半能力反升",
+          "summary": "聚焦物理世界感知与本体控制，支持“一脑多形”跨多款机器人本体部署，4B 参数下性能反超更大模型，真机验证稳定。适合机器人团队做轻量化具身控制方案。",
+          "badge": "",
+          "link": "https://www.qbitai.com/2026/12/518393.html",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "清华等 20 余家机构开源 RUABench 评测基准",
+          "summary": "行业首个面向实时动态操作（RUA）的评测基准，覆盖 73 项动态任务与四类机器人本体，为具身智能模型提供统一可比的真机评测标准。适合机器人与具身智能研发团队选型参考。",
+          "badge": "",
+          "link": "https://www.qbitai.com/2026/12/518311.html",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "Datasette Files 插件：为 Datasette 增加文件存储管理",
+          "summary": "Simon Willison Advent 系列新作，为 Datasette 数据库添加文件存储与管理能力，文件可存于 BLOB 表、本地文件系统或通过 S3 插件存对象存储，并支持挂载到已有数据行。适合做数据集发布与轻量数据管理场景。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【新模型】Anthropic 发布 Claude Opus 5.6 / Sonnet 5.6 两模型定价与上一代持平但能力大幅升级：Opus 5.6 以不到一半的单任务成本登顶 Artificial Analysis 智能指数（65分，+3），agentic 编程双超 GPT-6.3 Astra；Sonnet 5.6 改进 computer use 与空间推理，成为免费用户默认模型。同时用量额度翻倍、免费额度提升，适合重度编程与 Agent 工作流用户。 查看原文 → Simon Willison 评测 → 【新模型】OpenAI 发布实验性模型 GPT-Ada（Voyager 计划） 面向可玩 3D 世界快速生成的实验模型，两周内独立做出两款游戏演示；自主 48 小时构建的扑克 AI 被 Noam Brown 评为 heads-up no-limit hold'em 最强，还解开了 Brown 博士六年未解的优化难题。可优化 AI 软硬件、控制机器人，但访问仅限 Voyager 合作伙伴，普通用户暂难体验。 查看原文 → 【实测】Codex、Claude Code 等五款 Agent 冲击硬件级任务：仅一款通过率超 50% AI Coding 竞赛已从写软件延伸到电路板设计，实测显示五款主流编程 Agent 中仅一款在硬件设计任务上通过率过半，暴露当前模型在电路/EDA 领域的明显短板。适合关注 Agent 能力边界与硬件自动化方向的团队参考。 查看原文 → 【新工具】紫东太初开源 4B 具身智能模型：参数砍半能力反升 聚焦物理世界感知与本体控制，支持“一脑多形”跨多款机器人本体部署，4B 参数下性能反超更大模型，真机验证稳定。适合机器人团队做轻量化具身控制方案。 查看原文 → 【新工具】清华等 20 余家机构开源 RUABench 评测基准 行业首个面向实时动态操作（RUA）的评测基准，覆盖 73 项动态任务与四类机器人本体，为具身智能模型提供统一可比的真机评测标准。适合机器人与具身智能研发团队选型参考。 查看原文 → 【新工具】Datasette Files 插件：为 Datasette 增加文件存储管理 Simon Willison Advent 系列新作，为 Datasette 数据库添加文件存储与管理能力，文件可存于 BLOB 表、本地文件系统或通过 S3 插件存对象存储，并支持挂载到已有数据行。适合做数据集发布与轻量数据管理场景。 查看原文 →"
+    },
     {
       "id": "movie-2026-12-22",
       "category": "movie",
