@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-22 12:28:49",
+  "updated_at": "2026-12-22 15:24:59",
   "entries": [
+    {
+      "id": "crypto-2026-12-22",
+      "category": "crypto",
+      "date": "2026-12-22",
+      "created_at": "2026-12-22 15:24:59",
+      "title": "区块链重要新闻每日早报 - 2026-12-22",
+      "items": [
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "香港要求加密经纪商强化安全措施，否则暂停提币",
+          "summary": "在连续多起加密经纪商遭黑客攻击事件后，香港监管机构要求相关平台收紧提币安全管控，未达标者须暂停提款业务。这是继此前合规持牌体系推进后，监管层针对安全风险的直接干预，预计将提高行业运营合规门槛。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "美国国会通过 DEATH BETS 法案，禁止预测市场对战争与死亡下注",
+          "summary": "美国国会两党通过该法案并送交总统签署，将禁止预测市场提供涉及战争、死亡的合约。此前 CFTC 主张对预测市场拥有“排他性管辖权”，但部分州持异议，法案落地后 Kalshi、Polymarket 等平台的合约边界将进一步收窄。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "司法部关停 48 个涉加密庞氏骗局网站",
+          "summary": "美国司法部“诈骗中心打击部队”关停了 48 个涉嫌针对美国用户的加密庞氏骗局网站。同时 Chainalysis 年度报告显示，2026 年加密行业被盗金额首次突破 100 亿美元，为 2025 年（43.4 亿美元）的两倍以上，安全形势显著恶化。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "BitGo 获 1 亿美元裁决胜诉 Galaxy Digital 合并纠纷",
+          "summary": "特拉华州法官裁定 BitGo 在与 Galaxy Digital 破产的合并交易纠纷中胜诉，驳回 Galaxy 关于 BitGo 财务报表不符合 SEC 会计指引的主张。这笔 1 亿美元的裁决为此前 2023 年合并告吹引发的长期诉讼画上阶段性句号。",
+          "badge": "",
+          "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Strategy 增持 1500 枚 BTC 至 85.5 万枚；Bitmine 达成 5% ETH 供应量目标",
+          "summary": "Strategy 上周以均价 45,551 美元买入 1,500 枚 BTC（约 6,830 万美元），总持仓升至 855,000 枚，并动用 3.28 亿美元回购 STRC 优先股；同时 Tom Lee 旗下 Bitmine 在持续买入 17 个月后持有 610 万枚 ETH，达到其设定的 ETH 供应量 5% 目标并暂停常规增持。DAT 机构在深熊中仍坚持囤币策略，是当前市场重要托底力量。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "Aptos 社区全票通过后量子签名提案 AIP-137",
+          "summary": "Aptos 社区以 100% 支持率通过 AIP-137，引入基于哈希的签名方案，用户可在保留现有钱包地址的同时选择量子安全账户认证。该进展呼应了近期关于比特币抗量子升级的行业争论（Saylor 与 Coinbase 安全高管均发声），或推动主流公链加速量子安全布局。",
+          "badge": "",
+          "link": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【宏观与监管】香港要求加密经纪商强化安全措施，否则暂停提币 在连续多起加密经纪商遭黑客攻击事件后，香港监管机构要求相关平台收紧提币安全管控，未达标者须暂停提款业务。这是继此前合规持牌体系推进后，监管层针对安全风险的直接干预，预计将提高行业运营合规门槛。 查看原文 → 【宏观与监管】美国国会通过 DEATH BETS 法案，禁止预测市场对战争与死亡下注 美国国会两党通过该法案并送交总统签署，将禁止预测市场提供涉及战争、死亡的合约。此前 CFTC 主张对预测市场拥有“排他性管辖权”，但部分州持异议，法案落地后 Kalshi、Polymarket 等平台的合约边界将进一步收窄。 查看原文 → 【行业大事件】司法部关停 48 个涉加密庞氏骗局网站 美国司法部“诈骗中心打击部队”关停了 48 个涉嫌针对美国用户的加密庞氏骗局网站。同时 Chainalysis 年度报告显示，2026 年加密行业被盗金额首次突破 100 亿美元，为 2025 年（43.4 亿美元）的两倍以上，安全形势显著恶化。 查看原文 → 【行业大事件】BitGo 获 1 亿美元裁决胜诉 Galaxy Digital 合并纠纷 特拉华州法官裁定 BitGo 在与 Galaxy Digital 破产的合并交易纠纷中胜诉，驳回 Galaxy 关于 BitGo 财务报表不符合 SEC 会计指引的主张。这笔 1 亿美元的裁决为此前 2023 年合并告吹引发的长期诉讼画上阶段性句号。 查看原文 → 【行业大事件】Strategy 增持 1500 枚 BTC 至 85.5 万枚；Bitmine 达成 5% ETH 供应量目标 Strategy 上周以均价 45,551 美元买入 1,500 枚 BTC（约 6,830 万美元），总持仓升至 855,000 枚，并动用 3.28 亿美元回购 STRC 优先股；同时 Tom Lee 旗下 Bitmine 在持续买入 17 个月后持有 610 万枚 ETH，达到其设定的 ETH 供应量 5% 目标并暂停常规增持。DAT 机构在深熊中仍坚持囤币策略，是当前市场重要托底力量。 查看原文 → 【生态与技术】Aptos 社区全票通过后量子签名提案 AIP-137 Aptos 社区以 100% 支持率通过 AIP-137，引入基于哈希的签名方案，用户可在保留现有钱包地址的同时选择量子安全账户认证。该进展呼应了近期关于比特币抗量子升级的行业争论（Saylor 与 Coinbase 安全高管均发声），或推动主流公链加速量子安全布局。 查看原文 →"
+    },
     {
       "id": "ai-2026-12-22",
       "category": "ai",
