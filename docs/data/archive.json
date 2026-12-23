@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-23 02:07:19",
+  "updated_at": "2026-12-23 11:44:10",
   "entries": [
+    {
+      "id": "ai-2026-12-23",
+      "category": "ai",
+      "date": "2026-12-23",
+      "created_at": "2026-12-23 11:44:10",
+      "title": "AI 新模型与工具早报 - 2026-12-23",
+      "items": [
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "OpenAI 发布 GPT-6.2 Cyber：可自主挖掘固件漏洞",
+          "summary": "OpenAI 新推出的网络安全专用模型 GPT-6.2 Cyber 能在几乎无人工干预的情况下发现并修复编译软件和设备固件中的安全漏洞，甚至无需可读源码，在 ExploitBench Plus 上拿到 82.7% 的成绩，明显领先 Gemini Titanium 和 Mythos 5.2。目前仅向安全领域受限开放，适合渗透测试与固件审计场景，但也引发\"vibe hacking\"滥用担忧。",
+          "badge": "",
+          "link": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "Moonshot 发布 Kimi K3.2 Flash：跑分追平 Pro，但 token 消耗惊人",
+          "summary": "Kimi K3.2 Flash 在 Intelligence Index 上拿到 43 分，与 Pro 模型持平，定价低至 $0.30/百万输入 token。但实测显示其单任务平均生成 27.7 万输出 token，几乎吃掉低价优势，适合对延迟不敏感、预算可控的批量任务，选型时需按实际 token 成本核算。",
+          "badge": "",
+          "link": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "实测",
+          "title": "Anthropic 发布 Claude Opus 5.6 官方提示词指南",
+          "summary": "新指南指出 Opus 5.6 会比前代执行更多验证测试、在小任务上浪费时间，建议通过 CLAUDE.md 规则和时间目标来约束。对大规模 agent 团队使用者尤其有价值——它是 Anthropic 最贵的模型，不设限的话成本很容易失控。",
+          "badge": "",
+          "link": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "实测",
+          "title": "Anthropic 内部数据：AI Agent 已承担约一半研究工作",
+          "summary": "Anthropic 披露其 AI Agent 现在处理约 50% 的内部研究工作，人均代码产出提升 150 倍，公司预计最早明年夏天出现递归自我改进。这是目前对前沿 Agent 实际生产力最直接的量化数据之一，对评估 Agent 落地价值有参考意义。",
+          "badge": "",
+          "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "llm-anthropic 0.32 发布：CLI 工具接入 Claude Opus/Sonnet 5.6",
+          "summary": "Simon Willison 的 llm CLI 的 Anthropic 插件更新至 0.32，新增 claude-opus-5.6 和 claude-sonnet-5.6 模型支持，方便开发者在命令行中直接调用最新 Claude 模型做快速问答、代码审查和批处理任务。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "实测",
+          "title": "Claude Opus 5.6 发现 datasette-export-database 安全漏洞",
+          "summary": "Simon Willison 发布 datasette-export-database 0.3a3，修复了恶意文件名可能触发代码执行的漏洞——该 bug 由 Claude Opus 5.6 在代码集成过程中主动发现。这是最新 Claude 模型代码安全审查能力的一个真实实测案例，说明当前旗舰模型在防御性安全场景已有实用价值。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【新模型】OpenAI 发布 GPT-6.2 Cyber：可自主挖掘固件漏洞 OpenAI 新推出的网络安全专用模型 GPT-6.2 Cyber 能在几乎无人工干预的情况下发现并修复编译软件和设备固件中的安全漏洞，甚至无需可读源码，在 ExploitBench Plus 上拿到 82.7% 的成绩，明显领先 Gemini Titanium 和 Mythos 5.2。目前仅向安全领域受限开放，适合渗透测试与固件审计场景，但也引发\"vibe hacking\"滥用担忧。 查看原文 → 【新模型】Moonshot 发布 Kimi K3.2 Flash：跑分追平 Pro，但 token 消耗惊人 Kimi K3.2 Flash 在 Intelligence Index 上拿到 43 分，与 Pro 模型持平，定价低至 $0.30/百万输入 token。但实测显示其单任务平均生成 27.7 万输出 token，几乎吃掉低价优势，适合对延迟不敏感、预算可控的批量任务，选型时需按实际 token 成本核算。 查看原文 → 【实测】Anthropic 发布 Claude Opus 5.6 官方提示词指南 新指南指出 Opus 5.6 会比前代执行更多验证测试、在小任务上浪费时间，建议通过 CLAUDE.md 规则和时间目标来约束。对大规模 agent 团队使用者尤其有价值——它是 Anthropic 最贵的模型，不设限的话成本很容易失控。 查看原文 → 【实测】Anthropic 内部数据：AI Agent 已承担约一半研究工作 Anthropic 披露其 AI Agent 现在处理约 50% 的内部研究工作，人均代码产出提升 150 倍，公司预计最早明年夏天出现递归自我改进。这是目前对前沿 Agent 实际生产力最直接的量化数据之一，对评估 Agent 落地价值有参考意义。 查看原文 → 【新工具】llm-anthropic 0.32 发布：CLI 工具接入 Claude Opus/Sonnet 5.6 Simon Willison 的 llm CLI 的 Anthropic 插件更新至 0.32，新增 claude-opus-5.6 和 claude-sonnet-5.6 模型支持，方便开发者在命令行中直接调用最新 Claude 模型做快速问答、代码审查和批处理任务。 查看原文 → 【实测】Claude Opus 5.6 发现 datasette-export-database 安全漏洞 Simon Willison 发布 datasette-export-database 0.3a3，修复了恶意文件名可能触发代码执行的漏洞——该 bug 由 Claude Opus 5.6 在代码集成过程中主动发现。这是最新 Claude 模型代码安全审查能力的一个真实实测案例，说明当前旗舰模型在防御性安全场景已有实用价值。 查看原文 →"
+    },
     {
       "id": "movie-2026-12-23",
       "category": "movie",
