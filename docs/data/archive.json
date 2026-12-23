@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-23 11:44:10",
+  "updated_at": "2026-12-23 14:57:55",
   "entries": [
+    {
+      "id": "crypto-2026-12-23",
+      "category": "crypto",
+      "date": "2026-12-23",
+      "created_at": "2026-12-23 14:57:55",
+      "title": "区块链重要新闻每日早报 - 2026-12-23",
+      "items": [
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "国家发改委就\"虚拟货币挖矿活动\"释义公开征求意见",
+          "summary": "国家发改委会同多部门起草《关于明确\"虚拟货币'挖矿'活动\"释义的通知》征求意见稿，拟对《产业结构调整指导目录（2024年本）》中的挖矿活动作出明确界定，以进一步防范和处置虚拟货币相关风险。征求意见期为2026年12月22日至2027年1月21日，若落地将进一步压缩国内挖矿相关产业空间。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/newsflash/550251",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "俄罗斯通过法案：非法加密挖矿最高可判5年监禁",
+          "summary": "俄罗斯议员批准对非法加密挖矿行为施加刑事处罚，未注册运营者最高罚款1.8万美元，情节严重者可面临最高5年监禁。此举意味着俄罗斯对挖矿行业的监管从行政层面升级至刑事层面，或推动境内矿工进一步向合规注册或境外迁移。",
+          "badge": "",
+          "link": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "以太坊敲定PQ Orbit后量子方案：验证者持仓上限拟提至8192枚ETH",
+          "summary": "以太坊核心开发者同意采用PQ Orbit方案应对量子威胁：区块最终确认权将集中于最多6144个最大质押验证者，另设2048个随机轮换席位参与投票；单个验证者持仓上限拟从2048枚提高至8192枚。此外Optimism联创已在以太坊后量子开发网部署后量子OP Stack二层概念验证网络。方案可能显著增强大型质押机构的话语权，但也引发中心化争议。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/newsflash/550245",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "Anthropic发布222篇抗量子密码学研究笔记，ZEC大涨24%",
+          "summary": "Anthropic在GitHub公开由Claude撰写的222篇密码学研究笔记，分析比特币开发者提出的抗量子升级方案漏洞，直接推动Zcash单日大涨约24%、比特币升至约4.94万美元。安全机构Project Eleven同日警告：前100大ERC-20代币中约八成管理密钥暴露于量子攻击风险，Stacks也宣布将抗量子升级提前至2027年Q1。\"后量子安全\"正成为行业核心叙事。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Circle向链上衍生品平台Variational投入3亿美元",
+          "summary": "Circle与衍生品平台Variational达成3亿美元战略合作，其中包含1亿美元的B轮投资，双方将在Circle的Arc链上共同开发面向机构的衍生品交易平台。这是稳定币巨头在GENIUS法案落地后向RWA和机构衍生品赛道扩张的又一重注，显示头部机构正加速布局链上金融基础设施。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "法院判Galaxy Digital为终止BitGo并购支付1亿美元；MakerDAO联创自曝资产基本归零",
+          "summary": "法官裁定Galaxy Digital须就2022年突然终止12亿美元收购BitGo的交易向后者支付1亿美元赔偿，法院还认定Galaxy在谈判期间隐瞒了SEC执法函。同日，MakerDAO（Sky）联合创始人Rune Christensen公开承认因杠杆操作和一系列错误决策个人资产已\"基本归零\"，曾质押大量SKY借出超8000万美元USDS并持续亏损。消息引发市场对SKY协议治理与质押结构的关注。",
+          "badge": "",
+          "link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【宏观与监管】国家发改委就\"虚拟货币挖矿活动\"释义公开征求意见 国家发改委会同多部门起草《关于明确\"虚拟货币'挖矿'活动\"释义的通知》征求意见稿，拟对《产业结构调整指导目录（2024年本）》中的挖矿活动作出明确界定，以进一步防范和处置虚拟货币相关风险。征求意见期为2026年12月22日至2027年1月21日，若落地将进一步压缩国内挖矿相关产业空间。 查看原文 → 【宏观与监管】俄罗斯通过法案：非法加密挖矿最高可判5年监禁 俄罗斯议员批准对非法加密挖矿行为施加刑事处罚，未注册运营者最高罚款1.8万美元，情节严重者可面临最高5年监禁。此举意味着俄罗斯对挖矿行业的监管从行政层面升级至刑事层面，或推动境内矿工进一步向合规注册或境外迁移。 查看原文 → 【生态与技术】以太坊敲定PQ Orbit后量子方案：验证者持仓上限拟提至8192枚ETH 以太坊核心开发者同意采用PQ Orbit方案应对量子威胁：区块最终确认权将集中于最多6144个最大质押验证者，另设2048个随机轮换席位参与投票；单个验证者持仓上限拟从2048枚提高至8192枚。此外Optimism联创已在以太坊后量子开发网部署后量子OP Stack二层概念验证网络。方案可能显著增强大型质押机构的话语权，但也引发中心化争议。 查看原文 → 【生态与技术】Anthropic发布222篇抗量子密码学研究笔记，ZEC大涨24% Anthropic在GitHub公开由Claude撰写的222篇密码学研究笔记，分析比特币开发者提出的抗量子升级方案漏洞，直接推动Zcash单日大涨约24%、比特币升至约4.94万美元。安全机构Project Eleven同日警告：前100大ERC-20代币中约八成管理密钥暴露于量子攻击风险，Stacks也宣布将抗量子升级提前至2027年Q1。\"后量子安全\"正成为行业核心叙事。 查看原文 → 【行业大事件】Circle向链上衍生品平台Variational投入3亿美元 Circle与衍生品平台Variational达成3亿美元战略合作，其中包含1亿美元的B轮投资，双方将在Circle的Arc链上共同开发面向机构的衍生品交易平台。这是稳定币巨头在GENIUS法案落地后向RWA和机构衍生品赛道扩张的又一重注，显示头部机构正加速布局链上金融基础设施。 查看原文 → 【行业大事件】法院判Galaxy Digital为终止BitGo并购支付1亿美元；MakerDAO联创自曝资产基本归零 法官裁定Galaxy Digital须就2022年突然终止12亿美元收购BitGo的交易向后者支付1亿美元赔偿，法院还认定Galaxy在谈判期间隐瞒了SEC执法函。同日，MakerDAO（Sky）联合创始人Rune Christensen公开承认因杠杆操作和一系列错误决策个人资产已\"基本归零\"，曾质押大量SKY借出超8000万美元USDS并持续亏损。消息引发市场对SKY协议治理与质押结构的关注。 查看原文 →"
+    },
     {
       "id": "ai-2026-12-23",
       "category": "ai",
