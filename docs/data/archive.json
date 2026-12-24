@@ -1,6 +1,62 @@
 {
-  "updated_at": "2026-12-24 02:03:51",
+  "updated_at": "2026-12-24 11:47:18",
   "entries": [
+    {
+      "id": "ai-2026-12-24",
+      "category": "ai",
+      "date": "2026-12-24",
+      "created_at": "2026-12-24 11:47:18",
+      "title": "AI 新模型与工具早报 - 2026-12-24",
+      "items": [
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "Microsoft 研究团队发布 Boxbox：可自我重写运行框架的编码智能体",
+          "summary": "Boxbox 赋予 AI 编码智能体在任务执行中途暂停并修改自身运行框架（harness）的能力。在真实软件项目测试中，其生成代码速度更快、成本更低，优于多数同类方案，但目前仍缺乏生产环境所需的安全防护机制。",
+          "badge": "",
+          "link": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "Google Creative Lab 开源 GemJam：给 AI 智能体装上 8 项音乐技能",
+          "summary": "GemJam 已在 GitHub 开源，提供 8 个可自由组合的智能体技能，覆盖乐理、记谱到 MIDI 控制等，适合开发数字音乐教师、交互式爵士应用等场景，是面向智能体能力扩展的实用开源包。",
+          "badge": "",
+          "link": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "Datasette Edit 发布：浏览器内直接创建和清洗 SQLite 数据库",
+          "summary": "Simon Willison 的 Datasette Advent 系列新作，基于 WebAssembly 在浏览器中运行（源自 Datasette Lite），无需本地安装即可对 SQLite 文件进行创建、修改和数据清洗，适合轻量数据整理与快速原型场景。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "物原科技发布 TensorAxiom：通用物理基础模型，工业仿真精度达标",
+          "summary": "TensorAxiom 探索物理 AI 的新 Scaling 路径，在 12 个领域共 30 项仿真任务中达到工业级精度，瞄准具身智能与工业仿真规模化落地场景。",
+          "badge": "",
+          "link": "https://www.qbitai.com/2026/12/519067.html",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "国产 125B 生命科学大模型亮相：多项评测超越 GPT-6.2 Astra",
+          "summary": "该模型覆盖基因组学、转录组学、蛋白质组学等 20 余种细分方向，在多项生命科学评测中超过 GPT-6.2 Astra，聚焦 AGI 在生物科研领域的垂直应用。",
+          "badge": "",
+          "link": "https://www.qbitai.com/2026/12/518952.html",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【新工具】Microsoft 研究团队发布 Boxbox：可自我重写运行框架的编码智能体 Boxbox 赋予 AI 编码智能体在任务执行中途暂停并修改自身运行框架（harness）的能力。在真实软件项目测试中，其生成代码速度更快、成本更低，优于多数同类方案，但目前仍缺乏生产环境所需的安全防护机制。 查看原文 → 【新工具】Google Creative Lab 开源 GemJam：给 AI 智能体装上 8 项音乐技能 GemJam 已在 GitHub 开源，提供 8 个可自由组合的智能体技能，覆盖乐理、记谱到 MIDI 控制等，适合开发数字音乐教师、交互式爵士应用等场景，是面向智能体能力扩展的实用开源包。 查看原文 → 【新工具】Datasette Edit 发布：浏览器内直接创建和清洗 SQLite 数据库 Simon Willison 的 Datasette Advent 系列新作，基于 WebAssembly 在浏览器中运行（源自 Datasette Lite），无需本地安装即可对 SQLite 文件进行创建、修改和数据清洗，适合轻量数据整理与快速原型场景。 查看原文 → 【新模型】物原科技发布 TensorAxiom：通用物理基础模型，工业仿真精度达标 TensorAxiom 探索物理 AI 的新 Scaling 路径，在 12 个领域共 30 项仿真任务中达到工业级精度，瞄准具身智能与工业仿真规模化落地场景。 查看原文 → 【新模型】国产 125B 生命科学大模型亮相：多项评测超越 GPT-6.2 Astra 该模型覆盖基因组学、转录组学、蛋白质组学等 20 余种细分方向，在多项生命科学评测中超过 GPT-6.2 Astra，聚焦 AGI 在生物科研领域的垂直应用。 查看原文 →"
+    },
     {
       "id": "movie-2026-12-24",
       "category": "movie",
