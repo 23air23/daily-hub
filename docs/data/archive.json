@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-25 01:52:59",
+  "updated_at": "2026-12-25 11:31:23",
   "entries": [
+    {
+      "id": "ai-2026-12-25",
+      "category": "ai",
+      "date": "2026-12-25",
+      "created_at": "2026-12-25 11:31:23",
+      "title": "AI 新模型与工具早报 - 2026-12-25",
+      "items": [
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "Google 发布网络安全专用模型 Gemini Helium for Cyber",
+          "summary": "该模型可并行协调多个子 Agent 执行网络防御任务，官方称在 CWE-Bench v2 上补漏洞效果接近更大体量的 Neon 模型，但成本仅为一半。适合安全团队做漏洞修复与防御编排，目前通过 Fairwind 平台有限开放。",
+          "badge": "",
+          "link": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "ChatGPT 和 Codex 新增文本生成分层立体声音轨能力",
+          "summary": "现在可直接用提示词生成包含音效、环境声、器乐和人声合成的立体声音频，并能在提示中精确控制时间轴与音量，适合视频、游戏、动画配乐场景。实测注意：歌曲创作、歌唱和声音克隆仍不可用。",
+          "badge": "",
+          "link": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "实测",
+          "title": "Claude Code 创造者自述工作流：95% 任务在云端自动模式运行",
+          "summary": "Boris Cherny 分享了用法转变：不再逐步下达指令，而是把整块工作交给独立云端会话在 auto 模式下自主完成；在 Anthropic 内部 Claude 已承担大部分代码评审甚至批准 PR。对重度使用 Agent 编码的开发者有很强的实操参考价值。",
+          "badge": "",
+          "link": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "北大系团队开源科研 Personal Agent \"Fili\"，从论文追踪到实验台",
+          "summary": "Fili 定位科研个人智能体，能覆盖论文追踪到实验执行的完整科研流程，团队同步开源了 RS4S-Bench 用于评测科研 Agent 的递归自我改进能力。适合科研人员做文献监控与实验辅助自动化。",
+          "badge": "",
+          "link": "https://www.qbitai.com/2026/12/519301.html",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "dbshare.town：基于 AT Protocol 的 SQLite 数据库共享发布平台",
+          "summary": "Alex Garcia（Datasette 生态开发者）的项目，允许用户通过 Bluesky 背后的 AT Protocol 发布和共享 SQLite 数据库，去中心化、无需自建服务器。适合想轻量公开数据集或协作查询的开发者。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "国产 AI 药物结构预测登顶，首选成功率达 82%",
+          "summary": "国产团队发布“AI 联合科学家”级新药结构预测模型，打破此前预测精度天花板，首选成功率达 82%，号称全球第一。对新药研发、分子结构解析场景是值得关注的新工具型模型。",
+          "badge": "",
+          "link": "https://www.qbitai.com/2026/12/519324.html",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【新模型】Google 发布网络安全专用模型 Gemini Helium for Cyber 该模型可并行协调多个子 Agent 执行网络防御任务，官方称在 CWE-Bench v2 上补漏洞效果接近更大体量的 Neon 模型，但成本仅为一半。适合安全团队做漏洞修复与防御编排，目前通过 Fairwind 平台有限开放。 查看原文 → 【新模型】ChatGPT 和 Codex 新增文本生成分层立体声音轨能力 现在可直接用提示词生成包含音效、环境声、器乐和人声合成的立体声音频，并能在提示中精确控制时间轴与音量，适合视频、游戏、动画配乐场景。实测注意：歌曲创作、歌唱和声音克隆仍不可用。 查看原文 → 【实测】Claude Code 创造者自述工作流：95% 任务在云端自动模式运行 Boris Cherny 分享了用法转变：不再逐步下达指令，而是把整块工作交给独立云端会话在 auto 模式下自主完成；在 Anthropic 内部 Claude 已承担大部分代码评审甚至批准 PR。对重度使用 Agent 编码的开发者有很强的实操参考价值。 查看原文 → 【新工具】北大系团队开源科研 Personal Agent \"Fili\"，从论文追踪到实验台 Fili 定位科研个人智能体，能覆盖论文追踪到实验执行的完整科研流程，团队同步开源了 RS4S-Bench 用于评测科研 Agent 的递归自我改进能力。适合科研人员做文献监控与实验辅助自动化。 查看原文 → 【新工具】dbshare.town：基于 AT Protocol 的 SQLite 数据库共享发布平台 Alex Garcia（Datasette 生态开发者）的项目，允许用户通过 Bluesky 背后的 AT Protocol 发布和共享 SQLite 数据库，去中心化、无需自建服务器。适合想轻量公开数据集或协作查询的开发者。 查看原文 → 【新模型】国产 AI 药物结构预测登顶，首选成功率达 82% 国产团队发布“AI 联合科学家”级新药结构预测模型，打破此前预测精度天花板，首选成功率达 82%，号称全球第一。对新药研发、分子结构解析场景是值得关注的新工具型模型。 查看原文 →"
+    },
     {
       "id": "movie-2026-12-25",
       "category": "movie",
