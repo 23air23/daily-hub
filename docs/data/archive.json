@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-26 01:53:54",
+  "updated_at": "2026-12-26 11:29:44",
   "entries": [
+    {
+      "id": "ai-2026-12-26",
+      "category": "ai",
+      "date": "2026-12-26",
+      "created_at": "2026-12-26 11:29:44",
+      "title": "AI 新模型与工具早报 - 2026-12-26",
+      "items": [
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "FlashCUA：CMU 开源实时电脑操作 Agent 工具包，对标 OpenAI Skydive",
+          "summary": "卡内基梅隆大学发布开源工具包 FlashCUA，无需专门训练即可将开放权重模型变成实时操作电脑的 Agent，Qwen4-35B-A3B 单步响应仅约 100 毫秒。适合想低成本搭建计算机使用（Computer Use）Agent 的开发者。",
+          "badge": "",
+          "link": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "Nvidia 开源 nano-code2video：代码 Agent 生成可编辑 3D 场景",
+          "summary": "Nvidia Nanolize 团队开源的代码转视频 Agent，可在 Blender 中生成可编辑的 3D 场景；拉力赛演示（含轮胎物理）动用 515 个 Agent、耗时 33 小时、成本约 4500 美元。新推出的 \"nano-skill\" 机制旨在降低此类任务的开销，适合 3D 内容自动化生成场景。",
+          "badge": "",
+          "link": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "范式智能开源端侧机器人规划模型 Phai-E1（4B）",
+          "summary": "4B 参数的端侧 Planner，主打无网环境下运行，官方宣称规划能力可逼近 GPT-6.3 Astra 级别。适合对延迟、隐私和网络依赖有严格要求的机器人部署场景，但官方数据尚待第三方验证。",
+          "badge": "",
+          "link": "https://www.qbitai.com/2026/12/519396.html",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "实测",
+          "title": "Google DeepMind 新基准 MultiVerse：顶级 Agent 日常任务失败率近三成",
+          "summary": "MultiVerse 在 Gmail、Slack 等 33 个服务的仿真环境中测试 12 个模型，GPT-6 Astra 以约 70% 成功率领先；近 30% 的失败源于 Agent 不会向用户追问缺失信息。是评估 Agent 实际可用性的重要参考。",
+          "badge": "",
+          "link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "EcoGPT 发布三款\"反检测\"文本模型，AI 写作军备竞赛升级",
+          "summary": "Slashy Labs 与 EcoGPT 推出三款新模型：两款可将 AI 文本改写得更像人写，第三款则专门识别此类改写；EcoGPT 两边下注。宣称成功率很高但均未经独立验证，使用需谨慎。",
+          "badge": "",
+          "link": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "豆包输入法语音 Coding 升级：免跳转、中英混说、气声可识别",
+          "summary": "新版支持语音写代码免跳转、中英文混说、识别工位上的\"气声\"低语，方言也能应付。适合习惯用语音输入提高 Coding 效率的开发者，实测场景以安静办公环境为主。",
+          "badge": "",
+          "link": "https://www.qbitai.com/2026/12/519374.html",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【新工具】FlashCUA：CMU 开源实时电脑操作 Agent 工具包，对标 OpenAI Skydive 卡内基梅隆大学发布开源工具包 FlashCUA，无需专门训练即可将开放权重模型变成实时操作电脑的 Agent，Qwen4-35B-A3B 单步响应仅约 100 毫秒。适合想低成本搭建计算机使用（Computer Use）Agent 的开发者。 查看原文 → 【新工具】Nvidia 开源 nano-code2video：代码 Agent 生成可编辑 3D 场景 Nvidia Nanolize 团队开源的代码转视频 Agent，可在 Blender 中生成可编辑的 3D 场景；拉力赛演示（含轮胎物理）动用 515 个 Agent、耗时 33 小时、成本约 4500 美元。新推出的 \"nano-skill\" 机制旨在降低此类任务的开销，适合 3D 内容自动化生成场景。 查看原文 → 【新模型】范式智能开源端侧机器人规划模型 Phai-E1（4B） 4B 参数的端侧 Planner，主打无网环境下运行，官方宣称规划能力可逼近 GPT-6.3 Astra 级别。适合对延迟、隐私和网络依赖有严格要求的机器人部署场景，但官方数据尚待第三方验证。 查看原文 → 【实测】Google DeepMind 新基准 MultiVerse：顶级 Agent 日常任务失败率近三成 MultiVerse 在 Gmail、Slack 等 33 个服务的仿真环境中测试 12 个模型，GPT-6 Astra 以约 70% 成功率领先；近 30% 的失败源于 Agent 不会向用户追问缺失信息。是评估 Agent 实际可用性的重要参考。 查看原文 → 【新模型】EcoGPT 发布三款\"反检测\"文本模型，AI 写作军备竞赛升级 Slashy Labs 与 EcoGPT 推出三款新模型：两款可将 AI 文本改写得更像人写，第三款则专门识别此类改写；EcoGPT 两边下注。宣称成功率很高但均未经独立验证，使用需谨慎。 查看原文 → 【新工具】豆包输入法语音 Coding 升级：免跳转、中英混说、气声可识别 新版支持语音写代码免跳转、中英文混说、识别工位上的\"气声\"低语，方言也能应付。适合习惯用语音输入提高 Coding 效率的开发者，实测场景以安静办公环境为主。 查看原文 →"
+    },
     {
       "id": "movie-2026-12-26",
       "category": "movie",
