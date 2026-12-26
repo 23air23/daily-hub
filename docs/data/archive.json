@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-26 11:29:44",
+  "updated_at": "2026-12-26 15:04:10",
   "entries": [
+    {
+      "id": "crypto-2026-12-26",
+      "category": "crypto",
+      "date": "2026-12-26",
+      "created_at": "2026-12-26 15:04:10",
+      "title": "区块链重要新闻每日早报 - 2026-12-26",
+      "items": [
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "美国财政部发布《GENIUS法案》实施前最终规则，稳定币发行商获最长12个月过渡期",
+          "summary": "美国首部支付型稳定币联邦法律将于 2027 年 1 月 18 日正式实施，财政部 12 月 23 日发布实施前最终规则：发行量不超过 100 亿美元的发行商可选择州级监管，但州规则须与联邦框架“实质相似”并通过认证，合规发行商最长可获 12 个月过渡期。此举为已持州牌照的稳定币发行商提供了缓冲空间，避免被迫停发。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/post/5214613",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Coinbase 圣诞节确认系统漏洞被盗，约60.4万枚USDC已在Bybit冻结",
+          "summary": "Coinbase 确认圣诞节当天因存款处理漏洞被盗取企业资金，但强调攻击者未接入其系统或客户账户，用户资金安全。链上追踪显示，攻击者通过 17 笔交易跨 Ethereum、Base、Arbitrum 及 Optimism 网络向 Bybit 转入约 60.4 万枚 USDC，经协调后相关资金已被冻结。调查显示攻击筹备可能早在两个多月前就已开始。",
+          "badge": "",
+          "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Lido 节点运营商 Launchnodes 遭安全入侵，约2.89亿美元ETH质押验证节点提前停摆",
+          "summary": "Lido 节点运营商 Launchnodes 因安全入侵事件宣布退出以太坊验证服务。链上分析估计，其管理的约 2.89 亿美元 ETH 质押验证器在官方披露前两天已停止履行职责。该事件再次暴露头部质押基础设施运营层面的安全风险，或引发对 LSD 生态运营商集中度的重新审视。",
+          "badge": "",
+          "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "2026年加密ETF大盘点：BTC、ETH现货ETF年内净流出近百亿美元",
+          "summary": "SoSoValue 数据显示，截至 12 月 24 日，美国比特币现货 ETF 年内净流出约 75.3 亿美元，或迎来上市以来首次年度净流出，以太坊现货 ETF 净流出约 17.3 亿美元，两大主流资产合计流出近百亿美元。不过平安夜单日 BTC ETF 净流入 2.82 亿美元，扭转了此前周内流出趋势，年末资金情绪有所回暖。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/post/5214608",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "Manta Pacific 停止出块，团队调查区块构建异常",
+          "summary": "Manta Network 监测到 Manta Pacific 链停止出块，团队正在调查区块构建异常并推进区块生产恢复，目前尚无迹象表明用户资金受到攻击。Layer2 链稳定性和运营可靠性问题值得持续关注。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/newsflash/551258",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "以太坊 Boss Token Brokerbot 遭闪电贷重入攻击，单笔盗取23.4枚ETH",
+          "summary": "攻击者利用 PaymentHub 合约重入漏洞，通过恶意代币在 transferFrom 调用期间触发 49 次重入调用，单笔交易盗取 1.1125 万枚 BOSS（约 23.4 枚 ETH）。虽规模不大，但再次凸显 DeFi 合约重入审计的重要性。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/newsflash/551256",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【宏观与监管】美国财政部发布《GENIUS法案》实施前最终规则，稳定币发行商获最长12个月过渡期 美国首部支付型稳定币联邦法律将于 2027 年 1 月 18 日正式实施，财政部 12 月 23 日发布实施前最终规则：发行量不超过 100 亿美元的发行商可选择州级监管，但州规则须与联邦框架“实质相似”并通过认证，合规发行商最长可获 12 个月过渡期。此举为已持州牌照的稳定币发行商提供了缓冲空间，避免被迫停发。 查看原文 → 【行业大事件】Coinbase 圣诞节确认系统漏洞被盗，约60.4万枚USDC已在Bybit冻结 Coinbase 确认圣诞节当天因存款处理漏洞被盗取企业资金，但强调攻击者未接入其系统或客户账户，用户资金安全。链上追踪显示，攻击者通过 17 笔交易跨 Ethereum、Base、Arbitrum 及 Optimism 网络向 Bybit 转入约 60.4 万枚 USDC，经协调后相关资金已被冻结。调查显示攻击筹备可能早在两个多月前就已开始。 查看原文 → 【行业大事件】Lido 节点运营商 Launchnodes 遭安全入侵，约2.89亿美元ETH质押验证节点提前停摆 Lido 节点运营商 Launchnodes 因安全入侵事件宣布退出以太坊验证服务。链上分析估计，其管理的约 2.89 亿美元 ETH 质押验证器在官方披露前两天已停止履行职责。该事件再次暴露头部质押基础设施运营层面的安全风险，或引发对 LSD 生态运营商集中度的重新审视。 查看原文 → 【宏观与监管】2026年加密ETF大盘点：BTC、ETH现货ETF年内净流出近百亿美元 SoSoValue 数据显示，截至 12 月 24 日，美国比特币现货 ETF 年内净流出约 75.3 亿美元，或迎来上市以来首次年度净流出，以太坊现货 ETF 净流出约 17.3 亿美元，两大主流资产合计流出近百亿美元。不过平安夜单日 BTC ETF 净流入 2.82 亿美元，扭转了此前周内流出趋势，年末资金情绪有所回暖。 查看原文 → 【生态与技术】Manta Pacific 停止出块，团队调查区块构建异常 Manta Network 监测到 Manta Pacific 链停止出块，团队正在调查区块构建异常并推进区块生产恢复，目前尚无迹象表明用户资金受到攻击。Layer2 链稳定性和运营可靠性问题值得持续关注。 查看原文 → 【行业大事件】以太坊 Boss Token Brokerbot 遭闪电贷重入攻击，单笔盗取23.4枚ETH 攻击者利用 PaymentHub 合约重入漏洞，通过恶意代币在 transferFrom 调用期间触发 49 次重入调用，单笔交易盗取 1.1125 万枚 BOSS（约 23.4 枚 ETH）。虽规模不大，但再次凸显 DeFi 合约重入审计的重要性。 查看原文 →"
+    },
     {
       "id": "ai-2026-12-26",
       "category": "ai",
