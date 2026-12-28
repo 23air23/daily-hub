@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-28 11:31:27",
+  "updated_at": "2026-12-28 15:52:47",
   "entries": [
+    {
+      "id": "crypto-2026-12-28",
+      "category": "crypto",
+      "date": "2026-12-28",
+      "created_at": "2026-12-28 15:52:47",
+      "title": "区块链重要新闻每日早报 - 2026-12-28",
+      "items": [
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Mt. Gox 沉寂六个月后转移 16.6 亿美元比特币",
+          "summary": "Mt. Gox 信托在暂停六个月后于本周转移约 16.6 亿美元 BTC 至全新钱包，接收钱包随后又向其他无历史记录的新地址继续分散转移。该动向通常被视为赔付分配临近的信号，可能对 BTC 供给面构成潜在抛压，市场需关注后续链上动向。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "假日黑客攻击创纪录，Coinbase 也在圣诞假期中招",
+          "summary": "圣诞假期三天内至少 13 个加密项目与平台遭攻击，创节日期最高纪录，Coinbase 亦在受攻击名单之列；同期亚洲多家银行暂停或限制了数字银行服务。年度被盗总额已突破百亿美元级别，交易所与硬件钱包安全成为行业焦点。",
+          "badge": "",
+          "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "Solana 金库程序 RevShare 披露任意 CPI 漏洞，已紧急修复",
+          "summary": "RevShare 披露其 Solana 主网金库程序存在任意跨程序调用（CPI）漏洞，恶意程序可继承金库 PDA 签名权限并转移费用 NFT，部分项目或损失部分乃至全部余额，被盗 NFT 无法在链上追回。漏洞已通过紧急安全升级修复，团队建议受影响项目考虑迁移方案。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/newsflash/551591",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "以色列军官因提前押注 Polymarket 被起诉，内幕交易引监管关注",
+          "summary": "一名以色列军官因在伊朗空袭公告前于 Polymarket 下注被检察官起诉，新披露的证据显示其还在也门空袭公开警告前 23 分钟押注也门打击市场。预测市场年内成交量屡创新高（11 月达约 1664 亿美元）的同时，内幕交易丑闻正持续加大各国监管与立法压力。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "比特币现货 ETF 圣诞前夕反弹流入 2.82 亿美元",
+          "summary": "比特币与以太坊现货 ETF 在平安夜迎来约 2.82 亿美元温和净流入；上交易日 Grayscale 的 Zcash ETF 表现跑赢所有加密基金。在 BTC 跌破 4.8 万美元、熊市持续背景下，机构资金流态度成为观察市场底部的重要指标。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "比特币挖矿难度单次下调 5.9%，2026 年成为史上首个难度下降年",
+          "summary": "比特币挖矿难度本周下调 5.9%，使 2026 年成为挖矿难度有史以来首个全年下降的年份。矿工收入本月初按 Luxor hashprice 估算已创历史新低，越来越多 BTC 矿工正转向 AI 算力业务，行业结构性转型加速。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【行业大事件】Mt. Gox 沉寂六个月后转移 16.6 亿美元比特币 Mt. Gox 信托在暂停六个月后于本周转移约 16.6 亿美元 BTC 至全新钱包，接收钱包随后又向其他无历史记录的新地址继续分散转移。该动向通常被视为赔付分配临近的信号，可能对 BTC 供给面构成潜在抛压，市场需关注后续链上动向。 查看原文 → 【行业大事件】假日黑客攻击创纪录，Coinbase 也在圣诞假期中招 圣诞假期三天内至少 13 个加密项目与平台遭攻击，创节日期最高纪录，Coinbase 亦在受攻击名单之列；同期亚洲多家银行暂停或限制了数字银行服务。年度被盗总额已突破百亿美元级别，交易所与硬件钱包安全成为行业焦点。 查看原文 → 【生态与技术】Solana 金库程序 RevShare 披露任意 CPI 漏洞，已紧急修复 RevShare 披露其 Solana 主网金库程序存在任意跨程序调用（CPI）漏洞，恶意程序可继承金库 PDA 签名权限并转移费用 NFT，部分项目或损失部分乃至全部余额，被盗 NFT 无法在链上追回。漏洞已通过紧急安全升级修复，团队建议受影响项目考虑迁移方案。 查看原文 → 【宏观与监管】以色列军官因提前押注 Polymarket 被起诉，内幕交易引监管关注 一名以色列军官因在伊朗空袭公告前于 Polymarket 下注被检察官起诉，新披露的证据显示其还在也门空袭公开警告前 23 分钟押注也门打击市场。预测市场年内成交量屡创新高（11 月达约 1664 亿美元）的同时，内幕交易丑闻正持续加大各国监管与立法压力。 查看原文 → 【宏观与监管】比特币现货 ETF 圣诞前夕反弹流入 2.82 亿美元 比特币与以太坊现货 ETF 在平安夜迎来约 2.82 亿美元温和净流入；上交易日 Grayscale 的 Zcash ETF 表现跑赢所有加密基金。在 BTC 跌破 4.8 万美元、熊市持续背景下，机构资金流态度成为观察市场底部的重要指标。 查看原文 → 【生态与技术】比特币挖矿难度单次下调 5.9%，2026 年成为史上首个难度下降年 比特币挖矿难度本周下调 5.9%，使 2026 年成为挖矿难度有史以来首个全年下降的年份。矿工收入本月初按 Luxor hashprice 估算已创历史新低，越来越多 BTC 矿工正转向 AI 算力业务，行业结构性转型加速。 查看原文 →"
+    },
     {
       "id": "ai-2026-12-28",
       "category": "ai",
