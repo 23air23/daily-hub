@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-28 01:28:36",
+  "updated_at": "2026-12-28 11:31:27",
   "entries": [
+    {
+      "id": "ai-2026-12-28",
+      "category": "ai",
+      "date": "2026-12-28",
+      "created_at": "2026-12-28 11:31:27",
+      "title": "AI 新模型与工具早报 - 2026-12-28",
+      "items": [
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "腾讯 Hy World 3：文本/图像一键生成可编辑 3D 世界",
+          "summary": "支持从文字或图片生成可漫游、可编辑的 3D 场景，并可通过编码智能体移动场景中的单个物体。腾讯官方对比中击败了 World Labs 和 Nvidia 的同类模型，但几何精度仍落后于自家宣传水平，适合游戏原型与虚拟场景搭建。",
+          "badge": "",
+          "link": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "OpenAI 宣称 AI 六天证明千禧年大奖难题强化版",
+          "summary": "OpenAI 称其模型仅用六天证明了 Birch 和 Swinnerton-Dyer 猜想的更强版本，数学教授 Abhishek Saha 评价模型发展出了两套可成书的新理论，并出现类似递归自我改进（RSI）的迹象。若属实，将是前沿数学推理能力的重大跃升，但结论尚待学界独立验证。",
+          "badge": "",
+          "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "实测",
+          "title": "XDA 实测 Pangram AI 检测器：误判严重不可信",
+          "summary": "XDA 编辑数周测试发现，Pangram 把他口述并手工编辑的人写文本判为 100% AI 生成，而用 2001 年风格写的 ChatGPT 文本反而能通过人写检测。学校、媒体等依赖该工具做判定前需高度警惕误伤风险。",
+          "badge": "",
+          "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "实测",
+          "title": "Mercor 研究：GPT-6.2 Astra 幽默感仍不敌人类",
+          "summary": "在《纽约客》漫画配文竞赛测试中，GPT-6.2 Astra 74% 的场次输给人类决赛选手；AI 在原创性和文字游戏上有优势，但短板在简洁与清晰。耐人寻味的是，让 Claude、Gemini 等 AI 当评委时反而更认可 AI 的作品，暴露了 AI 评审的口味偏差。",
+          "badge": "",
+          "link": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【新模型】腾讯 Hy World 3：文本/图像一键生成可编辑 3D 世界 支持从文字或图片生成可漫游、可编辑的 3D 场景，并可通过编码智能体移动场景中的单个物体。腾讯官方对比中击败了 World Labs 和 Nvidia 的同类模型，但几何精度仍落后于自家宣传水平，适合游戏原型与虚拟场景搭建。 查看原文 → 【新模型】OpenAI 宣称 AI 六天证明千禧年大奖难题强化版 OpenAI 称其模型仅用六天证明了 Birch 和 Swinnerton-Dyer 猜想的更强版本，数学教授 Abhishek Saha 评价模型发展出了两套可成书的新理论，并出现类似递归自我改进（RSI）的迹象。若属实，将是前沿数学推理能力的重大跃升，但结论尚待学界独立验证。 查看原文 → 【实测】XDA 实测 Pangram AI 检测器：误判严重不可信 XDA 编辑数周测试发现，Pangram 把他口述并手工编辑的人写文本判为 100% AI 生成，而用 2001 年风格写的 ChatGPT 文本反而能通过人写检测。学校、媒体等依赖该工具做判定前需高度警惕误伤风险。 查看原文 → 【实测】Mercor 研究：GPT-6.2 Astra 幽默感仍不敌人类 在《纽约客》漫画配文竞赛测试中，GPT-6.2 Astra 74% 的场次输给人类决赛选手；AI 在原创性和文字游戏上有优势，但短板在简洁与清晰。耐人寻味的是，让 Claude、Gemini 等 AI 当评委时反而更认可 AI 的作品，暴露了 AI 评审的口味偏差。 查看原文 →"
+    },
     {
       "id": "movie-2026-12-28",
       "category": "movie",
