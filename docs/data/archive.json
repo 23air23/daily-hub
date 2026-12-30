@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-30 11:50:56",
+  "updated_at": "2026-12-30 15:44:28",
   "entries": [
+    {
+      "id": "crypto-2026-12-30",
+      "category": "crypto",
+      "date": "2026-12-30",
+      "created_at": "2026-12-30 15:44:28",
+      "title": "区块链重要新闻每日早报 - 2026-12-30",
+      "items": [
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Coinbase 确认圣诞节漏洞攻击损失 8750 万美元，黑客潜伏准备 19 个月",
+          "summary": "Coinbase 官方确认圣诞节当天遭遇链上漏洞攻击，损失约 8750 万美元。链上分析机构 BitOK 追踪发现，黑客进行了 340 次测试操作、动用至少 57 个账户，筹备长达 19 个月；Coinbase 称在 8 分钟内检测到欺诈性充值，并已上线自动防护机制暂停 Solana 相关处理。此次事件或推动交易所进一步强化实时风控与链上监控能力。",
+          "badge": "",
+          "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "美国联邦法官裁定暂停 CFTC 个股永续期货批准，Coinbase、Kalshi 等平台受波及",
+          "summary": "纽约南区联邦法官 Lorna Schofield 于 12 月 29 日发布禁令，暂停 CFTC 对单只股票永续合约的批准，认为该机构很可能越权，此类产品或属 SEC 监管的证券型互换，相关平台须在七天内暂停交易。诉讼由 Citadel Securities 等组成的资本市场联盟提起。受消息影响，Coinbase 股价一度跌超 3%，美国永续合约合规化进程遭重挫。",
+          "badge": "",
+          "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Bittensor 疑遭安全攻击，主网暂停出块，wTAO 一度暴跌 91%",
+          "summary": "Bittensor（TAO）因发现异常转账暂停区块生产，官方称已初步确认问题并着手修复。链上监测显示，一个地址自中午起陆续收到从 Bittensor 跨链至以太坊的 58,253 枚 wTAO，随后全部抛售兑换成约 7,772 枚 ETH（价值约 1,242 万美元），导致以太坊上的 wTAO 价格最大跌幅约 91%，原生 TAO 亦随之走低。事件再次暴露跨链桥与 AI 概念公链的安全脆弱性。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/newsflash/552395",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "Zcash 抗量子零知识证明系统 Hinoki 发布，NU9 升级瞄准 2027 年 1 月上线",
+          "summary": "Zcash 联合创始人 Sean Bowe 宣布推出由 Zakura 团队研发的抗量子零知识证明系统 Hinoki，计划将全网所有 zk-SNARK 升级为抗量子版本，纳入下一次网络升级 NU9，目标 2027 年 1 月中旬上线，距刚完成的 NU8 仅 12 天。在量子计算对现有密码学的威胁日益引发担忧的背景下，Zcash 正成为隐私与抗量子赛道的关键标的。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/post/5214665",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "Gate Japan 获日本金融厅审批，即将正式上线运营",
+          "summary": "Gate 集团旗下日本实体 Gate Japan 已完成日本金融厅（FSA）监管审查程序，即将面向日本居民正式上线。Gate 于 2024 年 12 月收购日本持牌交易所，成为少数完成日本合规布局的全球头部交易所。日本为全球监管最严格的加密市场之一，此次获批对行业合规化与交易所全球化竞争格局具有标杆意义。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/newsflash/552388",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "以太坊将于 1 月 7 日暂停验证者罚没，向抗量子签名过渡",
+          "summary": "以太坊宣布将于 1 月 7 日进行一次升级，暂停验证者的“罚没”机制，以保护验证者在向抗量子签名过渡期间免遭大规模罚没损失。此举与 Bittensor 事件、Zcash NU9 升级共同反映出，头部公链正将后量子安全提升为网络升级的优先事项，行业安全叙事或成为 2027 年的主线之一。",
+          "badge": "",
+          "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【行业大事件】Coinbase 确认圣诞节漏洞攻击损失 8750 万美元，黑客潜伏准备 19 个月 Coinbase 官方确认圣诞节当天遭遇链上漏洞攻击，损失约 8750 万美元。链上分析机构 BitOK 追踪发现，黑客进行了 340 次测试操作、动用至少 57 个账户，筹备长达 19 个月；Coinbase 称在 8 分钟内检测到欺诈性充值，并已上线自动防护机制暂停 Solana 相关处理。此次事件或推动交易所进一步强化实时风控与链上监控能力。 查看原文 → 【宏观与监管】美国联邦法官裁定暂停 CFTC 个股永续期货批准，Coinbase、Kalshi 等平台受波及 纽约南区联邦法官 Lorna Schofield 于 12 月 29 日发布禁令，暂停 CFTC 对单只股票永续合约的批准，认为该机构很可能越权，此类产品或属 SEC 监管的证券型互换，相关平台须在七天内暂停交易。诉讼由 Citadel Securities 等组成的资本市场联盟提起。受消息影响，Coinbase 股价一度跌超 3%，美国永续合约合规化进程遭重挫。 查看原文 → 【行业大事件】Bittensor 疑遭安全攻击，主网暂停出块，wTAO 一度暴跌 91% Bittensor（TAO）因发现异常转账暂停区块生产，官方称已初步确认问题并着手修复。链上监测显示，一个地址自中午起陆续收到从 Bittensor 跨链至以太坊的 58,253 枚 wTAO，随后全部抛售兑换成约 7,772 枚 ETH（价值约 1,242 万美元），导致以太坊上的 wTAO 价格最大跌幅约 91%，原生 TAO 亦随之走低。事件再次暴露跨链桥与 AI 概念公链的安全脆弱性。 查看原文 → 【生态与技术】Zcash 抗量子零知识证明系统 Hinoki 发布，NU9 升级瞄准 2027 年 1 月上线 Zcash 联合创始人 Sean Bowe 宣布推出由 Zakura 团队研发的抗量子零知识证明系统 Hinoki，计划将全网所有 zk-SNARK 升级为抗量子版本，纳入下一次网络升级 NU9，目标 2027 年 1 月中旬上线，距刚完成的 NU8 仅 12 天。在量子计算对现有密码学的威胁日益引发担忧的背景下，Zcash 正成为隐私与抗量子赛道的关键标的。 查看原文 → 【宏观与监管】Gate Japan 获日本金融厅审批，即将正式上线运营 Gate 集团旗下日本实体 Gate Japan 已完成日本金融厅（FSA）监管审查程序，即将面向日本居民正式上线。Gate 于 2024 年 12 月收购日本持牌交易所，成为少数完成日本合规布局的全球头部交易所。日本为全球监管最严格的加密市场之一，此次获批对行业合规化与交易所全球化竞争格局具有标杆意义。 查看原文 → 【生态与技术】以太坊将于 1 月 7 日暂停验证者罚没，向抗量子签名过渡 以太坊宣布将于 1 月 7 日进行一次升级，暂停验证者的“罚没”机制，以保护验证者在向抗量子签名过渡期间免遭大规模罚没损失。此举与 Bittensor 事件、Zcash NU9 升级共同反映出，头部公链正将后量子安全提升为网络升级的优先事项，行业安全叙事或成为 2027 年的主线之一。 查看原文 →"
+    },
     {
       "id": "ai-2026-12-30",
       "category": "ai",
