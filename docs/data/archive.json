@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-30 02:59:42",
+  "updated_at": "2026-12-30 11:50:56",
   "entries": [
+    {
+      "id": "ai-2026-12-30",
+      "category": "ai",
+      "date": "2026-12-30",
+      "created_at": "2026-12-30 11:50:56",
+      "title": "AI 新模型与工具早报 - 2026-12-30",
+      "items": [
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "Sand.ai 开源视频生成模型 MAGI-2，全套代码与权重放出",
+          "summary": "Sand.ai 开源了新一代视频生成模型 MAGI-2，并放出完整代码和模型权重，同时宣称已完成国产算力的快速适配。适合想要本地部署或二次开发视频生成能力的开发者与团队。",
+          "badge": "",
+          "link": "https://www.qbitai.com/2026/12/520025.html",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "OpenAI Codex Cloud 支持浏览器内实时预览 iPhone/iPad 应用",
+          "summary": "Codex Cloud 新增 iOS 应用交互式预览功能，ChatGPT Plus/Pro/Business 用户可在浏览器甚至 iPhone 上直接开发和测试应用，无需 Xcode 环境配置。限制：暂不支持 Android 和 Apple Watch 应用预览，真机发布仍需 Mac。大幅降低 iOS 开发入门门槛。",
+          "badge": "",
+          "link": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "实测",
+          "title": "Simon Willison 实测 OpenAI Skydive 语音控制 3D 打印",
+          "summary": "作者用 OpenAI 的 Skydive 语音控制 Mac 上的 Bambu Studio，口述描述一个简单 3D 物体后自动建模并直接发送到打印机，称之为\"最接近钢铁侠 Jarvis 的体验\"。展示了语音 + 生成式 AI + 实体硬件联动的工作流雏形。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "微软测试 SMAT 框架：AI 编码智能体\"去中心化\"协作更省更准",
+          "summary": "微软研究提出 SMAT 方法，让编码智能体无需固定\"主管\"，任何智能体发现缺口即可自行招募队友。用 GPT-6.2 Sol 测试，灵活组队平均通过 73% 的测试用例（固定团队为 64%），且成本更低。适合多智能体协作编码场景参考。",
+          "badge": "",
+          "link": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【新模型】Sand.ai 开源视频生成模型 MAGI-2，全套代码与权重放出 Sand.ai 开源了新一代视频生成模型 MAGI-2，并放出完整代码和模型权重，同时宣称已完成国产算力的快速适配。适合想要本地部署或二次开发视频生成能力的开发者与团队。 查看原文 → 【新工具】OpenAI Codex Cloud 支持浏览器内实时预览 iPhone/iPad 应用 Codex Cloud 新增 iOS 应用交互式预览功能，ChatGPT Plus/Pro/Business 用户可在浏览器甚至 iPhone 上直接开发和测试应用，无需 Xcode 环境配置。限制：暂不支持 Android 和 Apple Watch 应用预览，真机发布仍需 Mac。大幅降低 iOS 开发入门门槛。 查看原文 → 【实测】Simon Willison 实测 OpenAI Skydive 语音控制 3D 打印 作者用 OpenAI 的 Skydive 语音控制 Mac 上的 Bambu Studio，口述描述一个简单 3D 物体后自动建模并直接发送到打印机，称之为\"最接近钢铁侠 Jarvis 的体验\"。展示了语音 + 生成式 AI + 实体硬件联动的工作流雏形。 查看原文 → 【新工具】微软测试 SMAT 框架：AI 编码智能体\"去中心化\"协作更省更准 微软研究提出 SMAT 方法，让编码智能体无需固定\"主管\"，任何智能体发现缺口即可自行招募队友。用 GPT-6.2 Sol 测试，灵活组队平均通过 73% 的测试用例（固定团队为 64%），且成本更低。适合多智能体协作编码场景参考。 查看原文 →"
+    },
     {
       "id": "movie-2026-12-30",
       "category": "movie",
