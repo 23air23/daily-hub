@@ -1,6 +1,62 @@
 {
-  "updated_at": "2026-12-31 02:38:51",
+  "updated_at": "2026-12-31 11:57:49",
   "entries": [
+    {
+      "id": "ai-2026-12-31",
+      "category": "ai",
+      "date": "2026-12-31",
+      "created_at": "2026-12-31 11:57:49",
+      "title": "AI 新模型与工具早报 - 2026-12-31",
+      "items": [
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "阿里发布 Qwen-Image-3.5 图像生成与编辑模型",
+          "summary": "支持数百次连续编辑仍保留图像细节，可组合最多 10 张参考图，并原生生成透明背景文件。适合需要多轮精修的设计、电商素材等重度图像编辑场景。",
+          "badge": "",
+          "link": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "字节跳动发布可编程世界模型 SeedWorld",
+          "summary": "可生成带物理规则、长期记忆和声音的交互式 4D 世界，用户可通过鼠标、键盘或语音控制相机、物体和事件。适合具身智能训练、互动内容与游戏原型开发。",
+          "badge": "",
+          "link": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "小米发布通用机器人基座模型 Xiaomi-Robotics-2",
+          "summary": "号称国内首个\"真实场景开箱即用\"的通用机器人基座模型，主打从仿真到真实世界的泛化能力。适合机器人开发者快速搭建真实环境下的操作任务。",
+          "badge": "",
+          "link": "https://www.qbitai.com/2026/12/520099.html",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "阿里发布新一代语音模型 Qwen-Audio-4 系列",
+          "summary": "语音合成能力登顶全球第一，是阿里 Qwen 系列在语音方向的重大版本更新。适合语音助手、有声内容生成等对合成自然度要求高的应用。",
+          "badge": "",
+          "link": "https://www.qbitai.com/2026/12/520085.html",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "高德发布具身仿真平台 ABot-Sim 0",
+          "summary": "打通具身智能仿真训练全链路，真机补拣货成功率超 90%。适合机器人团队在部署前进行低成本、高保真的仿真验证与训练。",
+          "badge": "",
+          "link": "https://www.qbitai.com/2026/12/520106.html",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【新模型】阿里发布 Qwen-Image-3.5 图像生成与编辑模型 支持数百次连续编辑仍保留图像细节，可组合最多 10 张参考图，并原生生成透明背景文件。适合需要多轮精修的设计、电商素材等重度图像编辑场景。 查看原文 → 【新模型】字节跳动发布可编程世界模型 SeedWorld 可生成带物理规则、长期记忆和声音的交互式 4D 世界，用户可通过鼠标、键盘或语音控制相机、物体和事件。适合具身智能训练、互动内容与游戏原型开发。 查看原文 → 【新模型】小米发布通用机器人基座模型 Xiaomi-Robotics-2 号称国内首个\"真实场景开箱即用\"的通用机器人基座模型，主打从仿真到真实世界的泛化能力。适合机器人开发者快速搭建真实环境下的操作任务。 查看原文 → 【新模型】阿里发布新一代语音模型 Qwen-Audio-4 系列 语音合成能力登顶全球第一，是阿里 Qwen 系列在语音方向的重大版本更新。适合语音助手、有声内容生成等对合成自然度要求高的应用。 查看原文 → 【新工具】高德发布具身仿真平台 ABot-Sim 0 打通具身智能仿真训练全链路，真机补拣货成功率超 90%。适合机器人团队在部署前进行低成本、高保真的仿真验证与训练。 查看原文 →"
+    },
     {
       "id": "movie-2026-12-31",
       "category": "movie",
