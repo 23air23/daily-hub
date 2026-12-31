@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-31 11:57:49",
+  "updated_at": "2026-12-31 15:47:44",
   "entries": [
+    {
+      "id": "crypto-2026-12-31",
+      "category": "crypto",
+      "date": "2026-12-31",
+      "created_at": "2026-12-31 15:47:44",
+      "title": "区块链重要新闻每日早报 - 2026-12-31",
+      "items": [
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "纽约州稳定币新规与联邦 GENIUS 法案接轨，1 月正式落地",
+          "summary": "纽约州最高金融监管机构全面修订稳定币监管框架，与去年已成法的联邦 GENIUS 法案保持一致，并寻求联邦认证以继续监管稳定币发行方。这意味着头部州级与联邦监管体系正走向统一，合规稳定币发行门槛将进一步提高，行业格局加速向持牌机构集中。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "俄罗斯加密监管密集落地：Sberbank 开放 BTC/ETH 交易，非法挖矿追究刑责",
+          "summary": "俄最大银行 Sberbank 于 12 月 24 日在网银开放 BTC 与 ETH 交易；普京签署法律免除 USDT 等交易增值税，同时对非法挖矿追究刑事责任，央行同步要求银行打击 USDT 现金套利。合规交易渠道放开与资金管控收紧并行，标志着俄罗斯加密监管框架基本成型。",
+          "badge": "",
+          "link": "https://www.odaily.news/zh-CN/post/5214656",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "宏观与监管",
+          "title": "美联储 12 月纪要显示鸽派不足，官员酝酿更大幅加息",
+          "summary": "美联储 12 月会议纪要显示，尽管 25 个基点加息获全票通过，仍有多名官员认为力度不够，甚至考虑一次性加息 50 个基点，几乎所有人预期 2027 年进一步收紧货币政策。美股三大指数三连跌、道指失守 5 万点，BTC 在宏观压力下一度短暂突破 5.1 万美元后回落至 4.85 万附近，流动性收紧对加密市场构成持续压制。",
+          "badge": "",
+          "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "Coinbase 确认圣诞日黑客攻击损失 8750 万美元，Bittensor 被盗 3900 万美元后承诺全额赔付",
+          "summary": "Coinbase 确认攻击者利用其 Solana 充值软件漏洞盗取 8750 万美元；同日 Bittensor 主网遭攻击损失约 3900 万美元 TAO，联合创始人承诺向用户赔付，约 1400 万美元赃款已追回，主网重启推迟。链上追踪还发现攻击资金网络横跨 12 条以上链、关联 19 起安全事件，头部平台安全风险值得高度警惕。",
+          "badge": "",
+          "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "生态与技术",
+          "title": "量子安全竞赛升温：NSA 紧急通告、Vitalik 详解 ETH 抗量子钱包方案、Zcash 拟数周内完成升级",
+          "summary": "NSA 发布后续通告，以“更高紧迫性”要求迁移至抗量子密码（PQC），点名椭圆曲线算法面临 AI 带来的破解风险；以太坊研究员称 AI 辅助密码分析已超越传统方法攻击两条椭圆曲线，Vitalik Buterin 详述 Hegota 升级中“后台无感切换”的抗量子钱包计划，第二测试网已上线；Zcash 联合创始人也计划在数周内用 Hinoki 升级替换受量子威胁的零知识证明。全行业抗量子迁移已从讨论进入实施阶段。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "行业大事件",
+          "title": "特朗普签署 DEATH BETS 法案禁止战争与暗杀投注；21Shares 关闭 DOGE/ETH/SOL 三只 ETF",
+          "summary": "特朗普正式签署 DEATH BETS 法案，禁止在美国预测市场投注战争与死亡事件，系本届国会通过的首部预测市场监管法案，此前美军空袭古巴前的 Polymarket 巨额获利已引发内幕交易质疑。同日，21Shares 宣布将于 2 月初清算 DOGE、ETH 质押和 SOL 质押三只 ETF，上市不足一年因需求低迷终止，加密 ETF 供给过剩与资金流出的分化格局进一步显现。",
+          "badge": "",
+          "link": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【宏观与监管】纽约州稳定币新规与联邦 GENIUS 法案接轨，1 月正式落地 纽约州最高金融监管机构全面修订稳定币监管框架，与去年已成法的联邦 GENIUS 法案保持一致，并寻求联邦认证以继续监管稳定币发行方。这意味着头部州级与联邦监管体系正走向统一，合规稳定币发行门槛将进一步提高，行业格局加速向持牌机构集中。 查看原文 → 【宏观与监管】俄罗斯加密监管密集落地：Sberbank 开放 BTC/ETH 交易，非法挖矿追究刑责 俄最大银行 Sberbank 于 12 月 24 日在网银开放 BTC 与 ETH 交易；普京签署法律免除 USDT 等交易增值税，同时对非法挖矿追究刑事责任，央行同步要求银行打击 USDT 现金套利。合规交易渠道放开与资金管控收紧并行，标志着俄罗斯加密监管框架基本成型。 查看原文 → 【宏观与监管】美联储 12 月纪要显示鸽派不足，官员酝酿更大幅加息 美联储 12 月会议纪要显示，尽管 25 个基点加息获全票通过，仍有多名官员认为力度不够，甚至考虑一次性加息 50 个基点，几乎所有人预期 2027 年进一步收紧货币政策。美股三大指数三连跌、道指失守 5 万点，BTC 在宏观压力下一度短暂突破 5.1 万美元后回落至 4.85 万附近，流动性收紧对加密市场构成持续压制。 查看原文 → 【行业大事件】Coinbase 确认圣诞日黑客攻击损失 8750 万美元，Bittensor 被盗 3900 万美元后承诺全额赔付 Coinbase 确认攻击者利用其 Solana 充值软件漏洞盗取 8750 万美元；同日 Bittensor 主网遭攻击损失约 3900 万美元 TAO，联合创始人承诺向用户赔付，约 1400 万美元赃款已追回，主网重启推迟。链上追踪还发现攻击资金网络横跨 12 条以上链、关联 19 起安全事件，头部平台安全风险值得高度警惕。 查看原文 → 【生态与技术】量子安全竞赛升温：NSA 紧急通告、Vitalik 详解 ETH 抗量子钱包方案、Zcash 拟数周内完成升级 NSA 发布后续通告，以“更高紧迫性”要求迁移至抗量子密码（PQC），点名椭圆曲线算法面临 AI 带来的破解风险；以太坊研究员称 AI 辅助密码分析已超越传统方法攻击两条椭圆曲线，Vitalik Buterin 详述 Hegota 升级中“后台无感切换”的抗量子钱包计划，第二测试网已上线；Zcash 联合创始人也计划在数周内用 Hinoki 升级替换受量子威胁的零知识证明。全行业抗量子迁移已从讨论进入实施阶段。 查看原文 → 【行业大事件】特朗普签署 DEATH BETS 法案禁止战争与暗杀投注；21Shares 关闭 DOGE/ETH/SOL 三只 ETF 特朗普正式签署 DEATH BETS 法案，禁止在美国预测市场投注战争与死亡事件，系本届国会通过的首部预测市场监管法案，此前美军空袭古巴前的 Polymarket 巨额获利已引发内幕交易质疑。同日，21Shares 宣布将于 2 月初清算 DOGE、ETH 质押和 SOL 质押三只 ETF，上市不足一年因需求低迷终止，加密 ETF 供给过剩与资金流出的分化格局进一步显现。 查看原文 →"
+    },
     {
       "id": "ai-2026-12-31",
       "category": "ai",
