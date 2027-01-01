@@ -1,6 +1,44 @@
 {
-  "updated_at": "2027-01-01 02:55:58",
+  "updated_at": "2027-01-01 12:11:24",
   "entries": [
+    {
+      "id": "ai-2027-01-01",
+      "category": "ai",
+      "date": "2027-01-01",
+      "created_at": "2027-01-01 12:11:24",
+      "title": "AI 新模型与工具早报 - 2027-01-01",
+      "items": [
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "Grok 5 发布（xAI / SpaceX Super Intelligence）",
+          "summary": "2026 年最后一天，SpaceX Super Intelligence（原 SpaceXSI）正式发布 Grok 5，同日另一实验室也赶在年末推出 River-1-Base，两大前沿模型同期竞发值得关注对比表现。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新工具",
+          "title": "unkernel：编译为 WebAssembly 的真实 Linux 内核（UnJS 生态）",
+          "summary": "由 Nitro、H3、UnJS 的作者 Pooya Parsa 推出的新开源项目，自称\"编译到 WebAssembly 的真实 Linux 内核\"，可直接在浏览器/WASM 环境运行 Linux，适合前端沙箱、在线演示与轻量隔离执行场景。",
+          "badge": "",
+          "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "实测",
+          "title": "AI 检测器 Pangram 极易被绕过：改一个词判定从 100% AI 变 100% 人类",
+          "summary": "实测发现仅在文本中把 \"Claude\" 替换为 \"Chrome\"，Pangram 的判定即从 100% AI 翻转为 100% 人类；CEO 承认改进中但工具对其团队自身仍是黑盒，AI 检测结论需谨慎对待。",
+          "badge": "",
+          "link": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【新模型】Grok 5 发布（xAI / SpaceX Super Intelligence） 2026 年最后一天，SpaceX Super Intelligence（原 SpaceXSI）正式发布 Grok 5，同日另一实验室也赶在年末推出 River-1-Base，两大前沿模型同期竞发值得关注对比表现。 查看原文 → 【新工具】unkernel：编译为 WebAssembly 的真实 Linux 内核（UnJS 生态） 由 Nitro、H3、UnJS 的作者 Pooya Parsa 推出的新开源项目，自称\"编译到 WebAssembly 的真实 Linux 内核\"，可直接在浏览器/WASM 环境运行 Linux，适合前端沙箱、在线演示与轻量隔离执行场景。 查看原文 → 【实测】AI 检测器 Pangram 极易被绕过：改一个词判定从 100% AI 变 100% 人类 实测发现仅在文本中把 \"Claude\" 替换为 \"Chrome\"，Pangram 的判定即从 100% AI 翻转为 100% 人类；CEO 承认改进中但工具对其团队自身仍是黑盒，AI 检测结论需谨慎对待。 查看原文 →"
+    },
     {
       "id": "movie-2027-01-01",
       "category": "movie",
