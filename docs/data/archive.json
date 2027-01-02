@@ -1,6 +1,35 @@
 {
-  "updated_at": "2027-01-01 15:58:03",
+  "updated_at": "2027-01-02 11:46:57",
   "entries": [
+    {
+      "id": "ai-2027-01-02",
+      "category": "ai",
+      "date": "2027-01-02",
+      "created_at": "2027-01-02 11:46:57",
+      "title": "AI 新模型与工具早报 - 2027-01-02",
+      "items": [
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "xAI 发布 Grok 5 测试版，主力面向编程与工程场景",
+          "summary": "Grok 5 作为 SpaceX 平台新旗舰模型上线，主打编程、工程和知识工作，独立测试显示较前代有大幅提升，但整体仍落后于 OpenAI 和 Anthropic 的最新模型。适合想尝试xAI生态进行代码开发的用户，暂不建议作为生产环境首选。",
+          "badge": "",
+          "link": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+          "link_text": "查看原文 →"
+        },
+        {
+          "section": "",
+          "tag": "新模型",
+          "title": "River AI 发布 2.66 万亿参数开源模型 River-1，主打极致性价比训练",
+          "summary": "由 xAI 联创 Igor Babuschkin 领导的美国初创团队仅用 4 人、数周时间和不到 800 万美元硬件完成训练，号称在自测中超越所有开源模型。核心卖点是高效低成本训练路线，适合关注开源模型性价比与训练方法创新的开发者，但第三方验证结果尚待观察。",
+          "badge": "",
+          "link": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+          "link_text": "查看原文 →"
+        }
+      ],
+      "html": "",
+      "plain_text": "【新模型】xAI 发布 Grok 5 测试版，主力面向编程与工程场景 Grok 5 作为 SpaceX 平台新旗舰模型上线，主打编程、工程和知识工作，独立测试显示较前代有大幅提升，但整体仍落后于 OpenAI 和 Anthropic 的最新模型。适合想尝试xAI生态进行代码开发的用户，暂不建议作为生产环境首选。 查看原文 → 【新模型】River AI 发布 2.66 万亿参数开源模型 River-1，主打极致性价比训练 由 xAI 联创 Igor Babuschkin 领导的美国初创团队仅用 4 人、数周时间和不到 800 万美元硬件完成训练，号称在自测中超越所有开源模型。核心卖点是高效低成本训练路线，适合关注开源模型性价比与训练方法创新的开发者，但第三方验证结果尚待观察。 查看原文 →"
+    },
     {
       "id": "crypto-2027-01-01",
       "category": "crypto",
